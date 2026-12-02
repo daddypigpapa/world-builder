@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>세계관 그래프</title>
+<link rel="icon" href="/web/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/web/favicon.png">
+<link rel="apple-touch-icon" href="/web/apple-touch-icon.png">
+<link rel="stylesheet" href="/web/theme.css">
+<script src="/web/theme.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<!--WB_DATA-->
+<style>
+  body { overflow: hidden; }
+  .stage { position: fixed; inset: 64px 16px 16px 16px; display: grid; grid-template-columns: 1fr 360px; gap: 16px; }
+  .stage.nopanel { grid-template-columns: 1fr; }
+  .canvas { position: relative; padding: 0; overflow: hidden; }
+  .canvas svg { width: 100%; height: 100%; display: block; cursor: grab; }
+  .canvas svg:active { cursor: grabbing; }
+  .panel { overflow: auto; }
+  .stage.nopanel .panel { display: none; }
+  .ctrl { position: absolute; left: 14px; top: 14px; display: flex; gap: 8px; flex-wrap: wrap; z-index: 2; max-width: calc(100% - 28px); }
+  .ctrl select, .ctrl input { width: auto; padding: 6px 10px; border-radius: 999px; font-size: 12px; background: var(--card-2); }
+  .legend { position: absolute; left: 14px; bottom: 12px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 11.5px; color: var(--ink-2); z-index: 2;
+    background: var(--card); padding: 7px 12px; border-radius: 14px; border: 1px solid var(--brd); backdrop-filter: blur(16px); max-width: calc(100% - 28px); }
+  .legend span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+  .legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .legend b { font-weight: 500; display: inline-block; width: 18px; border-top: 2px solid; }
+  .stats { position: absolute; right: 14px; top: 14px; z-index: 2; text-align: right; }
+  .stats .dotnum { font-size: 30px; }
+  text.lbl { font: 500 11px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--bg); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+  .node { cursor: pointer; transition: opacity .25s; }
+  .link { transition: opacity .25s, stroke-width .25s; }
+  .dim { opacity: .12; }
+  .tnode circle { stroke-width: 1.5px; cursor: pointer; }
+  .tnode text { font: 12px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--bg); stroke-width: 3px; }
+  .tnode text.sub { font: 10.5px var(--mono); fill: var(--ink-3); }
+  .tlink { fill: none; stroke: var(--ink-3); stroke-opacity: .45; stroke-width: 1.2px; }
+  .panel h2 { font-size: 17px; }
+  .panel table td { font-size: 12.5px; padding: 6px 8px; }
+  @media (max-width: 900px) { .stage { grid-template-columns: 1fr; grid-template-rows: 1fr 40%; inset: 110px 10px 10px 10px; } body { overflow: auto; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="6" r="1.6"/><circle cx="20" cy="6" r="1.6"/><circle cx="4" cy="18" r="1.6"/><circle cx="20" cy="18" r="1.6"/><path d="M5.3 7l4.4 3.3M18.7 7l-4.4 3.3M5.3 17l4.4-3.3M18.7 17l-4.4-3.3"/></svg>세계관 그래프</div>
+  <nav class="nav" id="viewNav"><button data-v="force" class="on">관계도</button><button data-v="tree">가로 트리</button></nav>
+  <div class="tools"><button class="btn sm" id="reload" title="다시 불러오기">↻</button><a class="btn sm" id="dashLink" href="/">대시보드</a><span id="themeSlot"></span></div>
+</div>
+<div class="stage" id="stage">
+  <section class="card canvas" id="canvas">
+    <div class="ctrl" id="ctrl"></div>
+    <div class="stats" id="stats"></div>
+    <svg id="svg"></svg>
+    <div class="legend" id="legend"></div>
+  </section>
+  <section class="card panel" id="panel"></section>
+</div>
+<script>
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const TYPE_KO = { place: "장소", person: "인물", faction: "세력", object: "사물", practice: "관습·제도", event: "사건" };
+const ST_KO = { canon: "정전", draft: "미확정", apocrypha: "이설" };
+const SYM = { place: d3.symbolCircle, person: d3.symbolDiamond, faction: d3.symbolSquare, object: d3.symbolTriangle, practice: d3.symbolStar, event: d3.symbolWye };
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const stColor = (s) => css({ canon: "--t", draft: "--o", apocrypha: "--b" }[s] || "--ink-3");
+const CAT_COL = ["--o", "--b", "--t", "--r", "--g", "--ink-2"];
+let D = null, view = "force", opt = { tree: "class", run: "", ideas: "none", tensions: true, q: "" }, sim = null;
+try { Object.assign(opt, JSON.parse(localStorage.getItem("wb-graph") || "{}")); view = localStorage.getItem("wb-graph-view") || "force"; } catch (e) {}
+const save = () => { try { localStorage.setItem("wb-graph", JSON.stringify(opt)); localStorage.setItem("wb-graph-view", view); } catch (e) {} };
+
+async function load() {
+  if (window.WB_DATA && !load.fetched) { D = window.WB_DATA; document.getElementById("reload").hidden = true; document.getElementById("dashLink").hidden = true; }
+  else { D = await (await fetch("/api/graph")).json(); load.fetched = true; }
+  if (!opt.run || !D.runs.some((r) => r.id === opt.run)) opt.run = (D.runs.find((r) => Object.keys(r.reviews).length) || D.runs[0])?.id || "";
+  draw();
+}
+
+function controls() {
+  const runs = D.runs.map((r) => `<option value="${r.id}" ${r.id === opt.run ? "selected" : ""}>${r.id}</option>`).join("");
+  const c = document.getElementById("ctrl");
+  c.innerHTML = view === "force"
+    ? `<input id="q" placeholder="개체 검색" value="${esc(opt.q)}">
+       <select id="ideas"><option value="none">아이디어 숨김</option><option value="top" ${opt.ideas === "top" ? "selected" : ""}>상위 아이디어 겹쳐 보기</option><option value="all" ${opt.ideas === "all" ? "selected" : ""}>모든 아이디어</option></select>
+       ${runs ? `<select id="run">${runs}</select>` : ""}
+       <select id="tens"><option value="1">모순 선 표시</option><option value="0" ${opt.tensions ? "" : "selected"}>모순 선 숨김</option></select>`
+    : `<select id="tree"><option value="class" ${opt.tree === "class" ? "selected" : ""}>분류 (상태 → 유형 → 개체 → 연료)</option><option value="lineage" ${opt.tree === "lineage" ? "selected" : ""}>계보 (씨앗 → 파생)</option><option value="bs" ${opt.tree === "bs" ? "selected" : ""}>브레인스토밍 (부문 → 렌즈 → 아이디어 / 뼈대)</option></select>
+       ${opt.tree === "bs" && runs ? `<select id="run">${runs}</select>` : ""}
+       <button class="btn sm" id="expandAll">모두 펼치기</button><button class="btn sm" id="collapseAll">접기</button>`;
+  const on = (id, ev, fn) => { const el = document.getElementById(id); if (el) el[ev] = fn; };
+  on("q", "oninput", (e) => { opt.q = e.target.value; highlightSearch(); save(); });
+  on("ideas", "onchange", (e) => { opt.ideas = e.target.value; save(); draw(); });
+  on("run", "onchange", (e) => { opt.run = e.target.value; save(); draw(); });
+  on("tens", "onchange", (e) => { opt.tensions = e.target.value === "1"; save(); draw(); });
+  on("tree", "onchange", (e) => { opt.tree = e.target.value; save(); draw(); });
+  on("expandAll", "onclick", () => tree.all(true));
+  on("collapseAll", "onclick", () => tree.all(false));
+}
+
+function legend() {
+  const L = document.getElementById("legend");
+  const st = Object.entries(ST_KO).map(([k, v]) => `<span><i style="background:${stColor(k)}"></i>${v}</span>`).join("");
+  const sh = Object.entries(TYPE_KO).map(([k, v]) => `<span><svg width="12" height="12" viewBox="-6 -6 12 12"><path d="${d3.symbol(SYM[k], 40)()}" fill="var(--ink-2)"/></svg>${v}</span>`).join("");
+  L.innerHTML = view === "force" ? `${st}${sh}<span><b style="border-color:var(--ink-3)"></b>연결</span><span><b style="border-color:var(--r);border-top-style:dashed"></b>모순</span><span><b style="border-color:var(--t);border-top-style:dotted"></b>화해 파생</span>`
+    : `${st}<span><i style="background:var(--r)"></i>모순</span><span><i style="background:var(--ink)"></i>분기(눌러서 접기·펼치기)</span>`;
+}
+
+function stats() {
+  const n = D.nodes, t = D.tensions;
+  document.getElementById("stats").innerHTML = `<div class="dotnum">${String(n.length).padStart(2, "0")}</div><div class="faint mono" style="font-size:11px">개체 · 모순 ${t.length} · 미해결 ${t.filter((x) => x.status === "open").length}</div>`;
+}
+
+function draw() {
+  document.querySelectorAll("#viewNav button").forEach((b) => b.classList.toggle("on", b.dataset.v === view));
+  controls(); legend(); stats();
+  if (sim) sim.stop();
+  const svg = d3.select("#svg"); svg.selectAll("*").remove();
+  if (!D.nodes.length && !(view === "tree" && opt.tree === "bs" && D.runs.length)) {
+    svg.append("text").attr("x", "50%").attr("y", "50%").attr("text-anchor", "middle").attr("class", "lbl").text("아직 개체가 없다 — 대시보드에서 생성한다");
+    return;
+  }
+  view === "force" ? force(svg) : tree.draw(svg);
+}
+
+// ───────── 관계도 (힘 기반) ─────────
+function force(svg) {
+  const { width: W, height: H } = svg.node().getBoundingClientRect();
+  const nodes = D.nodes.map((n) => ({ ...n, kind: "ent" }));
+  const byId = new Map(nodes.map((n) => [n.id, n]));
+  let edges = D.edges.filter((e) => opt.tensions || e.kind !== "tension").map((e) => ({ ...e }));
+  const run = D.runs.find((r) => r.id === opt.run);
+  if (run && opt.ideas !== "none") {
+    const cats = run.categories.map((c) => c.name);
+    const top = new Set(Object.values(run.reviews).flatMap((r) => r.top));
+    run.ideas.filter((i) => opt.ideas === "all" || top.has(i.id)).forEach((i) => {
+      const n = { ...i, kind: "idea", name: i.title, color: css(CAT_COL[cats.indexOf(i.cat) % 6]) };
+      nodes.push(n); byId.set(i.id, n);
+      i.involves.filter((x) => byId.has(x) && byId.get(x).kind === "ent").forEach((x) => edges.push({ source: i.id, target: x, kind: "idea" }));
+    });
+  }
+  edges = edges.filter((e) => byId.has(e.source) && byId.has(e.target));
+  const deg = {}; edges.forEach((e) => { deg[e.source] = (deg[e.source] || 0) + 1; deg[e.target] = (deg[e.target] || 0) + 1; });
+  const size = (n) => n.kind === "idea" ? 40 : [0, 420, 260, 150][n.tier || 3] + (deg[n.id] || 0) * 18;
+
+  const g = svg.append("g");
+  svg.call(d3.zoom().scaleExtent([0.2, 4]).on("zoom", (ev) => g.attr("transform", ev.transform)));
+  const defs = svg.append("defs");
+  defs.append("marker").attr("id", "arr").attr("viewBox", "0 -4 8 8").attr("refX", 14).attr("markerWidth", 7).attr("markerHeight", 7).attr("orient", "auto")
+    .append("path").attr("d", "M0,-4L8,0L0,4").attr("fill", css("--t"));
+  const link = g.append("g").selectAll("line").data(edges).join("line").attr("class", "link")
+    .attr("stroke", (e) => e.kind === "tension" ? css("--r") : e.kind === "spawn" ? css("--t") : css("--ink-3"))
+    .attr("stroke-opacity", (e) => e.kind === "idea" ? .25 : e.kind === "link" ? .5 : .85)
+    .attr("stroke-width", (e) => e.kind === "tension" ? 1.8 : 1.2)
+    .attr("stroke-dasharray", (e) => e.kind === "tension" ? (e.status === "open" ? "6 4" : "2 4") : e.kind === "spawn" ? "1 3" : null)
+    .attr("marker-end", (e) => e.kind === "spawn" ? "url(#arr)" : null);
+  const node = g.append("g").selectAll("g").data(nodes).join("g").attr("class", "node")
+    .call(d3.drag().on("start", (ev, d) => { if (!ev.active) sim.alphaTarget(.3).restart(); d.fx = d.x; d.fy = d.y; })
+      .on("drag", (ev, d) => { d.fx = ev.x; d.fy = ev.y; }).on("end", (ev, d) => { if (!ev.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }));
+  node.append("path").attr("d", (d) => d3.symbol(d.kind === "idea" ? d3.symbolCircle : SYM[d.type] || d3.symbolCircle, size(d))())
+    .attr("fill", (d) => d.kind === "idea" ? d.color : stColor(d.status)).attr("fill-opacity", (d) => d.kind === "idea" ? .55 : .9)
+    .attr("stroke", css("--bg")).attr("stroke-width", 1.5);
+  node.filter((d) => d.kind === "ent" && d.tension && d.tension.length).append("circle").attr("r", (d) => Math.sqrt(size(d)) * .85 + 4)
+    .attr("fill", "none").attr("stroke", css("--r")).attr("stroke-width", 1).attr("stroke-dasharray", "2 3")
+    .append("animateTransform").attr("attributeName", "transform").attr("type", "rotate").attr("from", "0").attr("to", "360").attr("dur", "14s").attr("repeatCount", "indefinite");
+  node.filter((d) => d.kind === "ent").append("text").attr("class", "lbl").attr("dy", (d) => Math.sqrt(size(d)) * .7 + 13).attr("text-anchor", "middle").text((d) => d.name);
+  node.append("title").text((d) => d.kind === "idea" ? `${d.cat}›${d.lens}: ${d.title}` : `${d.name} (${TYPE_KO[d.type] || d.type}, ${ST_KO[d.status]})`);
+
+  const nb = new Map(nodes.map((n) => [n.id, new Set([n.id])]));
+  edges.forEach((e) => { nb.get(e.source).add(e.target); nb.get(e.target).add(e.source); });
+  node.on("mouseenter", (ev, d) => { node.classed("dim", (n) => !nb.get(d.id).has(n.id)); link.classed("dim", (e) => e.source.id !== d.id && e.target.id !== d.id); })
+    .on("mouseleave", () => { node.classed("dim", false); link.classed("dim", false); highlightSearch(); })
+    .on("click", (ev, d) => panel(d));
+
+  sim = d3.forceSimulation(nodes)
+    .force("link", d3.forceLink(edges).id((d) => d.id).distance((e) => e.kind === "idea" ? 55 : e.kind === "tension" ? 170 : 130).strength((e) => e.kind === "idea" ? .5 : .35))
+    .force("charge", d3.forceManyBody().strength((d) => d.kind === "idea" ? -30 : -460))
+    .force("center", d3.forceCenter(W / 2, H / 2)).force("x", d3.forceX(W / 2).strength(.04)).force("y", d3.forceY(H / 2).strength(.05))
+    .force("collide", d3.forceCollide((d) => Math.sqrt(size(d)) * .7 + (d.kind === "idea" ? 2 : 16)))
+    .on("tick", () => {
+      link.attr("x1", (e) => e.source.x).attr("y1", (e) => e.source.y).attr("x2", (e) => e.target.x).attr("y2", (e) => e.target.y);
+      node.attr("transform", (d) => `translate(${d.x},${d.y})`);
+    });
+  // 등장 연출: 중심에서 퍼져 나간다
+  nodes.forEach((n, i) => { n.x = W / 2 + Math.cos(i) * 8; n.y = H / 2 + Math.sin(i) * 8; });
+  force.node = node;
+  highlightSearch();
+}
+function highlightSearch() {
+  if (view !== "force" || !force.node) return;
+  const q = opt.q.trim().toLowerCase();
+  force.node.classed("dim", (d) => q && !(String(d.name) + d.id).toLowerCase().includes(q));
+}
+
+// ───────── 가로 트리 (접고 펼치기) ─────────
+const tree = {
+  root: null,
+  build() {
+    const ents = D.nodes, byId = new Map(ents.map((n) => [n.id, n]));
+    const E = (n, kids) => ({ name: n.name, sub: n.id, kind: "ent", ref: n, children: kids });
+    if (opt.tree === "class") {
+      return { name: "볼트", sub: `${ents.length} 개체`, kind: "root", children: Object.keys(ST_KO).filter((s) => ents.some((e) => e.status === s)).map((s) => ({
+        name: ST_KO[s], kind: "status", status: s, sub: `${ents.filter((e) => e.status === s).length}`, children: [...new Set(ents.filter((e) => e.status === s).map((e) => e.type))].map((t) => ({
+          name: TYPE_KO[t] || t, kind: "type", sub: t, children: ents.filter((e) => e.status === s && e.type === t).map((e) => E(e,
+            Object.entries(e.fields || {}).map(([k, v]) => ({ name: `${k}: ${v}`, kind: "field" })))) })) })) };
+    }
+    if (opt.tree === "lineage") {
+      const tens = new Map(D.tensions.map((t) => [t.id, t]));
+      const kids = new Map();
+      const push = (p, c) => { if (!kids.has(p)) kids.set(p, []); kids.get(p).push(c); };
+      ents.forEach((e) => {
+        const o = e.origin;
+        if (o && byId.has(o)) push(o, e.id);
+        else if (o && tens.has(o)) push("T:" + o, e.id);
+        else push("ROOT", e.id);
+      });
+      D.tensions.filter((t) => kids.has("T:" + t.id)).forEach((t) => { const p = t.entities.find((x) => byId.has(x)); push(p || "ROOT", "T:" + t.id); });
+      const seen = new Set();
+      const mk = (id) => {
+        if (seen.has(id)) return null; seen.add(id);
+        const ch = (kids.get(id) || []).map(mk).filter(Boolean);
+        if (id.startsWith("T:")) { const t = tens.get(id.slice(2)); return { name: `${t.id} ${t.kind || "모순"}`, sub: t.device || t.claims.join(" ↔ "), kind: "tension", ref: t, children: ch }; }
+        return E(byId.get(id), ch);
+      };
+      return { name: "씨앗", sub: "기원 없는 개체", kind: "root", children: (kids.get("ROOT") || []).map(mk).filter(Boolean) };
+    }
+    const run = D.runs.find((r) => r.id === opt.run);
+    if (!run) return { name: "브레인스토밍 없음", kind: "root", children: [] };
+    const byIdea = new Map(run.ideas.map((i) => [i.id, i]));
+    const I = (i, rv) => ({ name: i.title, sub: `${rv && rv.scores[i.id] != null ? rv.scores[i.id] + "점 · " : ""}${i.id}`, kind: rv && rv.rejected.includes(i.id) ? "rejected" : rv && rv.top.includes(i.id) ? "top" : "idea", ref: i });
+    return { name: run.id, sub: `${run.ideas.length} 아이디어`, kind: "root", children: [
+      ...run.categories.map((c) => { const rv = run.reviews[c.name]; return { name: c.name, kind: "cat", sub: rv ? `상위 ${rv.top.length} · 군집 ${rv.clusters.length}` : "미검토", children: c.lenses.map((l) => ({
+        name: l, kind: "lens", sub: `${run.ideas.filter((i) => i.cat === c.name && i.lens === l).length}`, children: run.ideas.filter((i) => i.cat === c.name && i.lens === l)
+          .sort((a, b) => ((rv && rv.scores[b.id]) || 0) - ((rv && rv.scores[a.id]) || 0)).map((i) => I(i, rv)) })) }; }),
+      ...(run.skeletons.length ? [{ name: "시나리오 뼈대", kind: "cat", sub: `${run.skeletons.length}`, children: run.skeletons.map((s, n) => ({ name: `${n + 1}. ${s.title}`, sub: s.logline, kind: "skeleton", ref: s,
+        children: s.ideas.map((id) => byIdea.get(id)).filter(Boolean).map((i) => I(i, run.reviews[i.cat])) })) }] : [])] };
+  },
+  all(open) {
+    if (!this.root) return;
+    this.root.each((d) => { if (open) { if (d._children) { d.children = d._children; d._children = null; } } else if (d.depth >= 1 && d.children) { d._children = d.children; d.children = null; } });
+    this.update(this.root, true);
+  },
+  fit() {  // 펼친 트리 전체가 화면에 들어오게 확대·이동
+    const b = this.g.node().getBBox();
+    if (!b.width) return;
+    const k = Math.min(1.1, (this.W - 80) / b.width, (this.H - 120) / b.height);
+    const t = d3.zoomIdentity.translate((this.W - b.width * k) / 2 - b.x * k, (this.H - b.height * k) / 2 - b.y * k + 20).scale(k);
+    this.svg.transition().duration(500).call(this.zoom.transform, t);
+  },
+  draw(svg) {
+    const { width: W, height: H } = svg.node().getBoundingClientRect();
+    this.svg = svg; this.W = W; this.H = H;
+    this.g = svg.append("g");
+    this.zoom = d3.zoom().scaleExtent([0.2, 3]).on("zoom", (ev) => this.g.attr("transform", ev.transform));
+    svg.call(this.zoom).call(this.zoom.transform, d3.zoomIdentity.translate(60, H / 2));
+    this.gl = this.g.append("g"); this.gn = this.g.append("g");
+    this.root = d3.hierarchy(this.build());
+    this.root.x0 = 0; this.root.y0 = 0;
+    let i = 0; this.root.each((d) => { d.id = i++; if (d.depth >= (opt.tree === "class" ? 3 : 2) && d.children) { d._children = d.children; d.children = null; } });
+    this.update(this.root, true);
+  },
+  color(d) {
+    const k = d.data.kind;
+    if (k === "ent") return stColor(d.data.ref.status);
+    if (k === "status") return stColor(d.data.status);
+    if (k === "tension" || k === "rejected") return css("--r");
+    if (k === "top" || k === "skeleton") return css("--o");
+    if (k === "field") return css("--ink-3");
+    return css("--ink");
+  },
+  update(src, fit) {
+    const layout = d3.tree().nodeSize([24, 210]);
+    layout(this.root);
+    const nodes = this.root.descendants(), links = this.root.links(), dur = 450;
+    const diag = d3.linkHorizontal().x((d) => d.y).y((d) => d.x);
+    const n = this.gn.selectAll("g.tnode").data(nodes, (d) => d.id);
+    const ne = n.enter().append("g").attr("class", "tnode").attr("transform", `translate(${src.y0},${src.x0})`).attr("opacity", 0)
+      .on("click", (ev, d) => { if (d.children) { d._children = d.children; d.children = null; } else if (d._children) { d.children = d._children; d._children = null; } this.update(d); if (d.data.ref) panel(d.data.ref.kind ? d.data.ref : { ...d.data.ref, kind: d.data.kind === "ent" ? "ent" : d.data.kind }); });
+    ne.append("circle").attr("r", 5);
+    ne.append("text").attr("dy", "0.32em").attr("x", (d) => (d.children || d._children ? -10 : 10)).attr("text-anchor", (d) => (d.children || d._children ? "end" : "start"))
+      .text((d) => d.data.name.length > 34 ? d.data.name.slice(0, 33) + "…" : d.data.name);
+    ne.filter((d) => d.data.sub && !(d.children || d._children)).append("text").attr("class", "sub").attr("dy", "1.5em").attr("x", 10)
+      .text((d) => String(d.data.sub).slice(0, 48));
+    const nu = ne.merge(n);
+    nu.transition().duration(dur).attr("transform", (d) => `translate(${d.y},${d.x})`).attr("opacity", 1);
+    nu.select("circle").attr("fill", (d) => (d._children ? this.color(d) : css("--bg"))).attr("stroke", (d) => this.color(d))
+      .attr("r", (d) => d.data.kind === "field" ? 3 : d.data.kind === "root" ? 7 : 5);
+    nu.select("text").style("text-decoration", (d) => d.data.kind === "rejected" ? "line-through" : null);
+    n.exit().transition().duration(dur).attr("transform", `translate(${src.y},${src.x})`).attr("opacity", 0).remove();
+    const l = this.gl.selectAll("path.tlink").data(links, (d) => d.target.id);
+    l.enter().insert("path").attr("class", "tlink").attr("d", () => { const o = { x: src.x0, y: src.y0 }; return diag({ source: o, target: o }); })
+      .merge(l).transition().duration(dur).attr("d", diag);
+    l.exit().transition().duration(dur).attr("d", () => { const o = { x: src.x, y: src.y }; return diag({ source: o, target: o }); }).remove();
+    nodes.forEach((d) => { d.x0 = d.x; d.y0 = d.y; });
+    if (fit) setTimeout(() => this.fit(), dur + 30);
+  },
+};
+
+// ───────── 상세 패널 ─────────
+function panel(d) {
+  const P = document.getElementById("panel");
+  if (d.kind === "idea" || d.pitch) {
+    P.innerHTML = `<span class="chip o">${esc(d.cat)} › ${esc(d.lens)}</span><h2 style="margin-top:10px">${esc(d.title)}</h2><p class="faint mono">${esc(d.id)}</p><p>${esc(d.pitch)}</p>
+      <h3>관련 개체</h3><p>${(d.involves || []).map((x) => `<span class="chip">${esc(x)}</span>`).join(" ")}</p>${d.new && d.new.length ? `<h3>필요한 새 개체</h3><p>${d.new.map(esc).join(", ")}</p>` : ""}`;
+    return;
+  }
+  if (d.claims) {
+    P.innerHTML = `<span class="chip r">${esc(d.status)}</span><h2 style="margin-top:10px">${esc(d.id)}</h2><p><b>${esc(d.claims[0])}</b> ↔ <b>${esc(d.claims[1] || "")}</b></p>
+      ${d.device ? `<p><span class="faint">화해 장치</span> ${esc(d.device)}</p>` : ""}${d.explanation ? `<p class="muted">${esc(d.explanation)}</p>` : ""}<p>${d.entities.map((x) => `<span class="chip">${esc(x)}</span>`).join(" ")}</p>`;
+    return;
+  }
+  if (d.hook) {
+    P.innerHTML = `<span class="chip o">시나리오 뼈대</span><h2 style="margin-top:10px">${esc(d.title)}</h2><p class="muted">${esc(d.logline)}</p>
+      <p><b>도입 훅</b> ${esc(d.hook)}</p><p><b>중심 갈등</b> ${esc(d.conflict)}</p><p><b>중반 반전</b> ${esc(d.twist)}</p><p><b>클라이맥스 딜레마</b> ${esc(d.dilemma)}</p>
+      <h3>새 개체 후보</h3><ul>${d.new_entities.map((e) => `<li>${esc(e.name)} <span class="faint">(${esc(e.type)})</span></li>`).join("")}</ul>`;
+    return;
+  }
+  const f = (d.allfields || []).map((x) => `<tr><td>${esc(x.key)}</td><td>${esc(x.value)}</td><td class="tag-${esc(x.tag)}">${esc(x.tag)}</td></tr>`).join("");
+  P.innerHTML = `<div class="row"><span class="chip st-${d.status}">${ST_KO[d.status]}</span><span class="chip">${esc(TYPE_KO[d.type] || d.type)}</span><span class="chip">tier ${esc(d.tier)}</span></div>
+    <h2 style="margin-top:10px">${esc(d.name)}</h2><p class="faint mono">${esc(d.id)}${d.origin ? " · 기원 " + esc(d.origin) : ""}</p>
+    <p class="muted">${esc(d.anchor)}</p>${(d.tension || []).length ? `<p>${d.tension.map((t) => `<span class="chip r">${esc(t)}</span>`).join(" ")}</p>` : ""}
+    <div class="prose">${esc(d.narrative || "").split(/\n\s*\n/).map((p) => `<p>${p}</p>`).join("")}</div><table>${f}</table>`;
+}
+
+document.getElementById("viewNav").onclick = (e) => { if (e.target.dataset.v) { view = e.target.dataset.v; save(); draw(); } };
+document.getElementById("reload").onclick = () => load();
+WBTheme.mount(document.getElementById("themeSlot"));
+// 테마가 바뀌면 색을 다시 칠한다 (색은 CSS 변수에서 읽는다)
+new MutationObserver(() => draw()).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+addEventListener("resize", () => { clearTimeout(window._rz); window._rz = setTimeout(draw, 200); });
+document.getElementById("panel").innerHTML = `<h2>세계관 그래프</h2><p class="muted">노드를 누르면 상세가 여기 뜬다.</p>
+  <h3>관계도</h3><p class="muted">개체(모양=유형, 색=상태, 크기=tier·연결 수), 연결(links), 모순(빨간 점선, 미해결은 긴 점선), 화해 파생(청록 화살표). 브레인스토밍 아이디어를 겹쳐 볼 수 있다.</p>
+  <h3>가로 트리</h3><p class="muted">분류·계보·브레인스토밍 세 가지 계층. 분기 노드를 눌러 접고 펼친다.</p>`;
+load();
+</script>
+</body>
+</html>

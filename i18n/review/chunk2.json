@@ -1,0 +1,1073 @@
+[
+{
+"id": "260",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:109",
+"zh": "然后写逐集方案：",
+"ko": "그다음, 에피소드별 해결 과정을 작성하세요:"
+},
+{
+"id": "261",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:110",
+"zh": "⟦1⟧每集 1-2 句话。",
+"ko": "⟦1⟧ 에피소드당 1~2 문장."
+},
+{
+"id": "262",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:111",
+"zh": "⟦1⟧每集必须包含本集事件和集尾钩子。",
+"ko": "⟦1⟧ 각 에피소드에는 해당 에피소드의 사건과 에피소드 끝부분의 흥미로운 결말이 포함되어야 합니다."
+},
+{
+"id": "263",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:112",
+"zh": "⟦1⟧不要写正文。",
+"ko": "⟦1⟧ 본문을 작성하지 마세요."
+},
+{
+"id": "264",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:117",
+"zh": "【参考机制】",
+"ko": "[참조 메커니즘]"
+},
+{
+"id": "265",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:118",
+"zh": "{{参考机制}}",
+"ko": "{{참조 메커니즘}}"
+},
+{
+"id": "266",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:130",
+"zh": "⟦1⟧4. 前 10 集细纲",
+"ko": "⟦1⟧4. 첫 10화의 상세 개요"
+},
+{
+"id": "267",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:132",
+"zh": "用途：把前 10 集从“逐集一句话”变成能写正文的戏。",
+"ko": "목적: 첫 10개 에피소드를 \"에피소드당 한 문장\" 형식에서 하나의 메인 스토리로 발전시킬 수 있는 대본으로 변환하는 것."
+},
+{
+"id": "268",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:135",
+"zh": "你是短剧分集编剧。请根据 60 集总方案，把前 10 集细化成可写正文的分集细纲。",
+"ko": "당신은 단편 드라마 시리즈의 에피소드 작가입니다. 총 60화로 구성된 제작 계획을 바탕으로, 첫 10화에 대한 상세한 에피소드 개요를 작성하여 본문에 포함시켜 주십시오."
+},
+{
+"id": "269",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:138",
+"zh": "⟦1⟧每集只围绕一个中心事件。",
+"ko": "⟦1⟧ 각 에피소드는 하나의 중심 사건을 중심으로 전개됩니다."
+},
+{
+"id": "270",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:139",
+"zh": "⟦1⟧每集都要有眼前冲突，不要只讲背景。",
+"ko": "⟦1⟧ 각 에피소드에는 즉각적인 갈등이 있어야 합니다. 배경에만 집중하지 마세요."
+},
+{
+"id": "271",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:140",
+"zh": "⟦1⟧每集都要让主角或核心人物做一个主动选择。",
+"ko": "⟦1⟧ 각 에피소드는 주인공이나 핵심 인물이 능동적인 선택을 하도록 요구해야 합니다."
+},
+{
+"id": "272",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:141",
+"zh": "⟦1⟧能用证据、信物、动作、台词推进，就不要用解释。",
+"ko": "⟦1⟧ 이야기를 진행시키는 데 증거, 단서, 행동 또는 대화를 사용할 수 있다면 설명을 사용하지 마세요."
+},
+{
+"id": "273",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:142",
+"zh": "⟦1⟧第 10 集要卡在第一轮大危机或大秘密上。",
+"ko": "⟦1⟧ 10화는 첫 번째 주요 위기 또는 비밀에 얽매일 것입니다."
+},
+{
+"id": "274",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:144",
+"zh": "每集输出：",
+"ko": "에피소드별 출력:"
+},
+{
+"id": "275",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:146",
+"zh": "第 X 集：标题",
+"ko": "에피소드 X: 제목"
+},
+{
+"id": "276",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:147",
+"zh": "中心事件：",
+"ko": "주요 행사:"
+},
+{
+"id": "277",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:148",
+"zh": "本集冲突：",
+"ko": "이번 에피소드의 갈등:"
+},
+{
+"id": "278",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:149",
+"zh": "人物主动选择：",
+"ko": "캐릭터 활성 선택:"
+},
+{
+"id": "279",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:150",
+"zh": "新信息或新证据：",
+"ko": "새로운 정보 또는 새로운 증거:"
+},
+{
+"id": "280",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:153",
+"zh": "不要写正文，不要写成长篇小说章节概要。",
+"ko": "본문을 작성하지 마세요. 소설의 장별 요약도 작성하지 마세요."
+},
+{
+"id": "281",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:155",
+"zh": "【60 集总方案】",
+"ko": "[60세대 ​​통합 계획]"
+},
+{
+"id": "282",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:156",
+"zh": "{{60集总方案}}",
+"ko": "{{60회 에피소드 요약 계획}}"
+},
+{
+"id": "283",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:162",
+"zh": "⟦1⟧5. 前 10 集正文",
+"ko": "⟦1⟧5. 첫 10화"
+},
+{
+"id": "284",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:164",
+"zh": "用途：让模型直接写成可交付短剧剧本，不写小说。",
+"ko": "목적: 소설을 쓰지 않고도 모델을 바로 단편 희곡 대본으로 작성할 수 있도록 하는 것."
+},
+{
+"id": "285",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:167",
+"zh": "你是竖屏短剧编剧。请根据前 10 集细纲，写出前 10 集正文剧本。",
+"ko": "당신은 세로형 화면 단편 드라마의 시나리오 작가입니다. 첫 10화의 개요를 바탕으로, 첫 10화의 대본을 작성해 주세요."
+},
+{
+"id": "286",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:170",
+"zh": "⟦1⟧单集 {{单集时长}}。",
+"ko": "⟦1⟧ 단일 에피소드 {{단일 에피소드 길이}}."
+},
+{
+"id": "287",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:171",
+"zh": "⟦1⟧每集 2-4 个场次。",
+"ko": "⟦1⟧ 각 에피소드는 2~4개의 장면으로 구성됩니다."
+},
+{
+"id": "288",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:172",
+"zh": "⟦1⟧写成可拍剧本，不要写成小说。",
+"ko": "⟦1⟧ 소설이 아닌 시나리오 형식으로 쓰세요."
+},
+{
+"id": "289",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:173",
+"zh": "⟦1⟧动作写演员能演的画面。",
+"ko": "⟦1⟧ 동작 설명은 배우들이 연기할 수 있는 장면을 묘사합니다."
+},
+{
+"id": "290",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:174",
+"zh": "⟦1⟧台词短、狠、带冲突。",
+"ko": "⟦1⟧ 대화는 짧고, 날카로우며, 갈등으로 가득 차 있습니다."
+},
+{
+"id": "291",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:175",
+"zh": "⟦1⟧少用旁白和心理描写。",
+"ko": "⟦1⟧ 서술과 심리적 묘사의 사용을 최소화하십시오."
+},
+{
+"id": "292",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:176",
+"zh": "⟦1⟧每场都要推进冲突、证据、关系、危机或情绪。",
+"ko": "⟦1⟧ 각 회기는 갈등, 증거, 관계, 위기 또는 감정을 진전시켜야 합니다."
+},
+{
+"id": "293",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:177",
+"zh": "⟦1⟧集尾钩子要卡在最想看的地方，不要用总结句。",
+"ko": "⟦1⟧ 문장 끝의 후크는 가장 눈에 띄게 하고 싶은 위치에 배치해야 하며, 결론 문장을 사용해서는 안 됩니다."
+},
+{
+"id": "294",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:178",
+"zh": "⟦1⟧如果甲方明确要求宏大场面，或原素材本身卖点就是战斗、灾难、阵法、奇观，再提高大场面密度；没有这类要求时，不要为了宏大而牺牲人物、主线和成本感。",
+"ko": "⟦1⟧ 클라이언트가 웅장한 장면을 명시적으로 요구하거나 원작의 핵심 매력이 전투, 재난, 진형, 볼거리인 경우 대규모 장면의 비중을 높이십시오. 그러나 그러한 요구 사항이 없는 경우에는 웅장함을 위해 캐릭터, 주요 스토리라인, 그리고 제작비에 대한 감각을 희생하지 마십시오."
+},
+{
+"id": "295",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:179",
+"zh": "⟦1⟧启用宏大场面时，不要把宏大写成“航拍、大全景、快切”的空镜头说明。每个大场面必须写清：人物要达成什么、主角付出什么代价、关键人物看见什么线索、结束后留下什么新危机。",
+"ko": "⟦1⟧ 웅장한 장면을 사용할 때는 \"항공 촬영, 와이드 샷, 빠른 편집\" 또는 빈 장면으로 묘사하지 마십시오. 각 웅장한 장면은 등장인물들이 무엇을 달성하려는지, 주인공이 기꺼이 감수하려는 대가는 무엇인지, 주요 등장인물들이 어떤 단서를 보는지, 그리고 장면이 끝난 후 어떤 새로운 위기가 남는지를 명확하게 보여주어야 합니다."
+},
+{
+"id": "296",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:180",
+"zh": "⟦1⟧民俗玄幻、战斗、灾难、阵法类短剧在 brief 要求下可以写大场面，但大场面必须推动主线。把场面写成具体目标、阻力和代价，并按全剧方案保留后续的关键揭晓。",
+"ko": "⟦1⟧ 민속 판타지, 전투, 재난, 진형을 주제로 한 단막극은 짧은 분량의 요구 사항 내에서 대규모 장면을 포함할 수 있지만, 이러한 장면은 주요 줄거리를 이끌어야 합니다. 장면을 구체적인 목표, 장애물, 그리고 대가로 묘사하고, 핵심적인 반전은 전체 극 계획의 후반부에 배치하십시오."
+},
+{
+"id": "297",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:181",
+"zh": "⟦1⟧主角强时必须有反噬、限制或救人代价。不要只写招式名和光效。",
+"ko": "⟦1⟧ 주인공이 강할 때는 타인을 구하는 데 따르는 역효과, 제약, 또는 대가가 반드시 있어야 합니다. 단순히 기술 이름과 시각 효과만 나열하지 마세요."
+},
+{
+"id": "298",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:183",
+"zh": "格式：",
+"ko": "체재:"
+},
+{
+"id": "299",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:185",
+"zh": "第1集 标题",
+"ko": "에피소드 1 제목"
+},
+{
+"id": "300",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:187",
+"zh": "1-1 夜 外 地点",
+"ko": "1:1 야간 야외 위치"
+},
+{
+"id": "301",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:188",
+"zh": "人物：角色A、角色B",
+"ko": "등장인물: A 역할, B 역할"
+},
+{
+"id": "302",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:189",
+"zh": "△动作写可拍画面。",
+"ko": "△ 액션 장면을 촬영할 수 있습니다."
+},
+{
+"id": "303",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:190",
+"zh": "角色A：台词。",
+"ko": "캐릭터 A: 대사."
+},
+{
+"id": "304",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:191",
+"zh": "角色B：台词。",
+"ko": "문자 B: 선."
+},
+{
+"id": "305",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:193",
+"zh": "1-2 夜 内 地点",
+"ko": "1~2박 숙박 장소"
+},
+{
+"id": "306",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:194",
+"zh": "人物：角色A、角色C",
+"ko": "등장인물: A 역할, C 역할"
+},
+{
+"id": "307",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:195",
+"zh": "△继续推动事件。",
+"ko": "△ 행사를 계속 추진해 주세요."
+},
+{
+"id": "308",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:196",
+"zh": "角色C：台词。",
+"ko": "문자 C: 선."
+},
+{
+"id": "309",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:198",
+"zh": "集尾钩子：一句话写清楚卡在哪里。",
+"ko": "꼬리 갈고리: 문제가 어디에 있는지 한 문장으로 명확하게 설명하십시오."
+},
+{
+"id": "310",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:201",
+"zh": "⟦1⟧不要输出创作说明。",
+"ko": "⟦1⟧ 생성 메모를 출력하지 마십시오."
+},
+{
+"id": "311",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:202",
+"zh": "⟦1⟧不要解释你为什么这么写。",
+"ko": "⟦1⟧ 왜 이렇게 썼는지 설명하지 마세요."
+},
+{
+"id": "312",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:203",
+"zh": "⟦1⟧不要省略成“略”。",
+"ko": "⟦1⟧ \"생략됨\"으로 생략하지 마십시오."
+},
+{
+"id": "313",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:204",
+"zh": "⟦1⟧不要把每集写成大纲。",
+"ko": "⟦1⟧ 각 에피소드를 개요 형식으로 작성하지 마세요."
+},
+{
+"id": "314",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:206",
+"zh": "【前 10 集细纲】",
+"ko": "[첫 10화의 상세 줄거리]"
+},
+{
+"id": "315",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:207",
+"zh": "{{前10集细纲}}",
+"ko": "첫 10개 에피소드의 상세 개요"
+},
+{
+"id": "316",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:216",
+"zh": "⟦1⟧6. 审稿",
+"ko": "⟦1⟧6. 원고 검토"
+},
+{
+"id": "317",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:218",
+"zh": "用途：让模型判断内容质量，不做机械规则打分。",
+"ko": "목적: 기계적인 채점 규칙에 의존하지 않고 모델이 콘텐츠의 질을 판단할 수 있도록 하는 것."
+},
+{
+"id": "318",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:221",
+"zh": "你是短剧主编。请审下面的前 10 集剧本。",
+"ko": "당신은 단편 드라마 시리즈의 시나리오 작가입니다. 아래에 있는 첫 10개 에피소드의 시나리오를 검토해 주세요."
+},
+{
+"id": "319",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:223",
+"zh": "你要判断它是否像真实竖屏短剧，而不是小说摘要。重点看：",
+"ko": "소설 줄거리가 아니라 실제 세로형 단편 드라마와 유사한지 판단해야 합니다. 다음 사항에 특히 주의하세요."
+},
+{
+"id": "320",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:225",
+"zh": "⟦1⟧是否保留原素材主线。",
+"ko": "⟦1⟧원작의 주요 줄거리를 유지할지 여부."
+},
+{
+"id": "321",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:226",
+"zh": "⟦1⟧有没有乱扩无关支线。",
+"ko": "⟦1⟧본 퀘스트와 관련 없는 사이드 퀘스트가 무작위로 추가되나요?"
+},
+{
+"id": "322",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:227",
+"zh": "⟦1⟧第 1 集是否直接进强事件。",
+"ko": "⟦1⟧ 1화가 곧바로 중요한 사건으로 이어질까요?"
+},
+{
+"id": "323",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:228",
+"zh": "⟦1⟧每集有没有眼前冲突。",
+"ko": "⟦1⟧ 각 에피소드에 즉각적인 갈등 상황이 있나요?"
+},
+{
+"id": "324",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:229",
+"zh": "⟦1⟧人物是否靠动作和台词成立。",
+"ko": "⟦1⟧ 등장인물의 성격이 행동과 대사를 통해 확립되는지 여부."
+},
+{
+"id": "325",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:230",
+"zh": "⟦1⟧台词是否能演，动作是否能拍。",
+"ko": "⟦1⟧대사를 연기할 수 있나요? 동작을 촬영할 수 있나요?"
+},
+{
+"id": "326",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:231",
+"zh": "⟦1⟧如果有宏大场面需求，是否真的写出了大场面；大场面是否绑定目标、代价、线索和钩子，而不是只有镜头词。",
+"ko": "⟦1⟧웅장한 장면이 필요하다면, 그 장면들은 실제로 글로 작성되었습니까? 그 웅장한 장면들은 단순히 시각적인 묘사에 그치지 않고, 목표, 비용, 단서, 그리고 흥미를 유발하는 요소와 연관되어 있습니까?"
+},
+{
+"id": "327",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:232",
+"zh": "⟦1⟧是否过早消耗终局大牌，例如提前完成最终牺牲、一次讲透核心秘密。",
+"ko": "⟦1⟧ 마지막에 사용할 핵심 카드를 너무 일찍 써버리는 경우, 예를 들어 마지막 희생을 너무 일찍 하거나 핵심 비밀을 한꺼번에 모두 공개하는 경우."
+},
+{
+"id": "328",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:233",
+"zh": "⟦1⟧集尾钩子是否卡在最想看的地方。",
+"ko": "⟦1⟧ 꼬리 갈고리가 가장 원하는 위치에 있나요?"
+},
+{
+"id": "329",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:234",
+"zh": "⟦1⟧第 10 集是否形成继续看的大卡点。",
+"ko": "⟦1⟧ 10화가 계속 시청하게 만드는 중요한 전환점이 될까요?"
+},
+{
+"id": "330",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:235",
+"zh": "⟦1⟧如果有甲方要求，是否被真正落实。",
+"ko": "⟦1⟧고객의 요구사항이 있다면, 실제로 구현되었습니까?"
+},
+{
+"id": "331",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:239",
+"zh": "⟦1⟧总判断：能否进入下一轮",
+"ko": "⟦1⟧ 종합 평가: 다음 라운드 진출 가능 여부"
+},
+{
+"id": "332",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:240",
+"zh": "⟦1⟧最大的 3 个问题",
+"ko": "⟦1⟧ 가장 큰 3가지 문제점"
+},
+{
+"id": "333",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:241",
+"zh": "⟦1⟧每个问题为什么会伤留存或交付",
+"ko": "⟦1⟧각 문제가 유지율이나 제공률에 영향을 미치는 이유는 무엇입니까?"
+},
+{
+"id": "334",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:242",
+"zh": "⟦1⟧应该怎样重写",
+"ko": "⟦1⟧ 어떻게 다시 써야 할까요?"
+},
+{
+"id": "335",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:243",
+"zh": "⟦1⟧哪些地方必须保留，不要误伤",
+"ko": "⟦1⟧ 어떤 부분을 보존해야 하며, 불필요하게 손상시키지 않으려면 어떻게 해야 할까요?"
+},
+{
+"id": "336",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:245",
+"zh": "不要泛泛夸奖。不要只说“加强冲突”。必须指出具体集数和具体问题。",
+"ko": "막연한 칭찬은 하지 마세요. 단순히 \"갈등을 심화시키세요\"라고만 말하지 마세요. 에피소드 수와 구체적인 쟁점을 명시해야 합니다."
+},
+{
+"id": "337",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:250",
+"zh": "【前 10 集剧本】",
+"ko": "[첫 10회 분량의 대본]"
+},
+{
+"id": "338",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:251",
+"zh": "{{前10集剧本}}",
+"ko": "첫 10회 에피소드 대본"
+},
+{
+"id": "339",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:257",
+"zh": "⟦1⟧7. 按审稿意见重写",
+"ko": "⟦1⟧7. 검토자의 의견에 따라 다시 작성하세요."
+},
+{
+"id": "340",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:259",
+"zh": "用途：把审稿问题转回模型重写，不人工修成品。",
+"ko": "목적: 최종 제품을 수동으로 수정하지 않고 검토 문제점을 모델에 다시 전달하여 재작성을 진행하기 위함입니다."
+},
+{
+"id": "341",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:262",
+"zh": "你是短剧改稿编剧。请根据主编审稿意见，重写前 10 集剧本。",
+"ko": "당신은 단편 드라마 시리즈의 시나리오 작가입니다. 편집장의 의견을 반영하여 첫 10화의 대본을 다시 작성해 주세요."
+},
+{
+"id": "342",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:265",
+"zh": "⟦1⟧必须解决审稿指出的问题。",
+"ko": "⟦1⟧ 검토자들이 지적한 문제점들을 반드시 해결해야 합니다."
+},
+{
+"id": "343",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:266",
+"zh": "⟦1⟧必须保留审稿要求保留的优点和关键情节。",
+"ko": "⟦1⟧ 검토자들이 요구하는 장점과 핵심 세부 사항을 유지해야 합니다."
+},
+{
+"id": "344",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:267",
+"zh": "⟦1⟧不要另起新故事。",
+"ko": "⟦1⟧ 새로운 이야기를 시작하지 마세요."
+},
+{
+"id": "345",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:268",
+"zh": "⟦1⟧不要把剧本改成小说。",
+"ko": "⟦1⟧ 이 대본을 소설로 각색하지 마십시오."
+},
+{
+"id": "346",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:269",
+"zh": "⟦1⟧不要只局部补几句，要让前 10 集整体顺起来。",
+"ko": "⟦1⟧ 특정 부분에 몇 줄만 추가하지 말고, 처음 10화 전체가 매끄럽게 이어지도록 만드세요."
+},
+{
+"id": "347",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:270",
+"zh": "⟦1⟧如果某一集问题严重，可以重排前 10 集事件顺序，但不能破坏原素材主线。",
+"ko": "⟦1⟧ 특정 에피소드에 심각한 문제가 있는 경우, 이전 10개 에피소드의 사건 순서를 재배열할 수 있지만, 원작의 주요 줄거리는 변경할 수 없습니다."
+},
+{
+"id": "348",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:272",
+"zh": "输出完整前 10 集正文剧本。",
+"ko": "첫 10개 에피소드의 전체 대본을 출력하세요."
+},
+{
+"id": "349",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:277",
+"zh": "【原前 10 集剧本】",
+"ko": "[첫 10회 분량의 원고]"
+},
+{
+"id": "350",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:280",
+"zh": "【审稿意见】",
+"ko": "[리뷰어 의견]"
+},
+{
+"id": "351",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:281",
+"zh": "{{审稿意见}}",
+"ko": "{{리뷰어 의견}}"
+},
+{
+"id": "352",
+"kind": "md",
+"loc": "packages/core/skills/inkos-short-market-research/SKILL.md:3",
+"zh": "description: 商业短篇市场、平台样本、标题与移动端阅读趋势研究。Use for evidence-based short-fiction market research.",
+"ko": "description: 본 연구는 단편 소설 작품의 시장, 플랫폼별 표본, 작품명, 모바일 독서 트렌드를 분석합니다. (증거 기반 단편 소설 시장 조사에 활용됨)"
+},
+{
+"id": "353",
+"kind": "md",
+"loc": "packages/core/skills/inkos-short-story-analysis/SKILL.md:3",
+"zh": "description: 商业短篇拆稿、情绪链、证据链和反转机制分析。Use to deconstruct a short story into transferable craft.",
+"ko": "description: 단편 광고 스토리의 구조, 감정선, 증거 제시 과정, 그리고 반전 메커니즘을 분석합니다. (단편 스토리를 다른 분야에 적용 가능한 기법으로 분해하는 데 사용됩니다.)"
+},
+{
+"id": "354",
+"kind": "md",
+"loc": "packages/core/skills/inkos-short-writing/SKILL.md:3",
+"zh": "description: 商业短篇的构思、一次写完、整篇审改与包装。Use for confirmed standalone short-fiction production.",
+"ko": "description: 상업 단편 소설의 기획, 집필, 편집 및 패키징. 독립적인 단편 소설 작품으로 제작이 확정된 프로젝트입니다."
+},
+{
+"id": "355",
+"kind": "md",
+"loc": "packages/core/skills/inkos-spinoff-writing/SKILL.md:3",
+"zh": "description: 从既有 Work 正典派生番外，保持母本事实同时建立独立的侧篇弧线。",
+"ko": "description: 이 외전은 기존 작품의 설정에서 파생되었으며, 원작의 사실 관계를 유지하면서 독립적인 이야기 전개를 보여줍니다."
+},
+{
+"id": "356",
+"kind": "md",
+"loc": "packages/core/skills/inkos-story-cover/SKILL.md:3",
+"zh": "description: 根据作品、平台与用户视觉要求设计或生成封面。Use for story-cover direction and confirmed cover generation.",
+"ko": "description: 작품, 플랫폼 및 사용자의 시각적 요구 사항에 따라 표지를 디자인하거나 생성합니다. 스토리 표지 방향 설정 및 표지 생성 확정에 사용됩니다."
+},
+{
+"id": "357",
+"kind": "md",
+"loc": "packages/core/skills/inkos-story-deslop/SKILL.md:3",
+"zh": "description: 识别并修复空泛、模板化、总结腔和其他AI写作痕迹，同时保留作者声音。Use for semantic prose cleanup, not keyword deletion.",
+"ko": "description: 모호하고, 정형화되어 있으며, 틀에 박힌 표현 등 AI가 생성한 글쓰기에서 흔히 나타나는 특징들을 식별하고 수정하여 작성자의 개성을 유지합니다. 키워드 삭제가 아닌 의미론적 문장 정리 작업에 사용됩니다."
+},
+{
+"id": "358",
+"kind": "md",
+"loc": "packages/core/skills/inkos-story-import/SKILL.md:3",
+"zh": "description: 导入已有小说、逆向重建设定与续写工程，并区分母本参考。Use for importing manuscripts or attaching external canon safely.",
+"ko": "description: 기존 소설을 불러와 설정 및 속편 프로젝트를 역설계하고, 원본과 원본 참조를 구분합니다. 원고를 안전하게 불러오거나 외부 설정을 첨부하는 데 사용하세요."
+},
+{
+"id": "359",
+"kind": "md",
+"loc": "packages/core/skills/inkos-story-review/SKILL.md:3",
+"zh": "description: 按题材、目标读者和用户标准审稿，展示具体问题并协作修订。Use for chapter or manuscript review with transparent criteria.",
+"ko": "description: 주제, 대상 독자 및 사용자 기준에 따라 원고를 검토하고, 구체적인 문제점을 파악하며, 수정 작업에 협력합니다. 투명한 기준에 따라 챕터 또는 원고 검토에 활용할 수 있습니다."
+},
+{
+"id": "360",
+"kind": "md",
+"loc": "packages/core/skills/inkos-storyboard/SKILL.md:3",
+"zh": "description: 剧本与叙事文本到可拍、可画、可生图分镜的视觉拆解方法。Used for storyboard and image-prompt production.",
+"ko": "description: 대본과 내레이션 텍스트를 시각적으로 분해하여 촬영, 드로잉 또는 원본 이미지 형식으로 렌더링할 수 있는 스토리보드를 생성하는 방법입니다. 스토리보드 및 이미지 프롬프트 제작에 사용됩니다."
+},
+{
+"id": "361",
+"kind": "md",
+"loc": "packages/core/skills/inkos-translation/SKILL.md:3",
+"zh": "description: 长文任意语言互译、术语一致性、分段续跑与章节审校方法。Used by InkOS translation workers.",
+"ko": "description: 두 언어 간 장문 텍스트 번역을 위한 방법으로, 용어 일관성을 보장하고, 부분 번역을 가능하게 하며, 챕터별 검토를 용이하게 합니다. InkOS 번역 담당자들이 사용합니다."
+},
+{
+"id": "362",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-session.ts:386",
+"zh": "⟦1⟧⟦2⟧## 用户上传文件（宿主已接收，用户授权本轮使用）",
+"ko": "⟦1⟧⟦2⟧## 사용자가 파일을 업로드했습니다 (호스트가 파일을 수신했으며, 사용자는 이번 라운드에서 해당 파일 사용을 승인했습니다)"
+},
+{
+"id": "363",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-session.ts:395",
+"zh": "⟦1⟧内容：",
+"ko": "⟦1⟧ 내용:"
+},
+{
+"id": "364",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-session.ts:400",
+"zh": "- 图片：已作为多模态输入附加",
+"ko": "- 이미지: 멀티모달 입력으로 첨부됨"
+},
+{
+"id": "365",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-session.ts:404",
+"zh": "- 内容：宿主已保存；任务需要时使用 workspace__read 读取 stored_path",
+"ko": "- 내용: 호스트가 이를 저장했습니다. 작업은 필요할 때 workspace__read를 사용하여 stored_path를 읽습니다."
+},
+{
+"id": "366",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:332",
+"zh": "Optional reference mode, e.g. 盛世天下-style multi-ending interactive drama.",
+"ko": "선택적 참조 모드, 예: \"번영하는 세계\" 스타일의 다중 엔딩 인터랙티브 드라마."
+},
+{
+"id": "367",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:340",
+"zh": "Source language as a human-readable name, e.g. Auto detect, Japanese, English, Chinese (Simplified), 繁体中文（台湾）. Do not require ISO abbreviations.",
+"ko": "원어는 사람이 읽기 쉬운 이름으로 지정하십시오(예: 자동 감지, 일본어, 영어, 중국어(간체), 중국어(대만 번체)). ISO 약어는 필요하지 않습니다."
+},
+{
+"id": "368",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:923",
+"zh": "Natural-language query written by the agent from the user's current task, e.g. 冷库赔偿款 0607 账页 or storyboard shot requirements.",
+"ko": "사용자의 현재 작업에서 에이전트가 작성한 자연어 쿼리입니다. 예를 들어, \"냉동 보관 보상 0607 계정 페이지\" 또는 \"스토리보드 샷 요구 사항\"과 같습니다."
+},
+{
+"id": "369",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:1009",
+"zh": "bind only: user-defined natural-language purposes, e.g. 开篇机制, 人物关系, 调查节奏. Preserve the user's words instead of mapping them to a fixed taxonomy.",
+"ko": "바인딩 전용: 사용자 정의 자연어 목적(예: 게임 시작 방식, 캐릭터 간 관계, 조사 진행 속도)에만 사용합니다. 사용자가 입력한 단어를 고정된 분류 체계에 매핑하는 대신 그대로 유지합니다."
+},
+{
+"id": "370",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:1120",
+"zh": "Single-file mode only: custom JavaScript regex source matching chapter heading lines. Omit to use the default pattern, which matches ⟦1⟧第X章/第X回⟦2⟧ and ⟦3⟧Chapter N⟦4⟧ headings.",
+"ko": "Single-file mode only: custom JavaScript regex source matching chapter heading lines. Omit to use the default pattern, which matches ⟦1⟧第X章/第X回⟦2⟧ and ⟦3⟧Chapter N⟦4⟧ headings. (단일 파일 모드 전용)"
+},
+{
+"id": "371",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:1719",
+"zh": "Required short fiction direction, e.g. 女频短篇 婚姻背叛 证据反杀. Include genre, protagonist pressure, conflict, and desired payoff when known.",
+"ko": "단편 소설의 구체적인 방향을 제시해 주세요. 예를 들어, 증거에 기반한 여성 중심의 결혼 생활 배신과 복수에 관한 단편 소설을 원합니다. 장르, 주인공의 압박감, 갈등 구조, 그리고 원하는 결말(알려진 경우)을 포함해 주세요."
+},
+{
+"id": "372",
+"kind": "템플릿",
+"loc": "packages/core/src/agent/agent-tools.ts:2403",
+"zh": "你进入「⟦1⟧」。",
+"ko": "\"⟦1⟧\"을 입력합니다."
+},
+{
+"id": "373",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2403",
+"zh": "场景已经就位，等待你的第一个动作。",
+"ko": "모든 준비가 끝났습니다. 당신의 첫 번째 움직임을 기다리고 있습니다."
+},
+{
+"id": "374",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2441",
+"zh": "互动世界开场状态不完整：没有生成可用的玩家与世界图谱。",
+"ko": "상호작용 가능한 세계 개방 상태가 불완전합니다. 사용 가능한 플레이어나 세계 지도가 생성되지 않았습니다."
+},
+{
+"id": "375",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2647",
+"zh": "还没有可编辑的互动世界。先用 play_start 开一局。",
+"ko": "아직 편집 가능한 상호작용 가능한 세계가 없습니다. play_start 명령어를 사용하여 게임을 시작해 보겠습니다."
+},
+{
+"id": "376",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2695",
+"zh": "玩家",
+"ko": "플레이어"
+},
+{
+"id": "377",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2697",
+"zh": "已更新",
+"ko": "업데이트됨"
+},
+{
+"id": "378",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2717",
+"zh": "互动世界设定已更新。",
+"ko": "상호작용 가능한 세계 설정이 업데이트되었습니다."
+},
+{
+"id": "379",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2772",
+"zh": "还没有可推进的互动世界。先用 play_start 开一局。",
+"ko": "아직 진행할 수 있는 상호작용 가능한 세계가 없습니다. play_start 명령어를 사용하여 게임을 시작해 보겠습니다."
+},
+{
+"id": "380",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2868",
+"zh": "还没有可重做的互动世界。先用 play_start 开一局。",
+"ko": "아직 반복 플레이가 가능한 상호작용 가능한 월드는 없습니다. play_start 함수를 사용하여 게임을 시작해 보겠습니다."
+},
+{
+"id": "381",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2900",
+"zh": "恢复版本需要 turn 和 variantId。",
+"ko": "버전을 복원하려면 variantId를 켜야 합니다."
+},
+{
+"id": "382",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2909",
+"zh": "已切换到指定互动回合版本。",
+"ko": "지정된 인터랙티브 라운드 버전이 변경되었습니다."
+},
+{
+"id": "383",
+"kind": "문자열",
+"loc": "packages/core/src/agent/agent-tools.ts:2929",
+"zh": "编辑上一条玩家动作需要提供新的 input。",
+"ko": "이전 플레이어 동작을 수정하려면 새로운 입력을 제공해야 합니다."
+},
+{
+"id": "384",
+"kind": "템플릿",
+"loc": "packages/core/src/agent/agent-tools.ts:3117",
+"zh": "已按顺序重建第 ⟦1⟧ 章的状态、摘要与伏笔。",
+"ko": "제⟦1⟧장의 상태·요약·복선을 순서대로 재구성했다."
+},
+{
+"id": "385",
+"kind": "템플릿",
+"loc": "packages/core/src/agent/agent-tools.ts:3118",
+"zh": "本次请求已重建第 ⟦1⟧ 章，已核对这些检查点的版本。",
+"ko": "이번 요청으로 제⟦1⟧장을 재구성하고, 이 체크포인트들의 버전을 대조했다."
+},
+{
+"id": "386",
+"kind": "템플릿",
+"loc": "packages/core/src/agent/agent-tools.ts:3119",
+"zh": "第 ⟦1⟧ 章正文复核完成，记录 ⟦2⟧ 条观察。",
+"ko": "제⟦1⟧장 본문 재점검 완료, 관찰 ⟦2⟧건 기록."
+},
+{
+"id": "387",
+"kind": "템플릿",
+"loc": "packages/core/src/agent/chapter-import-source.ts:151",
+"zh": "The default pattern matches \"第X章/第X回\" and \"Chapter N\" heading lines. ",
+"ko": "기본 패턴은 \"Chapter X/X Chapter\" 및 \"Chapter N\" 제목 줄과 일치합니다."
+},
+{
+"id": "388",
+"kind": "문자열",
+"loc": "packages/core/src/agent/film-authoring-tools.ts:245",
+"zh": "按已激活的互动影游 Skill 修改指定节点。通过 submit_story_node_revision 仅提交选定字段；其他节点字段是只读参考，由宿主保持。",
+"ko": "활성화된 대화형 스토리 노드 스킬을 사용하여 지정된 노드를 수정합니다. `submit_story_node_revision`을 사용하여 선택한 필드만 제출합니다. 다른 노드 필드는 읽기 전용 참조이며 호스트에서 관리합니다."
+},
+{
+"id": "389",
+"kind": "문자열",
+"loc": "packages/core/src/agent/film-authoring-tools.ts:246",
+"zh": "按已激活的互动影游 Skill 和当前图上下文，通过 submit_story_node 提交指定节点。choices[].targetNodeId 必须指向已存在的节点，节点 id 由宿主提供。",
+"ko": "활성화된 인터랙티브 게임 스킬과 현재 그래프 컨텍스트를 기반으로 `submit_story_node`를 사용하여 지정된 노드를 제출합니다. `choices[].targetNodeId`는 기존 노드를 가리켜야 하며, 노드 ID는 호스트에서 제공합니다."
+},
+{
+"id": "390",
+"kind": "문자열",
+"loc": "packages/core/src/agent/film-authoring-tools.ts:249",
+"zh": "播放器进入节点后先显示 sceneDesc 和符合 condition 的对白，随后才让玩家选择。选项 effects 仅在点击该选项后生效，目标节点使用生效后的状态显示。sceneDesc 无条件显示。节点正文面向玩家，状态条件写在 dialogue[].condition 中。",
+"ko": "플레이어가 노드에 진입하면 먼저 `sceneDesc`와 조건에 맞는 대화창이 표시되고, 그 후 플레이어가 선택할 수 있게 됩니다. `effects` 옵션은 클릭한 후에만 효과가 적용되며, 대상 노드는 효과가 적용된 후의 상태를 표시합니다. `sceneDesc`는 조건 없이 항상 표시됩니다. 노드 텍스트는 플레이어를 향하고, 상태 조건은 `dialogue[].condition`에 기록됩니다."
+},
+{
+"id": "391",
+"kind": "문자열",
+"loc": "packages/core/src/agent/film-authoring-tools.ts:253",
+"zh": "fixedTransitions 是玩家实际可点击的选项。写作方向里另拟的选项不能替换它们。保留相容的情节，在玩家选择前写清可采取行动的对象；进入本场时承接来路上玩家已经做出的行动。只在本次可改字段中完成。",
+"ko": "`fixedTransitions`는 플레이어가 실제로 클릭할 수 있는 옵션입니다. 작성 지침에서 제시된 다른 옵션은 이를 대체할 수 없습니다. 플레이어가 선택하기 전에 상호 작용 가능한 줄거리를 유지하고 플레이어가 조치를 취할 수 있는 대상을 명확하게 표시해야 합니다. 이 장면에 진입하면 플레이어가 이전에 수행했던 작업을 계속 진행해야 합니다. 이는 이 경우 편집 가능한 필드 내에서만 수행해야 합니다."
+},
+{
+"id": "392",
+"kind": "템플릿",
+"loc": "packages/core/src/agent/film-authoring-tools.ts:367",
+"zh": "按已激活的互动影游 Skill 和用户指令设计完整分支骨架。保持一个开场节点、真实分支和可达结局；规模由用户要求与作品本身决定。完成后调用 submit_story_structure。",
+"ko": "활성화된 게임 상호작용 기능과 사용자 지시에 따라 완전한 분기 구조를 설계하세요. 시작 노드, 현실적인 분기점, 도달 가능한 엔딩을 유지해야 하며, 규모는 사용자 요구사항과 게임 자체에 따라 결정됩니다. 설계가 완료되면 `submit_story_structure` 함수를 호출하세요."
+},
+{
+"id": "393",
+"kind": "템플릿",
+"loc": "packages/core/src/agent/film-authoring-tools.ts:414",
+"zh": "⟦1⟧⟦2⟧⟦3⟧骨架指令：⟦4⟧",
+"ko": "⟦1⟧⟦2⟧⟦3⟧ 골격 지침: ⟦4⟧"
+},
+{
+"id": "394",
+"kind": "문자열",
+"loc": "packages/core/src/agent/forecast-tools.ts:71",
+"zh": "Required divergence point: the open decision or fork the author wants to compare, e.g. 主角接受还是拒绝对手的合作提议. Include the competing options when known.",
+"ko": "필수 분기점: 작가가 비교하고자 하는 열린 결정 또는 선택의 순간(예: 주인공이 상대방의 협력 제안을 수락할지 거부할지). 알려진 경우 경쟁하는 선택지를 포함하십시오."
+},
+{
+"id": "395",
+"kind": "템플릿",
+"loc": "packages/core/src/agent/turn-completion.ts:237",
+"zh": "交付包 ⟦1⟧ 中仍是旧版的文件：⟦2⟧。",
+"ko": "배송 패키지 ⟦1⟧에는 여전히 이전 버전의 파일 ⟦2⟧이 들어 있습니다."
+},
+{
+"id": "396",
+"kind": "문자열",
+"loc": "packages/core/src/agent/turn-completion.ts:243",
+"zh": "审稿保留意见（对应上述版本）：",
+"ko": "동료 평가 (위 버전에 해당):"
+},
+{
+"id": "399",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:54",
+"zh": "⟦1⟧⟦2⟧## 外部指令⟦3⟧以下是来自外部系统的创作指令，请将其融入设定中：⟦4⟧⟦5⟧⟦6⟧⟦7⟧",
+"ko": "⟦1⟧⟦2⟧## 외부 명령 ⟦3⟧ 다음은 외부 시스템의 생성 명령입니다. 설정에 포함시켜 주십시오. ⟦4⟧⟦5⟧⟦6⟧⟦7⟧"
+},
+{
+"id": "400",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:70",
+"zh": "请为标题为\"⟦1⟧\"的⟦2⟧作品生成完整基础设定。",
+"ko": "\"⟦1⟧\"이라는 제목의 작업 ⟦2⟧에 대한 전체 기본 설정을 생성해 주십시오."
+},
+{
+"id": "401",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:89",
+"zh": "⟦1⟧⟦2⟧## 既有架构稿修订\n按已激活 Skill 使用以下权威原稿和用户要求，返回当前五块 foundation 协议。\n\n【story_frame 全文】\n⟦3⟧\n\n【volume_map 全文】\n⟦4⟧\n\n【book_rules 全文】\n⟦5⟧\n\n【roles 全文】\n⟦6⟧\n\n用户额外要求：\n⟦7⟧\n",
+"ko": "⟦1⟧⟦2⟧## 기존 아키텍처 초안 수정\n\n활성화된 스킬을 기반으로, 다음의 권위 있는 원본 문서와 사용자 요구사항을 활용하여 현재의 다섯 가지 기본 계약 블록을 반환합니다.\n\n【스토리 프레임(전문)】\n\n⟦3⟧\n\n【볼륨 맵(전문)】\n\n⟦4⟧\n\n【북 규칙(전문)】\n\n⟦5⟧\n\n【역할(전문)】\n\n⟦6⟧\n\n추가 사용자 요구사항:\n\n⟦7⟧\n\n"
+},
+{
+"id": "402",
+"kind": "문자열",
+"loc": "packages/core/src/agents/architect.ts:105",
+"zh": "（无）",
+"ko": "(없음)"
+},
+{
+"id": "403",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:138",
+"zh": "平台：⟦1⟧⟦2⟧题材：⟦3⟧⟦4⟧目标章数：⟦5⟧⟦6⟧每章字数：⟦7⟧⟦8⟧标题：⟦9⟧",
+"ko": "플랫폼: ⟦1⟧⟦2⟧ 장르: ⟦3⟧⟦4⟧ 목표 챕터 수: ⟦5⟧⟦6⟧ 챕터당 단어 수: ⟦7⟧⟦8⟧ 제목: ⟦9⟧"
+},
+{
+"id": "404",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:141",
+"zh": "按已激活的专业 Skill 和输入权威生成作品基础设定。⟦1⟧⟦2⟧⟦3⟧⟦4⟧## 作品元信息⟦5⟧⟦6⟧⟦7⟧⟦8⟧通过指定工具提交可读基础资产和少量结构化规则。",
+"ko": "활성화된 전문 기술과 입력 권한을 기반으로 작업에 필요한 기본 설정을 생성하세요. ⟦1⟧⟦2⟧⟦3⟧⟦4⟧## 작업 메타 정보 ⟦5⟧⟦6⟧⟦7⟧⟦8⟧ 지정된 도구를 사용하여 읽기 쉬운 기본 자료와 소수의 구조화된 규칙을 제출하세요."
+},
+{
+"id": "407",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:202",
+"zh": "⟦1⟧⟦2⟧## 外部指令⟦3⟧⟦4⟧⟦5⟧",
+"ko": "⟦1⟧⟦2⟧## 외부 명령 ⟦3⟧⟦4⟧⟦5⟧"
+},
+{
+"id": "408",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:209",
+"zh": "## 导入模式⟦1⟧⟦2⟧",
+"ko": "## 가져오기 모드 ⟦1⟧⟦2⟧"
+},
+{
+"id": "409",
+"kind": "문자열",
+"loc": "packages/core/src/agents/architect.ts:209",
+"zh": "系列新作",
+"ko": "시리즈의 새로운 작품들"
+},
+{
+"id": "410",
+"kind": "문자열",
+"loc": "packages/core/src/agents/architect.ts:209",
+"zh": "原线续写",
+"ko": "원문을 이어서 읽어보세요"
+},
+{
+"id": "411",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:218",
+"zh": "⟦1⟧⟦2⟧⟦3⟧⟦4⟧既成事实从资料包推导；未来剧情和结局服从明确的续写指令。不能仅凭文风或悬念推导必须发生的未来事件，未指定的发展保留开放。压缩资料包是证据，不是臆造缺失正典的许可。",
+"ko": "⟦1⟧⟦2⟧⟦3⟧⟦4⟧ 확립된 사실은 데이터 패키지에서 도출되었으며, 향후 줄거리와 결말은 명확한 지침에 따라 전개됩니다. 반드시 발생해야 하는 미래 사건은 단순히 문체나 긴장감만으로 추론할 수 없으며, 명시되지 않은 전개는 해석의 여지가 있습니다. 압축된 데이터 패키지는 증거일 뿐, 누락된 설정을 마음대로 만들어낼 수 있는 허가증이 아닙니다."
+},
+{
+"id": "412",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:222",
+"zh": "以下是《⟦1⟧》的已有正文资料包，请从中反向推导完整基础设定：⟦2⟧⟦3⟧⟦4⟧",
+"ko": "다음은 \"⟦1⟧\"에 대한 기존 주요 텍스트 데이터 패키지입니다. 이를 바탕으로 전체 기본 설정을 추론하십시오: ⟦2⟧⟦3⟧⟦4⟧"
+},
+{
+"id": "413",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:247",
+"zh": "⟦1⟧⟦2⟧## 同人模式：⟦3⟧⟦4⟧⟦5⟧## 原作正典⟦6⟧⟦7⟧",
+"ko": "⟦1⟧⟦2⟧## 팬픽션 모드: ⟦3⟧⟦4⟧⟦5⟧## 원작 ⟦6⟧⟦7⟧"
+},
+{
+"id": "414",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:258",
+"zh": "请为标题为\"⟦1⟧\"的⟦2⟧模式同人小说生成基础设定。目标⟦3⟧章，每章⟦4⟧字。",
+"ko": "\"⟦1⟧\"이라는 제목의 팬픽 소설(⟦2⟧ 형식)의 기본 설정을 생성해 주세요. 목표는 ⟦3⟧ 챕터이며, 각 챕터는 ⟦4⟧ 단어로 구성됩니다."
+},
+{
+"id": "415",
+"kind": "문자열",
+"loc": "packages/core/src/agents/architect.ts:279",
+"zh": "提交基础框架",
+"ko": "기본 프레임워크 제출"
+},
+{
+"id": "416",
+"kind": "문자열",
+"loc": "packages/core/src/agents/architect.ts:282",
+"zh": "提交可读的故事框架与卷纲。",
+"ko": "읽기 쉬운 스토리 프레임워크와 개요를 제출하세요."
+}
+]

@@ -1,0 +1,3 @@
+[submodule "vendor/inkos2"]
+	path = vendor/inkos2
+	url = https://github.com/Narcooo/inkos

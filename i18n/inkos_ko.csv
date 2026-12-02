@@ -1,0 +1,1354 @@
+﻿id,종류,원문,한국어,횟수,위치,주의,
+1,템플릿,⟦1⟧⟦2⟧⟦3⟧补充信息：⟦4⟧,⟦1⟧⟦2⟧⟦3⟧ 추가 정보: ⟦4⟧,1,packages/cli/src/commands/agent.ts:23,,
+2,정규식,/\b(?:401|403|429)\b|unauthorized|forbidden|quota|balance|insufficient|exceeded|额度|余额|配额/i,/\b(?:401|403|429)\b|권한 없음|금지됨|할당량|잔액|부족함|초과됨|할당량|잔액|할당량/i,1,packages/cli/src/commands/doctor.ts:315,정규식 — 비우면 그대로 둔다. 이 정규식이 읽는 문자열을 번역하면 함께 고쳐야 한다,
+3,문자열,"Divergence point to branch on, e.g. ⟦1⟧主角是否接受对手的合作提议⟦2⟧",분기점 (예: ⟦1⟧주인공이 상대방의 협력 제안을 수락하는가?⟦2⟧),1,packages/cli/src/commands/forecast.ts:23,,
+4,템플릿,正在读取「⟦1⟧」，准备导入到「⟦2⟧」。,"""⟦1⟧""을 읽고 ""⟦2⟧""으로 가져오기를 준비합니다.",1,packages/cli/src/commands/import.ts:100,,
+5,문자열,inkos book create --title '我的小说' --genre xuanhuan --platform tomato,inkos 책 제작 --제목 '내 소설' --장르 현환 --플랫폼 토마토,1,packages/cli/src/commands/init.ts:27,,
+6,문자열,"Story direction, e.g. ⟦1⟧女频短篇 婚姻背叛 证据反杀⟦2⟧ or ⟦3⟧female-lead short: marriage betrayal, evidence payback⟦4⟧","스토리 방향 예시: ⟦1⟧여성 주인공 단편 소설: 부부 배신, 증거를 통한 복수⟦2⟧ 또는 ⟦3⟧여성 주인공 단편 소설: 부부 배신, 증거를 통한 복수⟦4⟧",1,packages/cli/src/commands/short-fiction.ts:55,,
+7,템플릿,"创建书籍 ""⟦1⟧""（⟦2⟧ / ⟦3⟧）...","""⟦1⟧"" (⟦2⟧ / ⟦3⟧) 책을 만드세요...",1,packages/cli/src/localization.ts:63,,
+8,템플릿,已创建书籍：⟦1⟧,생성된 책 수: ⟦1⟧,1,packages/cli/src/localization.ts:70,,
+9,템플릿,位置：works/⟦1⟧/source/,위치: works/⟦1⟧/source/,1,packages/cli/src/localization.ts:77,,
+10,문자열,故事圣经、大纲和书籍规则已生成。,"스토리 바이블, 개요 및 책 규칙이 완성되었습니다.",1,packages/cli/src/localization.ts:84,,
+11,템플릿,下一步：inkos write next ⟦1⟧,다음 단계: inkos가 다음으로 쓰기 ⟦1⟧,1,packages/cli/src/localization.ts:91,,
+12,템플릿,[⟦1⟧/⟦2⟧] 为「⟦3⟧」撰写章节...,"[⟦1⟧/⟦2⟧] ""⟦3⟧""에 대한 챕터를 작성하세요...",1,packages/cli/src/localization.ts:103,,
+13,템플릿,第⟦1⟧章：⟦2⟧,1장: 2장,1,packages/cli/src/localization.ts:115,,
+14,템플릿,字数：⟦1⟧,단어 수: 1,1,packages/cli/src/localization.ts:119,,
+15,템플릿,审查观察：⟦1⟧,검토 및 관찰: ⟦1⟧,1,packages/cli/src/localization.ts:123,,
+16,문자열,问题：,질문:,1,packages/cli/src/localization.ts:130,,
+17,문자열,完成。,마치다.,1,packages/cli/src/localization.ts:143,,
+18,템플릿,自动写作「⟦1⟧」：从第⟦2⟧章连续写到第⟦3⟧章...,"자동 쓰기 ""⟦1⟧"": ⟦2⟧ 장에서 ⟦3⟧ 장으로 연속해서 쓰기...",1,packages/cli/src/localization.ts:155,,
+19,템플릿,「⟦1⟧」已写到第⟦2⟧章（目标第⟦3⟧章），无需继续。,"""⟦1⟧""은 ⟦2⟧장까지 작성되었습니다(목표는 ⟦3⟧장입니다). 더 이상 진행할 필요가 없습니다.",1,packages/cli/src/localization.ts:167,,
+20,문자열,写作,글쓰기,2,packages/cli/src/localization.ts:175 packages/cli/src/tui/effects.ts:418,,
+21,문자열,重写,고쳐 쓰기,1,packages/cli/src/localization.ts:176,,
+22,문자열,修订,개정,1,packages/cli/src/localization.ts:177,,
+23,문자열,审计,심사,1,packages/cli/src/localization.ts:178,,
+24,문자열,自动连写,자동 연속 쓰기,1,packages/cli/src/localization.ts:179,,
+25,템플릿,✅ ⟦1⟧完成⟦2⟧,✅ ⟦1⟧ 완료 ⟦2⟧,1,packages/cli/src/localization.ts:193,,
+26,템플릿,❌ ⟦1⟧失败⟦2⟧,❌ ⟦1⟧실패⟦2⟧,1,packages/cli/src/localization.ts:194,,
+27,템플릿,本次完成 ⟦1⟧ 章（第⟦2⟧章到第⟦3⟧章）,이것으로 제1장(제2장과 제3장)을 마칩니다.,1,packages/cli/src/localization.ts:210,,
+28,템플릿,第⟦1⟧章 ⟦2⟧ | ⟦3⟧ | ⟦4⟧ 条观察,제1장 | 관찰 2 | 관찰 3 | 관찰 4,1,packages/cli/src/localization.ts:216,,
+29,템플릿,第⟦1⟧章审查完成（⟦2⟧ 条观察）,1장 복습 완료 (관찰 사항 2건),1,packages/cli/src/localization.ts:233,,
+30,템플릿,第⟦1⟧章没有可执行修改,1장에는 실행 파일 수정 사항이 없습니다.,1,packages/cli/src/localization.ts:250,,
+31,템플릿,第⟦1⟧章已修订 | ⟦2⟧ | 复审观察 ⟦3⟧ 条,제1장 수정 | 제2장 | 검토 및 관찰 | 제3조,1,packages/cli/src/localization.ts:256,,
+32,템플릿,错误：⟦1⟧,오류: ⟦1⟧,1,packages/cli/src/localization.ts:264,,
+33,템플릿,发现 ⟦1⟧ 章，准备导入到「⟦2⟧」。,"⟦1⟧ 챕터를 찾았으며 ""⟦2⟧""로 가져올 준비가 되었습니다.",1,packages/cli/src/localization.ts:275,,
+34,템플릿,从第 ⟦1⟧ 章继续导入。,1장에서 가져오기를 계속하세요.,1,packages/cli/src/localization.ts:285,,
+35,문자열,导入完成：,가져오기 완료:,2,packages/cli/src/localization.ts:297 packages/cli/src/progress-text.ts:64,,
+36,템플릿,已导入章节：⟦1⟧,가져온 챕터: ⟦1⟧,2,packages/cli/src/localization.ts:301 packages/cli/src/progress-text.ts:67,,
+37,템플릿,总长度：⟦1⟧,총 길이: ⟦1⟧,2,packages/cli/src/localization.ts:305 packages/cli/src/progress-text.ts:70,,
+38,템플릿,下一章编号：⟦1⟧,다음 장 번호: ⟦1⟧,2,packages/cli/src/localization.ts:309 packages/cli/src/progress-text.ts:73,,
+39,템플릿,"运行 ""inkos write next ⟦1⟧"" 继续写作。","계속 쓰려면 ""inkos write next ⟦1⟧""를 실행하세요.",2,packages/cli/src/localization.ts:314 packages/cli/src/progress-text.ts:77,,
+40,템플릿,"把 ""⟦1⟧"" 的正典导入到 ""⟦2⟧""...","""⟦1⟧""의 정규 버전을 ""⟦2⟧""로 가져오기...",1,packages/cli/src/localization.ts:326,,
+41,문자열,正典已导入：story/parent_canon.md,원작 파일이 불러와졌습니다: story/parent_canon.md,1,packages/cli/src/localization.ts:334,,
+42,문자열,Writer 和 auditor 会在番外模式下自动识别这个文件。,Writer와 Auditor는 보너스 모드에서 이 파일을 자동으로 인식합니다.,1,packages/cli/src/localization.ts:338,,
+43,템플릿,⟦1⟧ 没有可用模型（可能需要 --api-key 和 --base-url）,⟦1⟧ 사용 가능한 모델이 없습니다(--api-key 및 --base-url 옵션이 필요할 수 있습니다).,1,packages/cli/src/localization.ts:346,,
+44,템플릿,⟦1⟧：⟦2⟧ 个模型,⟦1⟧：⟦2⟧ 모델,1,packages/cli/src/localization.ts:357,,
+45,문자열,检查 API Key 是否正确、模型是否可用，以及账号余额或配额是否足够。,"API 키가 올바른지, 모델을 사용할 수 있는지, 계정 잔액 또는 할당량이 충분한지 확인하십시오.",1,packages/cli/src/localization.ts:364,,
+46,문자열,当前已自动尝试 chat/responses 与流式开关组合；如果仍失败，问题更可能在模型名、baseUrl 路径或服务商兼容性本身。,"현재 채팅/응답 및 스트리밍 전환을 자동으로 조합하여 시도하고 있습니다. 그래도 문제가 해결되지 않으면 모델 이름, baseUrl 경로 또는 서비스 제공업체 호환성 문제일 가능성이 높습니다.",1,packages/cli/src/localization.ts:371,,
+47,문자열,baseUrl 可能不正确，检查 INKOS_LLM_BASE_URL 是否包含完整路径（如 /v1）,baseUrl이 올바르지 않을 수 있습니다. INKOS_LLM_BASE_URL에 전체 경로(예: /v1)가 포함되어 있는지 확인하십시오.,1,packages/cli/src/localization.ts:378,,
+48,문자열,检查提供方文档，确认该接口要求 stream=true、stream=false，还是根本不支持 stream,"제공업체의 설명서를 확인하여 인터페이스에서 stream=true, stream=false 설정이 필요한지, 아니면 스트림 기능을 전혀 지원하지 않는지 확인하십시오.",1,packages/cli/src/localization.ts:385,,
+49,문자열,检查模型名称是否正确（INKOS_LLM_MODEL）,모델명(INKOS_LLM_MODEL)이 올바른지 확인하십시오.,1,packages/cli/src/localization.ts:392,,
+50,문자열,API Key 无效，检查 INKOS_LLM_API_KEY,API 키가 유효하지 않습니다. INKOS_LLM_API_KEY를 확인하십시오.,1,packages/cli/src/localization.ts:399,,
+51,문자열,No fanfic canon found for this book. Create one with `inkos fanfic init`（该书没有同人正典文件，用 inkos fanfic init 创建同人书）,이 책에 대한 팬픽 설정 파일이 없습니다. `inkos fanfic init` 명령어를 사용하여 생성하세요. (이 책에는 팬픽 설정 파일이 없습니다. 팬픽 책을 생성하려면 `inkos fanfic init` 명령어를 사용하세요.),1,packages/cli/src/localization.ts:407,,
+52,템플릿,No .txt or .md files found in ⟦1⟧（目录 ⟦2⟧ 中没有 .txt 或 .md 文件）,디렉토리 ⟦1⟧에서 .txt 또는 .md 파일을 찾을 수 없습니다.,1,packages/cli/src/localization.ts:411,,
+53,템플릿,已核对 ⟦1⟧ 章，index.json 字数无需修正。,"1장은 검증이 완료되었으며, index.json의 단어 수는 수정할 필요가 없습니다.",1,packages/cli/src/localization.ts:416,,
+54,템플릿,第⟦1⟧章 ⟦2⟧：⟦3⟧ → ⟦4⟧,1장: 2장: 3장 → 4장,1,packages/cli/src/localization.ts:429,,
+55,템플릿,已核对 ⟦1⟧ 章，修正了 ⟦2⟧ 章的 index.json 字数。,"1장을 검토했으며, index.json 파일의 2장 단어 수를 수정했습니다.",1,packages/cli/src/localization.ts:436,,
+56,템플릿,警告：index.json 中的第 ⟦1⟧ 章找不到对应的章节文件，已跳过。,경고: index.json 파일의 ⟦1⟧ 챕터를 찾을 수 없어 건너뛰었습니다.,1,packages/cli/src/localization.ts:443,,
+57,템플릿,将删除《⟦1⟧》(⟦2⟧) 的最新章：第⟦3⟧章 ⟦4⟧。,"""⟦1⟧""(⟦2⟧)의 최신 챕터인 ⟦3⟧ 챕터와 ⟦4⟧ 챕터가 삭제될 예정입니다.",1,packages/cli/src/localization.ts:453,,
+58,템플릿,章节文件会移入 chapters/.trash/，索引和故事状态回滚到第⟦1⟧章。确认删除？(y/N),"챕터 파일은 chapters/.trash/로 이동되며, 색인 및 스토리 상태는 1장으로 초기화됩니다. 삭제를 확인하시겠습니까? (y/N)",1,packages/cli/src/localization.ts:454,,
+59,문자열,已取消。,취소.,1,packages/cli/src/localization.ts:462,,
+60,문자열,（章节文件已不存在，未移动）,(해당 챕터 파일은 더 이상 존재하지 않으며 이동되지 않았습니다.),1,packages/cli/src/localization.ts:473,,
+61,템플릿,已删除第⟦1⟧章 ⟦2⟧：章节文件保留在 ⟦3⟧，索引和故事状态已回滚到第⟦4⟧章。,"1장이 삭제되었습니다. 2장: 챕터 파일은 3장에 유지되며, 색인 및 스토리 상태는 4장으로 되돌려졌습니다.",1,packages/cli/src/localization.ts:475,,
+62,템플릿,已备份 ⟦1⟧ → .inkos/backups/⟦2⟧/⟦3⟧/,백업 ⟦1⟧ → .inkos/backups/⟦2⟧/⟦3⟧/,1,packages/cli/src/localization.ts:482,,
+63,템플릿,⟦1⟧ 还没有备份。用 inkos book backup ⟦2⟧ 创建一份。,⟦1⟧ 아직 백업이 없습니다. Inkos Book Backup을 사용하여 백업을 생성하세요. ⟦2⟧,1,packages/cli/src/localization.ts:489,,
+64,템플릿,恢复前的状态已自动备份为 ⟦1⟧。,복원 전 상태가 ⟦1⟧로 자동 백업되었습니다.,1,packages/cli/src/localization.ts:500,,
+65,문자열,书目录当时不存在，未创建恢复前备份。,도서 목록은 당시에는 존재하지 않았으며 복원 작업 이전에 만들어지지도 않았습니다.,1,packages/cli/src/localization.ts:504,,
+66,템플릿,已把 ⟦1⟧ 恢复到备份 ⟦2⟧。⟦3⟧,⟦1⟧이 백업 ⟦2⟧으로 복원되었습니다. ⟦3⟧,1,packages/cli/src/localization.ts:508,,
+67,문자열,# Switch Studio to 'Use Studio config' (使用 Studio 配置) if you want per-project service settings.,# 프로젝트별 서비스 설정을 사용하려면 Studio 설정을 'Studio 구성 사용'으로 변경하세요.,1,packages/cli/src/project-bootstrap.ts:92,,
+68,템플릿,已切换到 Work「⟦1⟧」（⟦2⟧），Profile：⟦3⟧。,업무로 전환됨「⟦1⟧」（⟦2⟧）프로필：⟦3⟧.,1,packages/cli/src/tui/agent-input.ts:63,,
+69,문자열,还没有创作 Work。,아직 작품이 만들어지지 않았습니다.,1,packages/cli/src/tui/agent-input.ts:212,,
+70,문자열,创作 Works：,창작물:,1,packages/cli/src/tui/agent-input.ts:214,,
+71,문자열,类型,유형,1,packages/cli/src/tui/agent-input.ts:226,,
+72,문자열,生成物,제품,1,packages/cli/src/tui/agent-input.ts:227,,
+73,문자열,最近执行,최근 실행됨,1,packages/cli/src/tui/agent-input.ts:228,,
+74,문자열,没有待确认的动作。,확인 대기 중인 조치가 없습니다.,2,packages/cli/src/tui/agent-input.ts:248 packages/cli/src/tui/agent-input.ts:282,,
+75,문자열,这条待确认动作已失效，请重新提出需求。,보류 중이던 확인 작업 기한이 만료되었습니다. 요청을 다시 제출해 주세요.,1,packages/cli/src/tui/agent-input.ts:260,,
+76,문자열,已取消待确认动作。,보류 중이던 확인 절차가 취소되었습니다.,1,packages/cli/src/tui/agent-input.ts:281,,
+77,문자열,我想创建一本新书，请先和我确认方向。,새로운 책을 만들고 싶습니다. 먼저 방향을 저와 상의해 주세요.,1,packages/cli/src/tui/agent-input.ts:290,,
+78,문자열,我想做 InkOS Short，请先和我确认方向。,InkOS Short 프로젝트에 참여하고 싶습니다. 먼저 프로젝트 방향에 대해 저와 상의해 주시면 감사하겠습니다.,1,packages/cli/src/tui/agent-input.ts:297,,
+79,문자열,我想生成或重做封面，请先和我确认目标。,표지 디자인을 새로 제작하거나 수정하고 싶습니다. 먼저 원하는 디자인을 저와 상의해 주세요.,1,packages/cli/src/tui/agent-input.ts:304,,
+80,문자열,我想启动互动世界，请先和我确认开局。,인터랙티브 세계를 시작하고 싶습니다. 시작하기 전에 저에게 먼저 확인해 주시겠습니까?,1,packages/cli/src/tui/agent-input.ts:313,,
+81,문자열,写下一章,새로운 장을 써 내려가세요,1,packages/cli/src/tui/agent-input.ts:320,,
+82,문자열,确认执行,실행 확인,1,packages/cli/src/tui/agent-input.ts:399,,
+83,문자열,确认后继续执行。,확인 후 실행을 계속하십시오.,1,packages/cli/src/tui/agent-input.ts:399,,
+84,문자열,输入 /confirm 继续，或 /cancel 取消。,"계속하려면 /confirm을 입력하고, 취소하려면 /cancel을 입력하세요.",1,packages/cli/src/tui/agent-input.ts:399,,
+85,문자열,写作,글쓰기,1,packages/cli/src/tui/effects.ts:296,,
+86,문자열,修订,개정,1,packages/cli/src/tui/effects.ts:297,,
+87,문자열,重写,고쳐 쓰기,1,packages/cli/src/tui/effects.ts:298,,
+88,문자열,焦点,집중하다,1,packages/cli/src/tui/effects.ts:299,,
+89,문자열,状态,상태,1,packages/cli/src/tui/effects.ts:300,,
+90,문자열,调试,디버그,1,packages/cli/src/tui/effects.ts:301,,
+91,문자열,暂停,정지시키다,1,packages/cli/src/tui/effects.ts:302,,
+92,문자열,作品,일하다,1,packages/cli/src/tui/effects.ts:303,,
+93,문자열,选择,선택하다,1,packages/cli/src/tui/effects.ts:304,,
+94,문자열,改名,이름 변경,1,packages/cli/src/tui/effects.ts:305,,
+95,문자열,修补,수리하다,1,packages/cli/src/tui/effects.ts:306,,
+96,문자열,真相,진실,1,packages/cli/src/tui/effects.ts:307,,
+97,문자열,完整跑一轮下一章写作,다음 장을 위한 글쓰기 작업을 한 번 완료하세요.,1,packages/cli/src/tui/effects.ts:420,,
+98,문자열,从头重写第 N 章,N장을 처음부터 다시 작성하세요.,1,packages/cli/src/tui/effects.ts:421,,
+99,문자열,导航,항해,1,packages/cli/src/tui/effects.ts:425,,
+100,문자열,让 agent 列出作品,에이전트에게 작품 목록을 작성하게 하세요.,1,packages/cli/src/tui/effects.ts:427,,
+101,문자열,查看当前状态,현재 상태 보기,1,packages/cli/src/tui/effects.ts:428,,
+102,문자열,控制,제어,1,packages/cli/src/tui/effects.ts:432,,
+103,문자열,更新当前焦点,현재 중점 사항을 업데이트하세요,1,packages/cli/src/tui/effects.ts:434,,
+104,문자열,会话,대화,2,packages/cli/src/tui/effects.ts:438 packages/cli/src/tui/i18n.ts:58,,
+105,문자열,清空当前屏幕,현재 화면을 지우기,1,packages/cli/src/tui/effects.ts:440,,
+106,문자열,显示帮助,도움말 보기,1,packages/cli/src/tui/effects.ts:441,,
+107,문자열,退出 InkOS TUI,InkOS TUI 종료,1,packages/cli/src/tui/effects.ts:442,,
+108,문자열,执行动作请使用 slash 命令：,해당 작업을 수행하려면 슬래시(/) 명령어를 사용하십시오.,1,packages/cli/src/tui/effects.ts:457,,
+109,문자열,"""/write"" ""/rewrite 3"" ""/pause"" ""/rename 林烬 => 张三""","""/write"" ""/rewrite 3"" ""/pause"" ""/rename Lin Jin => Zhang San""",1,packages/cli/src/tui/effects.ts:458,코드 섞임 — 번역 비권장(비워 두면 그대로),
+110,문자열,思考中,생각,2,packages/cli/src/tui/effects.ts:468 packages/cli/src/tui/i18n.ts:96,,
+111,문자열,写作中,서면으로,2,packages/cli/src/tui/effects.ts:469 packages/cli/src/tui/i18n.ts:98,,
+112,문자열,审计中,감사 중에,1,packages/cli/src/tui/effects.ts:470,,
+113,문자열,修订中,수정 중,1,packages/cli/src/tui/effects.ts:471,,
+114,문자열,规划中,계획 단계에서,1,packages/cli/src/tui/effects.ts:472,,
+115,문자열,生成中,생성 중,1,packages/cli/src/tui/effects.ts:473,,
+116,문자열,加载中,로딩 중,1,packages/cli/src/tui/effects.ts:474,,
+117,문자열,项目,프로젝트,1,packages/cli/src/tui/i18n.ts:55,,
+118,문자열,作品,일하다,1,packages/cli/src/tui/i18n.ts:56,,
+119,문자열,深度,깊이,1,packages/cli/src/tui/i18n.ts:57,,
+120,템플릿,⟦1⟧ 条消息,⟦1⟧ 메시지,1,packages/cli/src/tui/i18n.ts:59,,
+121,문자열,阶段,단계,1,packages/cli/src/tui/i18n.ts:60,,
+122,문자열,模型,모델,2,packages/cli/src/tui/i18n.ts:61 packages/cli/src/tui/setup.ts:116,,
+123,문자열,错误,실수,1,packages/cli/src/tui/i18n.ts:62,,
+124,문자열,最近,최근의,1,packages/cli/src/tui/i18n.ts:63,,
+125,문자열,待确认,확인 대기 중,1,packages/cli/src/tui/i18n.ts:64,,
+126,문자열,草稿,초안,1,packages/cli/src/tui/i18n.ts:65,,
+127,문자열,就绪,준비가 된,2,packages/cli/src/tui/i18n.ts:66 packages/cli/src/tui/i18n.ts:77,,
+128,문자열,无,없음,1,packages/cli/src/tui/i18n.ts:67,,
+129,문자열,未配置,구성되지 않음,1,packages/cli/src/tui/i18n.ts:68,,
+130,문자열,未知,알려지지 않은,1,packages/cli/src/tui/i18n.ts:69,,
+131,문자열,告诉 InkOS 要写什么、修改什么，或解释什么…,"InkOS에게 무엇을 써야 할지, 무엇을 수정해야 할지, 또는 무엇을 설명해야 할지 알려주세요...",1,packages/cli/src/tui/i18n.ts:72,,
+132,문자열,先告诉 InkOS 你要做什么。,먼저 InkOS에 원하는 작업을 알려주세요.,1,packages/cli/src/tui/i18n.ts:73,,
+133,문자열,回车发送 • /new • /short • /play • /cover • /write • /confirm • /model • /depth • /help,입력하여 보내기 • /새로 만들기 • /짧게 만들기 • /재생하기 • /표지 • /쓰기 • /확인하기 • /모델링하기 • /심층 분석하기 • /도움말,1,packages/cli/src/tui/i18n.ts:74,,
+134,문자열,处理中…,처리 중...,1,packages/cli/src/tui/i18n.ts:75,,
+135,문자열,上次请求失败,마지막 요청이 실패했습니다.,1,packages/cli/src/tui/i18n.ts:76,,
+136,문자열,可用命令：/new（建书）、/short（短篇）、/play（互动世界）、/cover（封面）、/write（写下一章）、/confirm、/cancel、/model [模型名]、/status、/clear、/depth、/quit。其他讨论和创作要求直接使用自然语言。,"사용 가능한 명령어: /new (책 생성), /short (단편 소설), /play (인터랙티브 월드), /cover (표지), /write (다음 장 작성), /confirm, /cancel, /model [모델 이름], /status, /clear, /depth, /quit. 기타 논의 및 제작 요구 사항은 자연어를 직접 사용하여 작성해 주십시오.",1,packages/cli/src/tui/i18n.ts:80,,
+137,템플릿,当前状态：⟦1⟧。,현재 상태: ⟦1⟧.,1,packages/cli/src/tui/i18n.ts:81,,
+138,문자열,当前 Ink 仪表盘里还不支持交互式 /config。请使用 inkos config set-global。,Ink 대시보드에서는 현재 대화형 /config 기능이 지원되지 않습니다. `inkos config set-global` 명령어를 사용해 주세요.,1,packages/cli/src/tui/i18n.ts:82,,
+139,템플릿,思考深度已切换为 ⟦1⟧。,사고의 깊이가 ⟦1⟧로 변경되었습니다.,1,packages/cli/src/tui/i18n.ts:83,,
+140,템플릿,当前模型：⟦1⟧。,현재 모델: ⟦1⟧.,1,packages/cli/src/tui/i18n.ts:84,,
+141,템플릿,当前 TUI 会话模型已切换为 ⟦1⟧。,현재 TUI 세션 모델이 ⟦1⟧로 변경되었습니다.,1,packages/cli/src/tui/i18n.ts:85,,
+142,문자열,开始构思新书。直接描述你的想法——题材、世界观、主角、核心冲突都可以。AI 会逐步引导，信息足够时会直接调用建书能力。,"새 책에 대한 아이디어를 구상해 보세요. 주제, 세계관, 주인공, 핵심 갈등 등 아이디어를 간단히 설명해 주시면 됩니다. AI가 단계별로 안내해 드리고, 충분한 정보가 입력되면 책 제작 기능을 자동으로 실행해 드립니다.",1,packages/cli/src/tui/i18n.ts:86,,
+143,문자열,未发现 LLM 配置。,LLM 구성이 발견되지 않았습니다.,1,packages/cli/src/tui/i18n.ts:87,,
+144,문자열,先配置 API 提供方。,먼저 API 제공업체를 구성합니다.,1,packages/cli/src/tui/i18n.ts:88,,
+145,문자열,你,너,1,packages/cli/src/tui/i18n.ts:91,,
+146,문자열,系统,체계,1,packages/cli/src/tui/i18n.ts:93,,
+147,문자열,检查中,검사 중에,1,packages/cli/src/tui/i18n.ts:97,,
+148,문자열,审阅中,검토 중,1,packages/cli/src/tui/i18n.ts:99,,
+149,문자열,更新中,업데이트 중,1,packages/cli/src/tui/i18n.ts:100,,
+150,문자열,轻量,경량,2,packages/cli/src/tui/i18n.ts:103 packages/cli/src/tui/local-commands.ts:48,판정용 — 코드가 이 문자열로 비교·검색한다. 같은 말을 쓰는 프롬프트와 함께 바뀌는지 확인,
+151,문자열,标准,기준,2,packages/cli/src/tui/i18n.ts:104 packages/cli/src/tui/local-commands.ts:53,판정용 — 코드가 이 문자열로 비교·검색한다. 같은 말을 쓰는 프롬프트와 함께 바뀌는지 확인,
+152,문자열,深入,심층 분석,2,packages/cli/src/tui/i18n.ts:105 packages/cli/src/tui/local-commands.ts:51,판정용 — 코드가 이 문자열로 비교·검색한다. 같은 말을 쓰는 프롬프트와 함께 바뀌는지 확인,
+153,정규식,/^\/深度\s+(浅|轻量|标准|普通|深|深入)$/,/^\/깊이\s+(얕음|경량|표준|보통|깊음|깊음)$/,1,packages/cli/src/tui/local-commands.ts:41,정규식 — 비우면 그대로 둔다. 이 정규식이 읽는 문자열을 번역하면 함께 고쳐야 한다,
+154,문자열,浅,얕은,1,packages/cli/src/tui/local-commands.ts:47,판정용 — 코드가 이 문자열로 비교·검색한다. 같은 말을 쓰는 프롬프트와 함께 바뀌는지 확인,
+155,문자열,深,깊은,1,packages/cli/src/tui/local-commands.ts:50,판정용 — 코드가 이 문자열로 비교·검색한다. 같은 말을 쓰는 프롬프트와 함께 바뀌는지 확인,
+156,문자열,普通,평범한,1,packages/cli/src/tui/local-commands.ts:54,판정용 — 코드가 이 문자열로 비교·검색한다. 같은 말을 쓰는 프롬프트와 함께 바뀌는지 확인,
+157,문자열,模型配置,모델 구성,1,packages/cli/src/tui/setup.ts:110,,
+158,문자열,配置模型服务后即可开始使用。,모델 서비스 구성이 완료되면 즉시 사용할 수 있습니다.,1,packages/cli/src/tui/setup.ts:111,,
+159,문자열,服务提供方,서비스 제공업체,1,packages/cli/src/tui/setup.ts:113,,
+160,문자열,接口地址,인터페이스 주소,1,packages/cli/src/tui/setup.ts:114,,
+161,문자열,API 密钥,API 키,1,packages/cli/src/tui/setup.ts:115,,
+162,문자열,保存范围,저장 범위,1,packages/cli/src/tui/setup.ts:117,,
+163,문자열,openai / anthropic / kkaiapi / custom（兼容 OpenAI 的代理）,openai / anthropic / kkaiapi / custom (OpenAI 호환 프록시),1,packages/cli/src/tui/setup.ts:120,,
+164,문자열,你的 API 入口地址,API 진입점,1,packages/cli/src/tui/setup.ts:121,,
+165,문자열,粘贴所选服务商的 API Key,선택한 서비스 제공업체의 API 키를 붙여넣으세요,1,packages/cli/src/tui/setup.ts:122,,
+166,문자열,例如 gpt-5.4、claude-sonnet-4-20250514、deepseek-chat,"예를 들어 gpt-5.4, claude-sonnet-4-20250514, deepseek-chat",1,packages/cli/src/tui/setup.ts:123,,
+167,문자열,global = 所有项目，project = 仅当前目录,"global은 모든 프로젝트를 의미하고, project는 현재 디렉터리만 의미합니다.",1,packages/cli/src/tui/setup.ts:124,,
+168,문자열,（默认）,(기본),1,packages/cli/src/tui/setup.ts:128,,
+169,문자열,所有项目,모든 프로젝트,1,packages/cli/src/tui/setup.ts:132,,
+170,문자열,当前目录,현재 디렉토리,1,packages/cli/src/tui/setup.ts:133,,
+171,문자열,已保存到,저장됨,1,packages/cli/src/tui/setup.ts:135,,
+172,템플릿,正在初始化项目：⟦1⟧/ ...,프로젝트 초기화 중: ⟦1⟧/ ...,1,packages/cli/src/tui/setup.ts:153,,
+173,문자열,项目已初始化,프로젝트가 초기화되었습니다.,1,packages/cli/src/tui/setup.ts:154,,
+174,문자열,# LLM 配置 —— 运行 inkos tui 进行交互式配置,# LLM 구성 — 대화형 구성을 위해 inkos tui를 실행하세요,1,packages/cli/src/tui/setup.ts:155,,
+175,문자열,/new 输入你的想法,/새로운 아이디어를 입력하세요,1,packages/cli/src/tui/slash-autocomplete.ts:4,,
+176,문자열,/short 输入短篇方向,/짧은 단편 소설 방향을 입력하세요,1,packages/cli/src/tui/slash-autocomplete.ts:5,,
+177,문자열,/play [open|guided] 输入互动世界开局,/play [open|guided] 인터랙티브 세계 시작,1,packages/cli/src/tui/slash-autocomplete.ts:6,,
+178,문자열,/cover 输入封面方向,/cover 표지 방향을 입력하세요,1,packages/cli/src/tui/slash-autocomplete.ts:7,,
+179,md,description: 从导入正文重建正典与运行时状态，并在原续写或系列新作边界内继续创作。,"설명: 가져온 텍스트에서 정식 설정 및 실행 상태를 재구성하고, 기존 속편 또는 새로운 시리즈의 범위 내에서 제작을 계속합니다.",1,packages/core/skills/inkos-continuation-writing/SKILL.md:3,,
+180,md,description: 基于外部正典创作同人作品，管理正典边界、角色声音与允许偏离。,"설명: 외부 설정을 기반으로 팬픽을 제작하고, 설정 범위, 캐릭터 목소리 등을 관리하며, 설정 변경을 허용합니다.",1,packages/core/skills/inkos-fanfic-writing/SKILL.md:3,,
+181,md,description: 从参考文本提取可迁移的文体方法，为全新故事建立可执行风格指纹。,설명: 참조 텍스트에서 전이 가능한 스타일 기법을 추출하여 완전히 새로운 스토리에 적용할 수 있는 실행 가능한 스타일 특징을 생성합니다.,1,packages/core/skills/inkos-imitation-writing/SKILL.md:3,,
+182,md,description: 互动影游的剧情树、变量旗标、可拍节点、多结局与资产连续性方法。Used for creation and authoring of interactive-film projects.,"설명: 스토리 트리, 변수 플래그, 촬영 가능한 노드, 다양한 엔딩, 에셋 연속성 등을 포함하는 인터랙티브 영화 프로젝트를 생성하고 제작하는 방법입니다.",1,packages/core/skills/inkos-interactive-film/SKILL.md:3,,
+183,md,"description: 长篇网文市场、榜单、平台趋势与对标研究。Use for evidence-based long-form fiction market research, not for ordinary drafting.","설명: 장편 온라인 문학 시장, 순위, 플랫폼 트렌드 및 벤치마킹에 대한 연구입니다. 일반적인 원고 작성 용도가 아닌, 증거 기반의 장편 소설 시장 조사에 사용됩니다.",1,packages/core/skills/inkos-long-market-research/SKILL.md:3,,
+184,md,description: 长篇小说拆稿、文风分析与可迁移机制提炼。Use when analyzing a full novel or long sample without copying its expression.,"설명: 이 방법은 장편 소설이나 긴 샘플 원고를 분석하고, 문체를 파악하여 활용 가능한 기법을 추출하는 것입니다. 표현을 그대로 베끼지 않고 장편 소설이나 긴 샘플을 분석할 때 유용합니다.",1,packages/core/skills/inkos-long-story-analysis/SKILL.md:3,,
+185,md,description: 长篇小说的场景构造、人物因果、信息释放与连载节奏。Used by InkOS long-form workers as their shared craft method.,"설명: 장편 소설의 장면 구성, 인물 간의 인과 관계, 정보 공개 방식, 연재 속도 조절 등을 다룹니다. InkOS 장편 소설 작가들이 공통적으로 사용하는 기법입니다.",1,packages/core/skills/inkos-long-writing/SKILL.md:3,,
+186,md,description: 互动世界场景和实体的插画方法，保持画面与当前事实一致，避免把游戏规则画成虚构界面。,"설명: 상호작용 가능한 세계 장면 및 개체를 표현하는 일러스트레이션 기법으로, 시각적 요소가 현재 현실과 일관성을 유지하면서 게임 규칙을 허구적인 인터페이스로 묘사하지 않는 것을 목표로 합니다.",1,packages/core/skills/inkos-play-illustration/SKILL.md:3,,
+187,md,"description: 品类中立的开放世界与分支互动推进方法。Used by InkOS Play workers for coherent action, state, time, and scene progression.","설명: 카테고리에 구애받지 않는 오픈 월드 방식으로, 분기형 상호작용을 통해 게임 진행을 구현합니다. InkOS Play 워커에서 일관된 액션, 상태, 시간 및 장면 진행을 위해 사용됩니다.",1,packages/core/skills/inkos-play-world/SKILL.md:3,,
+188,md,description: 核对短篇简介、卖点和封面说明能否交付同一本成稿。Use for factual and visual review of a finished sales package.,"설명: 간략한 줄거리, 주요 판매 포인트, 표지 설명이 최종본에 모두 포함될 수 있는지 확인합니다. 완성된 판매 패키지의 사실적 및 시각적 검토에 사용됩니다.",1,packages/core/skills/inkos-sales-package-review/SKILL.md:3,,
+189,md,description: 小说、创意与大纲到可演剧本的改编方法。Used for script and short-drama production.,"설명: 소설, 아이디어, 개요를 무대 공연용 대본으로 각색하는 방법. 대본 및 단막극 제작에 사용됩니다.",1,packages/core/skills/inkos-script-writing/SKILL.md:3,,
+190,md,⟦1⟧短剧生产提示词,⟦1⟧ 단편 드라마 제작 아이디어,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:1,,
+191,md,这份文档放可直接给模型执行的提示词。原则是少结构、强判断、重场面，不把短剧写成小说摘要，也不把模型困在表格里。,"이 문서에는 모델이 실행할 때 직접 입력할 수 있는 프롬프트가 포함되어 있습니다. 핵심 원칙은 최소한의 구조, 뛰어난 판단력, 그리고 장면 묘사에 중점을 두는 것입니다. 소설 요약처럼 짧은 드라마를 작성하거나 모델을 표에만 국한시키는 것은 피해야 합니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:3,,
+192,md,默认分工：,기본 업무 분담:,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:5,,
+193,md,⟦1⟧⟦2⟧：原素材理解、60 集方案、审稿、重写诊断。,"⟦1⟧⟦2⟧: 원작을 이해하고, 60회 분량의 에피소드 계획을 수립하고, 원고를 검토하고, 진단을 다시 작성합니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:7,,
+194,md,⟦1⟧⟦2⟧：前 10 集正文、按明确方向重写。,⟦1⟧⟦2⟧: 명확한 방향에 따라 재작성된 본편의 첫 10화.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:8,,
+195,md,变量：,변하기 쉬운:,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:10,,
+196,md,【原素材】= 小说、剧本、大纲或抽取文本,"[원본 자료] = 소설, 시나리오, 개요 또는 발췌 텍스트",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:13,,
+197,md,【目标集数】= 例如 60 集,[목표 에피소드 수] = 예: 60개 에피소드,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:14,,
+198,md,【单集时长】= 例如 2-3 分钟,[에피소드 길이] = 예: 2~3분,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:15,,
+199,md,【甲方要求】= 可选，例如“战斗场面宏大一些”“不能乱扩”“符合原主线”“更偏短剧节奏”,"【의뢰인 요구사항】= 선택 사항, 예: ""더욱 웅장한 전투 장면"", ""임의로 확장할 수 없음"", ""원작 메인 스토리라인에 부합해야 함"", ""단편 드라마처럼 빠른 전개"".",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:16,,
+200,md,【参考机制】= 从 benchmark 里挑出的 3-5 条可借机制,[참조 메커니즘] = 벤치마크에서 선택된 3~5개의 차용 가능한 메커니즘.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:17,,
+201,md,⟦1⟧1. 原素材理解,⟦1⟧1. 원작 이해하기,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:20,,
+202,md,用途：让模型先读懂素材，不直接写集纲。,목적: 모델이 개요를 직접 작성하기 전에 먼저 원자료를 이해할 수 있도록 하기 위함입니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:22,,
+203,md,你是短剧改编编剧。请阅读下面的原素材，把它理解成可以改编为竖屏短剧的故事底盘。,"당신은 단편 드라마를 각색하는 시나리오 작가입니다. 아래 원작을 읽고, 이를 세로형 화면 단편 드라마로 각색할 수 있는 스토리 구조로 이해해 주세요.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:25,,
+204,md,目标：,목표:,2,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:27 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:169,,
+205,md,⟦1⟧先读懂主线，不要急着写集数。,"⟦1⟧ 먼저, 주요 줄거리를 파악하세요. 에피소드 번호를 서둘러 적지 마세요.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:28,,
+206,md,⟦1⟧判断这部作品最能留人的情绪发动机。,⟦1⟧ 이 작품을 가장 기억에 남게 만드는 감정적 동력을 파악하십시오.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:29,,
+207,md,⟦1⟧找出必须保留的主线、人物关系和关键事件。,"⟦1⟧ 유지해야 할 주요 줄거리, 등장인물 간의 관계 및 핵심 사건을 파악하십시오.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:30,,
+208,md,⟦1⟧找出可以扩成短剧情节的空白。,⟦1⟧짧은 이야기로 확장할 수 있는 빈칸을 찾아보세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:31,,
+209,md,⟦1⟧找出不能乱扩的地方，避免破坏原故事。,⟦1⟧ 기존 스토리를 방해하지 않도록 확장이 허용되지 않는 영역을 파악합니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:32,,
+210,md,请用中文输出：,중국어로 출력해 주세요:,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:34,,
+211,md,⟦1⟧一句话主线,⟦1⟧ 한 문장으로 된 주요 줄거리,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:36,,
+212,md,⟦1⟧主角真正想要什么,⟦1⟧주인공이 진정으로 원하는 것은 무엇인가?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:37,,
+213,md,⟦1⟧核心情绪发动机,⟦1⟧ 핵심 감정 엔진,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:38,,
+214,md,⟦1⟧主要人物关系,⟦1⟧ 주요 등장인물 간의 관계,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:39,,
+215,md,⟦1⟧必须保留的关键事件,⟦1⟧보관해야 할 주요 이벤트,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:40,,
+216,md,⟦1⟧可以扩写的剧情空白,⟦1⟧ 플롯 확장을 위한 빈 공간,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:41,,
+217,md,⟦1⟧不应该乱改的风险点,⟦1⟧ 임의로 변경해서는 안 되는 위험 요소,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:42,,
+218,md,⟦1⟧最适合短剧化的可拍场面,⟦1⟧단편 드라마에 가장 적합한 장면들,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:43,,
+219,md,⟦1⟧这部短剧最该靠什么让观众继续看,⟦1⟧ 시청자들이 계속 시청하도록 하려면 이 단편 드라마는 무엇에 의존해야 할까요?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:44,,
+220,md,不要写成标签表。每一点都要说清楚原因。,목록 형식으로 작성하지 마십시오. 각 항목에 대한 이유를 명확하게 설명하십시오.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:46,,
+221,md,【目标集数】,[목표 에피소드 수],2,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:48 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:120,,
+222,md,{{目标集数}},{{목표 에피소드 수}},2,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:49 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:121,,
+223,md,【单集时长】,에피소드 길이,2,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:51 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:123,,
+224,md,{{单集时长}},{{에피소드 길이}},2,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:52 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:124,,
+225,md,【甲方要求】,[A측 요구사항],5,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:54 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:126 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:212 외 2,,
+226,md,{{甲方要求}},{{A측 요구사항}},5,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:55 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:127 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:213 외 2,,
+227,md,【原素材】,【원본 자료】,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:57,,
+228,md,{{原素材}},{{원본 자료}},1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:58,,
+229,md,⟦1⟧2. Benchmark 机制匹配,⟦1⟧2. 벤치마크 메커니즘 매칭,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:61,,
+230,md,用途：不是抄样本，而是给模型商业短剧参照。,"목적: 샘플을 복제하려는 것이 아니라, 상업용 단편 드라마 제작에 참고 자료를 제공하기 위함입니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:63,,
+231,md,你是短剧策划。请根据原素材理解结果，为这部短剧选择 3-5 个可借鉴的商业机制。,"당신은 단편 드라마 기획자입니다. 원작을 바탕으로 결과를 분석하고, 이 단편 드라마에 적합한 3~5개의 실행 가능한 비즈니스 모델을 선정해 주세요.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:66,,
+232,md,注意：,알아채다:,2,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:68 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:200,,
+233,md,⟦1⟧只能借机制，不能照搬样本的人名、地点、道具和具体桥段顺序。,"⟦1⟧ 우리는 메커니즘만 빌릴 수 있을 뿐, 샘플의 이름, 위치, 소품, 그리고 특정 플롯 순서를 복사할 수는 없습니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:69,,
+234,md,⟦1⟧重点看开局压迫、前 10 集留存、身份/证据/误会/规则的延迟揭露、集尾钩子。,"⟦1⟧초기 억압, 첫 10화의 내용 유지, 정체/증거/오해/규칙의 지연된 폭로, 그리고 각 화의 마지막에 나오는 반전 요소에 집중하세요.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:70,,
+235,md,⟦1⟧如果原素材是玄幻、民俗、悬疑、喜剧或高概念，不要强行套赘婿打脸。,"⟦1⟧ 원작이 판타지, 민속, 서스펜스, 코미디 또는 고도의 컨셉을 가진 작품이라면, ""사위"" 장르에 억지로 끼워 맞추지 마세요.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:71,,
+236,md,请输出：,출력해 주세요:,2,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:73 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:237,,
+237,md,⟦1⟧这部作品的短剧发动机判断,⟦1⟧ 본 작품의 단편극 엔진에 대한 평가,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:75,,
+238,md,⟦1⟧可借机制 3-5 条,⟦1⟧ 대출 메커니즘 (3-5가지 규칙),1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:76,,
+239,md,⟦1⟧每条机制应该怎样用于本故事,⟦1⟧ 이 이야기에서 각 메커니즘은 어떻게 사용되어야 할까요?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:77,,
+240,md,⟦1⟧明确不能借什么,⟦1⟧ 빌릴 수 없는 것을 명확하게 정의하세요,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:78,,
+241,md,【原素材理解结果】,[원본 자료 이해 결과],6,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:80 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:114 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:158 외 3,,
+242,md,{{原素材理解结果}},{{원본 자료 이해 결과}},6,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:81 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:115 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:159 외 3,,
+243,md,【可参考的 benchmark 摘要】,[참고용 벤치마크 요약],1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:83,,
+244,md,{{benchmark摘要}},{{벤치마크 요약}},1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:84,,
+245,md,⟦1⟧3. 60 集总方案,⟦1⟧3. 60 중앙 집중식 계획,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:87,,
+246,md,用途：先搭完整 60 集骨架，避免前 10 集写完后后面散掉。,"목적: 전체 60개 에피소드에 대한 완벽한 틀을 먼저 구축하여, 처음 10개 에피소드가 작성된 후 이후 에피소드들이 무너지지 않도록 하는 것입니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:89,,
+247,md,你是竖屏短剧主编。请把下面的故事扩展成 {{目标集数}} 集短剧总方案。,당신은 세로형 화면 단편 드라마 시리즈의 총괄 편집자입니다. 다음 이야기를 목표 에피소드 수에 맞춰 단편 드라마 시리즈로 각색해 주세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:92,,
+248,md,要求：,필요하다:,3,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:94 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:137 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:264,,
+249,md,⟦1⟧必须保留原素材主线和人物弧光。,⟦1⟧ 원작의 주요 스토리라인과 캐릭터의 변화 과정은 반드시 보존되어야 합니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:95,,
+250,md,⟦1⟧可以扩充事件，但不能乱加无关支线。,"⟦1⟧ 이벤트는 확장할 수 있지만, 관련 없는 부가 스토리를 임의로 추가할 수는 없습니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:96,,
+251,md,⟦1⟧每一集都要有明确事件功能，不能只写“关系升温”“危机加深”这种空话。,"⟦1⟧ 각 에피소드는 명확한 사건 기능을 가져야 하며, ""관계가 돈독해진다"" 또는 ""위기가 심화된다""와 같은 의미 없는 표현만으로는 충분하지 않습니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:97,,
+252,md,⟦1⟧每一段都要有观众最想看的东西。,⟦1⟧ 모든 부분에는 시청자가 가장 보고 싶어하는 내용이 포함되어야 합니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:98,,
+253,md,⟦1⟧第 1-10 集要特别密，不能写成背景介绍。,"⟦1⟧ 1화부터 10화까지는 내용이 매우 알차야 하며, 단순히 배경 설명이나 도입부로 작성되어서는 안 됩니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:99,,
+254,md,⟦1⟧如果有甲方要求，必须自然融入剧情。,"⟦1⟧클라이언트의 요청이 있는 경우, 스토리라인에 자연스럽게 통합되어야 합니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:100,,
+255,md,请先按阶段写：,먼저 단계별로 작성해 주세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:102,,
+256,md,⟦1⟧第 1-10 集：开局强冲突和第一轮卡点,⟦1⟧ 1~10화: 강렬한 초반 갈등과 주요 쟁점의 첫 번째 라운드,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:104,,
+257,md,⟦1⟧第 11-25 集：入局、盟友、次级反派和第一次大反击,"⟦1⟧ 11화~25화: 게임 시작, 동맹, 조연 악당, 그리고 첫 번째 대규모 반격",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:105,,
+258,md,⟦1⟧第 26-45 集：核心秘密、旧仇、身份或规则真相浮出水面,"⟦1⟧ 26화~45화: 핵심 비밀, 묵은 원한, 그리고 정체성이나 규칙에 대한 진실이 드러납니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:106,,
+259,md,⟦1⟧第 46-60 集：最终对撞、伏笔回收、情绪回报,"⟦1⟧ 46~60화: 최후의 충돌, 복선과 결말, 감정적 보상",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:107,,
+260,md,然后写逐集方案：,"그다음, 에피소드별 해결 과정을 작성하세요:",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:109,,
+261,md,⟦1⟧每集 1-2 句话。,⟦1⟧ 에피소드당 1~2 문장.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:110,,
+262,md,⟦1⟧每集必须包含本集事件和集尾钩子。,⟦1⟧ 각 에피소드에는 해당 에피소드의 사건과 에피소드 끝부분의 흥미로운 결말이 포함되어야 합니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:111,,
+263,md,⟦1⟧不要写正文。,⟦1⟧ 본문을 작성하지 마세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:112,,
+264,md,【参考机制】,[참조 메커니즘],1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:117,,
+265,md,{{参考机制}},{{참조 메커니즘}},1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:118,,
+266,md,⟦1⟧4. 前 10 集细纲,⟦1⟧4. 첫 10화의 상세 개요,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:130,,
+267,md,用途：把前 10 集从“逐集一句话”变成能写正文的戏。,"목적: 첫 10개 에피소드를 ""에피소드당 한 문장"" 형식에서 하나의 메인 스토리로 발전시킬 수 있는 대본으로 변환하는 것.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:132,,
+268,md,你是短剧分集编剧。请根据 60 集总方案，把前 10 集细化成可写正文的分集细纲。,"당신은 단편 드라마 시리즈의 에피소드 작가입니다. 총 60화로 구성된 제작 계획을 바탕으로, 첫 10화에 대한 상세한 에피소드 개요를 작성하여 본문에 포함시켜 주십시오.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:135,,
+269,md,⟦1⟧每集只围绕一个中心事件。,⟦1⟧ 각 에피소드는 하나의 중심 사건을 중심으로 전개됩니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:138,,
+270,md,⟦1⟧每集都要有眼前冲突，不要只讲背景。,⟦1⟧ 각 에피소드에는 즉각적인 갈등이 있어야 합니다. 배경에만 집중하지 마세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:139,,
+271,md,⟦1⟧每集都要让主角或核心人物做一个主动选择。,⟦1⟧ 각 에피소드는 주인공이나 핵심 인물이 능동적인 선택을 하도록 요구해야 합니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:140,,
+272,md,⟦1⟧能用证据、信物、动作、台词推进，就不要用解释。,"⟦1⟧ 이야기를 진행시키는 데 증거, 단서, 행동 또는 대화를 사용할 수 있다면 설명을 사용하지 마세요.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:141,,
+273,md,⟦1⟧第 10 集要卡在第一轮大危机或大秘密上。,⟦1⟧ 10화는 첫 번째 주요 위기 또는 비밀에 얽매일 것입니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:142,,
+274,md,每集输出：,에피소드별 출력:,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:144,,
+275,md,第 X 集：标题,에피소드 X: 제목,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:146,,
+276,md,中心事件：,주요 행사:,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:147,,
+277,md,本集冲突：,이번 에피소드의 갈등:,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:148,,
+278,md,人物主动选择：,캐릭터 활성 선택:,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:149,,
+279,md,新信息或新证据：,새로운 정보 또는 새로운 증거:,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:150,,
+280,md,不要写正文，不要写成长篇小说章节概要。,본문을 작성하지 마세요. 소설의 장별 요약도 작성하지 마세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:153,,
+281,md,【60 集总方案】,[60세대 ​​통합 계획],1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:155,,
+282,md,{{60集总方案}},{{60회 에피소드 요약 계획}},1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:156,,
+283,md,⟦1⟧5. 前 10 集正文,⟦1⟧5. 첫 10화,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:162,,
+284,md,用途：让模型直接写成可交付短剧剧本，不写小说。,목적: 소설을 쓰지 않고도 모델을 바로 단편 희곡 대본으로 작성할 수 있도록 하는 것.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:164,,
+285,md,你是竖屏短剧编剧。请根据前 10 集细纲，写出前 10 集正文剧本。,"당신은 세로형 화면 단편 드라마의 시나리오 작가입니다. 첫 10화의 개요를 바탕으로, 첫 10화의 대본을 작성해 주세요.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:167,,
+286,md,⟦1⟧单集 {{单集时长}}。,⟦1⟧ 단일 에피소드 {{단일 에피소드 길이}}.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:170,,
+287,md,⟦1⟧每集 2-4 个场次。,⟦1⟧ 각 에피소드는 2~4개의 장면으로 구성됩니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:171,,
+288,md,⟦1⟧写成可拍剧本，不要写成小说。,⟦1⟧ 소설이 아닌 시나리오 형식으로 쓰세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:172,,
+289,md,⟦1⟧动作写演员能演的画面。,⟦1⟧ 동작 설명은 배우들이 연기할 수 있는 장면을 묘사합니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:173,,
+290,md,⟦1⟧台词短、狠、带冲突。,"⟦1⟧ 대화는 짧고, 날카로우며, 갈등으로 가득 차 있습니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:174,,
+291,md,⟦1⟧少用旁白和心理描写。,⟦1⟧ 서술과 심리적 묘사의 사용을 최소화하십시오.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:175,,
+292,md,⟦1⟧每场都要推进冲突、证据、关系、危机或情绪。,"⟦1⟧ 각 회기는 갈등, 증거, 관계, 위기 또는 감정을 진전시켜야 합니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:176,,
+293,md,⟦1⟧集尾钩子要卡在最想看的地方，不要用总结句。,"⟦1⟧ 문장 끝의 후크는 가장 눈에 띄게 하고 싶은 위치에 배치해야 하며, 결론 문장을 사용해서는 안 됩니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:177,,
+294,md,⟦1⟧如果甲方明确要求宏大场面，或原素材本身卖点就是战斗、灾难、阵法、奇观，再提高大场面密度；没有这类要求时，不要为了宏大而牺牲人物、主线和成本感。,"⟦1⟧ 클라이언트가 웅장한 장면을 명시적으로 요구하거나 원작의 핵심 매력이 전투, 재난, 진형, 볼거리인 경우 대규모 장면의 비중을 높이십시오. 그러나 그러한 요구 사항이 없는 경우에는 웅장함을 위해 캐릭터, 주요 스토리라인, 그리고 제작비에 대한 감각을 희생하지 마십시오.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:178,,
+295,md,⟦1⟧启用宏大场面时，不要把宏大写成“航拍、大全景、快切”的空镜头说明。每个大场面必须写清：人物要达成什么、主角付出什么代价、关键人物看见什么线索、结束后留下什么新危机。,"⟦1⟧ 웅장한 장면을 사용할 때는 ""항공 촬영, 와이드 샷, 빠른 편집"" 또는 빈 장면으로 묘사하지 마십시오. 각 웅장한 장면은 등장인물들이 무엇을 달성하려는지, 주인공이 기꺼이 감수하려는 대가는 무엇인지, 주요 등장인물들이 어떤 단서를 보는지, 그리고 장면이 끝난 후 어떤 새로운 위기가 남는지를 명확하게 보여주어야 합니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:179,,
+296,md,⟦1⟧民俗玄幻、战斗、灾难、阵法类短剧在 brief 要求下可以写大场面，但大场面必须推动主线。把场面写成具体目标、阻力和代价，并按全剧方案保留后续的关键揭晓。,"⟦1⟧ 민속 판타지, 전투, 재난, 진형을 주제로 한 단막극은 짧은 분량의 요구 사항 내에서 대규모 장면을 포함할 수 있지만, 이러한 장면은 주요 줄거리를 이끌어야 합니다. 장면을 구체적인 목표, 장애물, 그리고 대가로 묘사하고, 핵심적인 반전은 전체 극 계획의 후반부에 배치하십시오.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:180,,
+297,md,⟦1⟧主角强时必须有反噬、限制或救人代价。不要只写招式名和光效。,"⟦1⟧ 주인공이 강할 때는 타인을 구하는 데 따르는 역효과, 제약, 또는 대가가 반드시 있어야 합니다. 단순히 기술 이름과 시각 효과만 나열하지 마세요.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:181,,
+298,md,格式：,체재:,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:183,,
+299,md,第1集 标题,에피소드 1 제목,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:185,,
+300,md,1-1 夜 外 地点,1:1 야간 야외 위치,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:187,,
+301,md,人物：角色A、角色B,"등장인물: A 역할, B 역할",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:188,,
+302,md,△动作写可拍画面。,△ 액션 장면을 촬영할 수 있습니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:189,,
+303,md,角色A：台词。,캐릭터 A: 대사.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:190,,
+304,md,角色B：台词。,문자 B: 선.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:191,,
+305,md,1-2 夜 内 地点,1~2박 숙박 장소,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:193,,
+306,md,人物：角色A、角色C,"등장인물: A 역할, C 역할",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:194,,
+307,md,△继续推动事件。,△ 행사를 계속 추진해 주세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:195,,
+308,md,角色C：台词。,문자 C: 선.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:196,,
+309,md,集尾钩子：一句话写清楚卡在哪里。,꼬리 갈고리: 문제가 어디에 있는지 한 문장으로 명확하게 설명하십시오.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:198,,
+310,md,⟦1⟧不要输出创作说明。,⟦1⟧ 생성 메모를 출력하지 마십시오.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:201,,
+311,md,⟦1⟧不要解释你为什么这么写。,⟦1⟧ 왜 이렇게 썼는지 설명하지 마세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:202,,
+312,md,⟦1⟧不要省略成“略”。,"⟦1⟧ ""생략됨""으로 생략하지 마십시오.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:203,,
+313,md,⟦1⟧不要把每集写成大纲。,⟦1⟧ 각 에피소드를 개요 형식으로 작성하지 마세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:204,,
+314,md,【前 10 集细纲】,[첫 10화의 상세 줄거리],1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:206,,
+315,md,{{前10集细纲}},첫 10개 에피소드의 상세 개요,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:207,,
+316,md,⟦1⟧6. 审稿,⟦1⟧6. 원고 검토,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:216,,
+317,md,用途：让模型判断内容质量，不做机械规则打分。,목적: 기계적인 채점 규칙에 의존하지 않고 모델이 콘텐츠의 질을 판단할 수 있도록 하는 것.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:218,,
+318,md,你是短剧主编。请审下面的前 10 集剧本。,당신은 단편 드라마 시리즈의 시나리오 작가입니다. 아래에 있는 첫 10개 에피소드의 시나리오를 검토해 주세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:221,,
+319,md,你要判断它是否像真实竖屏短剧，而不是小说摘要。重点看：,소설 줄거리가 아니라 실제 세로형 단편 드라마와 유사한지 판단해야 합니다. 다음 사항에 특히 주의하세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:223,,
+320,md,⟦1⟧是否保留原素材主线。,⟦1⟧원작의 주요 줄거리를 유지할지 여부.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:225,,
+321,md,⟦1⟧有没有乱扩无关支线。,⟦1⟧본 퀘스트와 관련 없는 사이드 퀘스트가 무작위로 추가되나요?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:226,,
+322,md,⟦1⟧第 1 集是否直接进强事件。,⟦1⟧ 1화가 곧바로 중요한 사건으로 이어질까요?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:227,,
+323,md,⟦1⟧每集有没有眼前冲突。,⟦1⟧ 각 에피소드에 즉각적인 갈등 상황이 있나요?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:228,,
+324,md,⟦1⟧人物是否靠动作和台词成立。,⟦1⟧ 등장인물의 성격이 행동과 대사를 통해 확립되는지 여부.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:229,,
+325,md,⟦1⟧台词是否能演，动作是否能拍。,⟦1⟧대사를 연기할 수 있나요? 동작을 촬영할 수 있나요?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:230,,
+326,md,⟦1⟧如果有宏大场面需求，是否真的写出了大场面；大场面是否绑定目标、代价、线索和钩子，而不是只有镜头词。,"⟦1⟧웅장한 장면이 필요하다면, 그 장면들은 실제로 글로 작성되었습니까? 그 웅장한 장면들은 단순히 시각적인 묘사에 그치지 않고, 목표, 비용, 단서, 그리고 흥미를 유발하는 요소와 연관되어 있습니까?",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:231,,
+327,md,⟦1⟧是否过早消耗终局大牌，例如提前完成最终牺牲、一次讲透核心秘密。,"⟦1⟧ 마지막에 사용할 핵심 카드를 너무 일찍 써버리는 경우, 예를 들어 마지막 희생을 너무 일찍 하거나 핵심 비밀을 한꺼번에 모두 공개하는 경우.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:232,,
+328,md,⟦1⟧集尾钩子是否卡在最想看的地方。,⟦1⟧ 꼬리 갈고리가 가장 원하는 위치에 있나요?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:233,,
+329,md,⟦1⟧第 10 集是否形成继续看的大卡点。,⟦1⟧ 10화가 계속 시청하게 만드는 중요한 전환점이 될까요?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:234,,
+330,md,⟦1⟧如果有甲方要求，是否被真正落实。,"⟦1⟧고객의 요구사항이 있다면, 실제로 구현되었습니까?",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:235,,
+331,md,⟦1⟧总判断：能否进入下一轮,⟦1⟧ 종합 평가: 다음 라운드 진출 가능 여부,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:239,,
+332,md,⟦1⟧最大的 3 个问题,⟦1⟧ 가장 큰 3가지 문제점,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:240,,
+333,md,⟦1⟧每个问题为什么会伤留存或交付,⟦1⟧각 문제가 유지율이나 제공률에 영향을 미치는 이유는 무엇입니까?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:241,,
+334,md,⟦1⟧应该怎样重写,⟦1⟧ 어떻게 다시 써야 할까요?,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:242,,
+335,md,⟦1⟧哪些地方必须保留，不要误伤,"⟦1⟧ 어떤 부분을 보존해야 하며, 불필요하게 손상시키지 않으려면 어떻게 해야 할까요?",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:243,,
+336,md,不要泛泛夸奖。不要只说“加强冲突”。必须指出具体集数和具体问题。,"막연한 칭찬은 하지 마세요. 단순히 ""갈등을 심화시키세요""라고만 말하지 마세요. 에피소드 수와 구체적인 쟁점을 명시해야 합니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:245,,
+337,md,【前 10 集剧本】,[첫 10회 분량의 대본],1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:250,,
+338,md,{{前10集剧本}},첫 10회 에피소드 대본,2,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:251 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:278,,
+339,md,⟦1⟧7. 按审稿意见重写,⟦1⟧7. 검토자의 의견에 따라 다시 작성하세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:257,,
+340,md,用途：把审稿问题转回模型重写，不人工修成品。,목적: 최종 제품을 수동으로 수정하지 않고 검토 문제점을 모델에 다시 전달하여 재작성을 진행하기 위함입니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:259,,
+341,md,你是短剧改稿编剧。请根据主编审稿意见，重写前 10 集剧本。,당신은 단편 드라마 시리즈의 시나리오 작가입니다. 편집장의 의견을 반영하여 첫 10화의 대본을 다시 작성해 주세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:262,,
+342,md,⟦1⟧必须解决审稿指出的问题。,⟦1⟧ 검토자들이 지적한 문제점들을 반드시 해결해야 합니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:265,,
+343,md,⟦1⟧必须保留审稿要求保留的优点和关键情节。,⟦1⟧ 검토자들이 요구하는 장점과 핵심 세부 사항을 유지해야 합니다.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:266,,
+344,md,⟦1⟧不要另起新故事。,⟦1⟧ 새로운 이야기를 시작하지 마세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:267,,
+345,md,⟦1⟧不要把剧本改成小说。,⟦1⟧ 이 대본을 소설로 각색하지 마십시오.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:268,,
+346,md,⟦1⟧不要只局部补几句，要让前 10 集整体顺起来。,"⟦1⟧ 특정 부분에 몇 줄만 추가하지 말고, 처음 10화 전체가 매끄럽게 이어지도록 만드세요.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:269,,
+347,md,⟦1⟧如果某一集问题严重，可以重排前 10 集事件顺序，但不能破坏原素材主线。,"⟦1⟧ 특정 에피소드에 심각한 문제가 있는 경우, 이전 10개 에피소드의 사건 순서를 재배열할 수 있지만, 원작의 주요 줄거리는 변경할 수 없습니다.",1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:270,,
+348,md,输出完整前 10 集正文剧本。,첫 10개 에피소드의 전체 대본을 출력하세요.,1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:272,,
+349,md,【原前 10 集剧本】,[첫 10회 분량의 원고],1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:277,,
+350,md,【审稿意见】,[리뷰어 의견],1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:280,,
+351,md,{{审稿意见}},{{리뷰어 의견}},1,packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:281,,
+352,md,description: 商业短篇市场、平台样本、标题与移动端阅读趋势研究。Use for evidence-based short-fiction market research.,"연구 설명: 본 연구는 단편 소설 작품의 시장, 플랫폼별 표본, 작품명, 모바일 독서 트렌드를 분석합니다. (증거 기반 단편 소설 시장 조사에 활용됨)",1,packages/core/skills/inkos-short-market-research/SKILL.md:3,,
+353,md,description: 商业短篇拆稿、情绪链、证据链和反转机制分析。Use to deconstruct a short story into transferable craft.,"설명: 단편 광고 스토리의 구조, 감정선, 증거 제시 과정, 그리고 반전 메커니즘을 분석합니다. (단편 스토리를 다른 분야에 적용 가능한 기법으로 분해하는 데 사용됩니다.)",1,packages/core/skills/inkos-short-story-analysis/SKILL.md:3,,
+354,md,description: 商业短篇的构思、一次写完、整篇审改与包装。Use for confirmed standalone short-fiction production.,"설명: 상업 단편 소설의 기획, 집필, 편집 및 패키징. 독립적인 단편 소설 작품으로 제작이 확정된 프로젝트입니다.",1,packages/core/skills/inkos-short-writing/SKILL.md:3,,
+355,md,description: 从既有 Work 正典派生番外，保持母本事实同时建立独立的侧篇弧线。,"설명: 이 외전은 기존 작품의 설정에서 파생되었으며, 원작의 사실 관계를 유지하면서 독립적인 이야기 전개를 보여줍니다.",1,packages/core/skills/inkos-spinoff-writing/SKILL.md:3,,
+356,md,description: 根据作品、平台与用户视觉要求设计或生成封面。Use for story-cover direction and confirmed cover generation.,"설명: 작품, 플랫폼 및 사용자의 시각적 요구 사항에 따라 표지를 디자인하거나 생성합니다. 스토리 표지 방향 설정 및 표지 생성 확정에 사용됩니다.",1,packages/core/skills/inkos-story-cover/SKILL.md:3,,
+357,md,"description: 识别并修复空泛、模板化、总结腔和其他AI写作痕迹，同时保留作者声音。Use for semantic prose cleanup, not keyword deletion.","설명: 모호하고, 정형화되어 있으며, 틀에 박힌 표현 등 AI가 생성한 글쓰기에서 흔히 나타나는 특징들을 식별하고 수정하여 작성자의 개성을 유지합니다. 키워드 삭제가 아닌 의미론적 문장 정리 작업에 사용됩니다.",1,packages/core/skills/inkos-story-deslop/SKILL.md:3,,
+358,md,description: 导入已有小说、逆向重建设定与续写工程，并区分母本参考。Use for importing manuscripts or attaching external canon safely.,"설명: 기존 소설을 불러와 설정 및 속편 프로젝트를 역설계하고, 원본과 원본 참조를 구분합니다. 원고를 안전하게 불러오거나 외부 설정을 첨부하는 데 사용하세요.",1,packages/core/skills/inkos-story-import/SKILL.md:3,,
+359,md,description: 按题材、目标读者和用户标准审稿，展示具体问题并协作修订。Use for chapter or manuscript review with transparent criteria.,"설명: 주제, 대상 독자 및 사용자 기준에 따라 원고를 검토하고, 구체적인 문제점을 파악하며, 수정 작업에 협력합니다. 투명한 기준에 따라 챕터 또는 원고 검토에 활용할 수 있습니다.",1,packages/core/skills/inkos-story-review/SKILL.md:3,,
+360,md,description: 剧本与叙事文本到可拍、可画、可生图分镜的视觉拆解方法。Used for storyboard and image-prompt production.,"설명: 대본과 내레이션 텍스트를 시각적으로 분해하여 촬영, 드로잉 또는 원본 이미지 형식으로 렌더링할 수 있는 스토리보드를 생성하는 방법입니다. 스토리보드 및 이미지 프롬프트 제작에 사용됩니다.",1,packages/core/skills/inkos-storyboard/SKILL.md:3,,
+361,md,description: 长文任意语言互译、术语一致性、分段续跑与章节审校方法。Used by InkOS translation workers.,"설명: 두 언어 간 장문 텍스트 번역을 위한 방법으로, 용어 일관성을 보장하고, 부분 번역을 가능하게 하며, 챕터별 검토를 용이하게 합니다. InkOS 번역 담당자들이 사용합니다.",1,packages/core/skills/inkos-translation/SKILL.md:3,,
+362,문자열,⟦1⟧⟦2⟧## 用户上传文件（宿主已接收，用户授权本轮使用）,"⟦1⟧⟦2⟧## 사용자가 파일을 업로드했습니다 (호스트가 파일을 수신했으며, 사용자는 이번 라운드에서 해당 파일 사용을 승인했습니다)",1,packages/core/src/agent/agent-session.ts:386,,
+363,문자열,⟦1⟧内容：,⟦1⟧ 내용:,1,packages/core/src/agent/agent-session.ts:395,,
+364,문자열,#NAME?,#이름?,1,packages/core/src/agent/agent-session.ts:400,,
+365,문자열,- 内容：宿主已保存；任务需要时使用 workspace__read 读取 stored_path,- 내용: 호스트가 이를 저장했습니다. 작업은 필요할 때 workspace__read를 사용하여 stored_path를 읽습니다.,1,packages/core/src/agent/agent-session.ts:404,,
+366,문자열,"Optional reference mode, e.g. 盛世天下-style multi-ending interactive drama.","선택적 참조 모드, 예: ""번영하는 세계"" 스타일의 다중 엔딩 인터랙티브 드라마.",2,packages/core/src/agent/agent-tools.ts:332 packages/core/src/agent/agent-tools.ts:2093,,
+367,문자열,"Source language as a human-readable name, e.g. Auto detect, Japanese, English, Chinese (Simplified), 繁体中文（台湾）. Do not require ISO abbreviations.","원어는 사람이 읽기 쉬운 이름으로 지정하십시오(예: 자동 감지, 일본어, 영어, 중국어(간체), 중국어(대만 번체)). ISO 약어는 필요하지 않습니다.",1,packages/core/src/agent/agent-tools.ts:340,,
+368,문자열,"Natural-language query written by the agent from the user's current task, e.g. 冷库赔偿款 0607 账页 or storyboard shot requirements.","사용자의 현재 작업에서 에이전트가 작성한 자연어 쿼리입니다. 예를 들어, ""냉동 보관 보상 0607 계정 페이지"" 또는 ""스토리보드 샷 요구 사항""과 같습니다.",1,packages/core/src/agent/agent-tools.ts:923,,
+369,문자열,"bind only: user-defined natural-language purposes, e.g. 开篇机制, 人物关系, 调查节奏. Preserve the user's words instead of mapping them to a fixed taxonomy.","바인딩 전용: 사용자 정의 자연어 목적(예: 게임 시작 방식, 캐릭터 간 관계, 조사 진행 속도)에만 사용합니다. 사용자가 입력한 단어를 고정된 분류 체계에 매핑하는 대신 그대로 유지합니다.",1,packages/core/src/agent/agent-tools.ts:1009,,
+370,문자열,"Single-file mode only: custom JavaScript regex source matching chapter heading lines. Omit to use the default pattern, which matches ⟦1⟧第X章/第X回⟦2⟧ and ⟦3⟧Chapter N⟦4⟧ headings.",단일 파일 모드에서만 사용 가능: 장 제목 줄과 일치하는 사용자 지정 JavaScript 정규 표현식 소스. 기본 패턴(⟦1⟧Chapter와 일치)을 사용하려면 생략하세요.,1,packages/core/src/agent/agent-tools.ts:1120,,
+371,문자열,"Required short fiction direction, e.g. 女频短篇 婚姻背叛 证据反杀. Include genre, protagonist pressure, conflict, and desired payoff when known.","단편 소설의 구체적인 방향을 제시해 주세요. 예를 들어, 증거에 기반한 여성 중심의 결혼 생활 배신과 복수에 관한 단편 소설을 원합니다. 장르, 주인공의 압박감, 갈등 구조, 그리고 원하는 결말(알려진 경우)을 포함해 주세요.",1,packages/core/src/agent/agent-tools.ts:1719,,
+372,템플릿,你进入「⟦1⟧」。,"""⟦1⟧""을 입력합니다.",1,packages/core/src/agent/agent-tools.ts:2403,,
+373,문자열,场景已经就位，等待你的第一个动作。,모든 준비가 끝났습니다. 당신의 첫 번째 움직임을 기다리고 있습니다.,1,packages/core/src/agent/agent-tools.ts:2403,,
+374,문자열,互动世界开场状态不完整：没有生成可用的玩家与世界图谱。,상호작용 가능한 세계 개방 상태가 불완전합니다. 사용 가능한 플레이어나 세계 지도가 생성되지 않았습니다.,1,packages/core/src/agent/agent-tools.ts:2441,,
+375,문자열,还没有可编辑的互动世界。先用 play_start 开一局。,아직 편집 가능한 상호작용 가능한 세계가 없습니다. play_start 명령어를 사용하여 게임을 시작해 보겠습니다.,1,packages/core/src/agent/agent-tools.ts:2647,,
+376,문자열,玩家,플레이어,1,packages/core/src/agent/agent-tools.ts:2695,,
+377,문자열,已更新,업데이트됨,1,packages/core/src/agent/agent-tools.ts:2697,,
+378,문자열,互动世界设定已更新。,상호작용 가능한 세계 설정이 업데이트되었습니다.,1,packages/core/src/agent/agent-tools.ts:2717,,
+379,문자열,还没有可推进的互动世界。先用 play_start 开一局。,아직 진행할 수 있는 상호작용 가능한 세계가 없습니다. play_start 명령어를 사용하여 게임을 시작해 보겠습니다.,1,packages/core/src/agent/agent-tools.ts:2772,,
+380,문자열,还没有可重做的互动世界。先用 play_start 开一局。,아직 반복 플레이가 가능한 상호작용 가능한 월드는 없습니다. play_start 함수를 사용하여 게임을 시작해 보겠습니다.,1,packages/core/src/agent/agent-tools.ts:2868,,
+381,문자열,恢复版本需要 turn 和 variantId。,버전을 복원하려면 variantId를 켜야 합니다.,1,packages/core/src/agent/agent-tools.ts:2900,,
+382,문자열,已切换到指定互动回合版本。,지정된 인터랙티브 라운드 버전이 변경되었습니다.,1,packages/core/src/agent/agent-tools.ts:2909,,
+383,문자열,编辑上一条玩家动作需要提供新的 input。,이전 플레이어 동작을 수정하려면 새로운 입력을 제공해야 합니다.,1,packages/core/src/agent/agent-tools.ts:2929,,
+384,템플릿,已按顺序重建第 ⟦1⟧ 章的状态、摘要与伏笔。,"1장의 현황, 요약 및 복선이 순서대로 재구성되었습니다.",1,packages/core/src/agent/agent-tools.ts:3117,,
+385,템플릿,本次请求已重建第 ⟦1⟧ 章，已核对这些检查点的版本。,이 요청으로 1장이 재구축되었고 이러한 체크포인트의 버전이 확인되었습니다.,1,packages/core/src/agent/agent-tools.ts:3118,,
+386,템플릿,第 ⟦1⟧ 章正文复核完成，记录 ⟦2⟧ 条观察。,1장은 검토 및 승인되었습니다. 2번째 관찰 사항이 기록되었습니다.,1,packages/core/src/agent/agent-tools.ts:3119,,
+387,템플릿,"The default pattern matches ""第X章/第X回"" and ""Chapter N"" heading lines.","기본 패턴은 ""Chapter X/X Chapter"" 및 ""Chapter N"" 제목 줄과 일치합니다.",1,packages/core/src/agent/chapter-import-source.ts:151,,
+388,문자열,按已激活的互动影游 Skill 修改指定节点。通过 submit_story_node_revision 仅提交选定字段；其他节点字段是只读参考，由宿主保持。,활성화된 대화형 스토리 노드 스킬을 사용하여 지정된 노드를 수정합니다. `submit_story_node_revision`을 사용하여 선택한 필드만 제출합니다. 다른 노드 필드는 읽기 전용 참조이며 호스트에서 관리합니다.,1,packages/core/src/agent/film-authoring-tools.ts:245,,
+389,문자열,按已激活的互动影游 Skill 和当前图上下文，通过 submit_story_node 提交指定节点。choices[].targetNodeId 必须指向已存在的节点，节点 id 由宿主提供。,"활성화된 인터랙티브 게임 스킬과 현재 그래프 컨텍스트를 기반으로 `submit_story_node`를 사용하여 지정된 노드를 제출합니다. `choices[].targetNodeId`는 기존 노드를 가리켜야 하며, 노드 ID는 호스트에서 제공합니다.",1,packages/core/src/agent/film-authoring-tools.ts:246,,
+390,문자열,播放器进入节点后先显示 sceneDesc 和符合 condition 的对白，随后才让玩家选择。选项 effects 仅在点击该选项后生效，目标节点使用生效后的状态显示。sceneDesc 无条件显示。节点正文面向玩家，状态条件写在 dialogue[].condition 中。,"플레이어가 노드에 진입하면 먼저 `sceneDesc`와 조건에 맞는 대화창이 표시되고, 그 후 플레이어가 선택할 수 있게 됩니다. `effects` 옵션은 클릭한 후에만 효과가 적용되며, 대상 노드는 효과가 적용된 후의 상태를 표시합니다. `sceneDesc`는 조건 없이 항상 표시됩니다. 노드 텍스트는 플레이어를 향하고, 상태 조건은 `dialogue[].condition`에 기록됩니다.",1,packages/core/src/agent/film-authoring-tools.ts:249,,
+391,문자열,fixedTransitions 是玩家实际可点击的选项。写作方向里另拟的选项不能替换它们。保留相容的情节，在玩家选择前写清可采取行动的对象；进入本场时承接来路上玩家已经做出的行动。只在本次可改字段中完成。,`fixedTransitions`는 플레이어가 실제로 클릭할 수 있는 옵션입니다. 작성 지침에서 제시된 다른 옵션은 이를 대체할 수 없습니다. 플레이어가 선택하기 전에 상호 작용 가능한 줄거리를 유지하고 플레이어가 조치를 취할 수 있는 대상을 명확하게 표시해야 합니다. 이 장면에 진입하면 플레이어가 이전에 수행했던 작업을 계속 진행해야 합니다. 이는 이 경우 편집 가능한 필드 내에서만 수행해야 합니다.,1,packages/core/src/agent/film-authoring-tools.ts:253,,
+392,템플릿,按已激活的互动影游 Skill 和用户指令设计完整分支骨架。保持一个开场节点、真实分支和可达结局；规模由用户要求与作品本身决定。完成后调用 submit_story_structure。,"활성화된 게임 상호작용 기능과 사용자 지시에 따라 완전한 분기 구조를 설계하세요. 시작 노드, 현실적인 분기점, 도달 가능한 엔딩을 유지해야 하며, 규모는 사용자 요구사항과 게임 자체에 따라 결정됩니다. 설계가 완료되면 `submit_story_structure` 함수를 호출하세요.",1,packages/core/src/agent/film-authoring-tools.ts:367,,
+393,템플릿,⟦1⟧⟦2⟧⟦3⟧骨架指令：⟦4⟧,⟦1⟧⟦2⟧⟦3⟧ 골격 지침: ⟦4⟧,1,packages/core/src/agent/film-authoring-tools.ts:414,,
+394,문자열,"Required divergence point: the open decision or fork the author wants to compare, e.g. 主角接受还是拒绝对手的合作提议. Include the competing options when known.",필수 분기점: 작가가 비교하고자 하는 열린 결정 또는 선택의 순간(예: 주인공이 상대방의 협력 제안을 수락할지 거부할지). 알려진 경우 경쟁하는 선택지를 포함하십시오.,1,packages/core/src/agent/forecast-tools.ts:71,,
+395,템플릿,交付包 ⟦1⟧ 中仍是旧版的文件：⟦2⟧。,배송 패키지 ⟦1⟧에는 여전히 이전 버전의 파일 ⟦2⟧이 들어 있습니다.,1,packages/core/src/agent/turn-completion.ts:237,,
+396,문자열,审稿保留意见（对应上述版本）：,동료 평가 (위 버전에 해당):,1,packages/core/src/agent/turn-completion.ts:243,,
+397,템플릿,第⟦1⟧卷,제1권,1,packages/core/src/agents/architect-tool.ts:40,,
+398,템플릿,第⟦1⟧章,제1장,4,packages/core/src/agents/architect-tool.ts:44 packages/core/src/agents/short-fiction.ts:242 packages/core/src/state/chapter-delete.ts:115 외 1,,
+399,템플릿,⟦1⟧⟦2⟧## 外部指令⟦3⟧以下是来自外部系统的创作指令，请将其融入设定中：⟦4⟧⟦5⟧⟦6⟧⟦7⟧,⟦1⟧⟦2⟧## 외부 명령 ⟦3⟧ 다음은 외부 시스템의 생성 명령입니다. 설정에 포함시켜 주십시오. ⟦4⟧⟦5⟧⟦6⟧⟦7⟧,1,packages/core/src/agents/architect.ts:54,,
+400,템플릿,"请为标题为""⟦1⟧""的⟦2⟧作品生成完整基础设定。","""⟦1⟧""이라는 제목의 작업 ⟦2⟧에 대한 전체 기본 설정을 생성해 주십시오.",1,packages/core/src/agents/architect.ts:70,,
+401,템플릿,"⟦1⟧⟦2⟧## 既有架构稿修订
+按已激活 Skill 使用以下权威原稿和用户要求，返回当前五块 foundation 协议。
+
+【story_frame 全文】
+⟦3⟧
+
+【volume_map 全文】
+⟦4⟧
+
+【book_rules 全文】
+⟦5⟧
+
+【roles 全文】
+⟦6⟧
+
+用户额外要求：
+⟦7⟧
+","⟦1⟧⟦2⟧## 기존 아키텍처 초안 수정
+
+활성화된 스킬을 기반으로, 다음의 권위 있는 원본 문서와 사용자 요구사항을 활용하여 현재의 다섯 가지 기본 계약 블록을 반환합니다.
+
+【스토리 프레임(전문)】
+
+⟦3⟧
+
+【볼륨 맵(전문)】
+
+⟦4⟧
+
+【북 규칙(전문)】
+
+⟦5⟧
+
+【역할(전문)】
+
+⟦6⟧
+
+추가 사용자 요구사항:
+
+⟦7⟧
+
+",1,packages/core/src/agents/architect.ts:89,,
+402,문자열,（无）,(없음),5,packages/core/src/agents/architect.ts:105 packages/core/src/agents/writer-prompts.ts:69 packages/core/src/agents/writer-prompts.ts:69 외 2,,
+403,템플릿,平台：⟦1⟧⟦2⟧题材：⟦3⟧⟦4⟧目标章数：⟦5⟧⟦6⟧每章字数：⟦7⟧⟦8⟧标题：⟦9⟧,플랫폼: ⟦1⟧⟦2⟧ 장르: ⟦3⟧⟦4⟧ 목표 챕터 수: ⟦5⟧⟦6⟧ 챕터당 단어 수: ⟦7⟧⟦8⟧ 제목: ⟦9⟧,1,packages/core/src/agents/architect.ts:138,,
+404,템플릿,按已激活的专业 Skill 和输入权威生成作品基础设定。⟦1⟧⟦2⟧⟦3⟧⟦4⟧## 作品元信息⟦5⟧⟦6⟧⟦7⟧⟦8⟧通过指定工具提交可读基础资产和少量结构化规则。,활성화된 전문 기술과 입력 권한을 기반으로 작업에 필요한 기본 설정을 생성하세요. ⟦1⟧⟦2⟧⟦3⟧⟦4⟧## 작업 메타 정보 ⟦5⟧⟦6⟧⟦7⟧⟦8⟧ 지정된 도구를 사용하여 읽기 쉬운 기본 자료와 소수의 구조화된 규칙을 제출하세요.,1,packages/core/src/agents/architect.ts:141,,
+405,문자열,主要角色,주요 등장인물,7,packages/core/src/agents/architect.ts:159 packages/core/src/agents/architect.ts:166 packages/core/src/agents/composer.ts:793 외 4,,
+406,문자열,次要角色,보조 역할,7,packages/core/src/agents/architect.ts:159 packages/core/src/agents/architect.ts:166 packages/core/src/agents/composer.ts:793 외 4,,
+407,템플릿,⟦1⟧⟦2⟧## 外部指令⟦3⟧⟦4⟧⟦5⟧,⟦1⟧⟦2⟧## 외부 명령 ⟦3⟧⟦4⟧⟦5⟧,1,packages/core/src/agents/architect.ts:202,,
+408,템플릿,## 导入模式⟦1⟧⟦2⟧,## 가져오기 모드 ⟦1⟧⟦2⟧,1,packages/core/src/agents/architect.ts:209,,
+409,문자열,系列新作,시리즈의 새로운 작품들,1,packages/core/src/agents/architect.ts:209,,
+410,문자열,原线续写,원문을 이어서 읽어보세요,1,packages/core/src/agents/architect.ts:209,,
+411,템플릿,⟦1⟧⟦2⟧⟦3⟧⟦4⟧既成事实从资料包推导；未来剧情和结局服从明确的续写指令。不能仅凭文风或悬念推导必须发生的未来事件，未指定的发展保留开放。压缩资料包是证据，不是臆造缺失正典的许可。,"⟦1⟧⟦2⟧⟦3⟧⟦4⟧ 확립된 사실은 데이터 패키지에서 도출되었으며, 향후 줄거리와 결말은 명확한 지침에 따라 전개됩니다. 반드시 발생해야 하는 미래 사건은 단순히 문체나 긴장감만으로 추론할 수 없으며, 명시되지 않은 전개는 해석의 여지가 있습니다. 압축된 데이터 패키지는 증거일 뿐, 누락된 설정을 마음대로 만들어낼 수 있는 허가증이 아닙니다.",1,packages/core/src/agents/architect.ts:218,,
+412,템플릿,以下是《⟦1⟧》的已有正文资料包，请从中反向推导完整基础设定：⟦2⟧⟦3⟧⟦4⟧,"다음은 ""⟦1⟧""에 대한 기존 주요 텍스트 데이터 패키지입니다. 이를 바탕으로 전체 기본 설정을 추론하십시오: ⟦2⟧⟦3⟧⟦4⟧",1,packages/core/src/agents/architect.ts:222,,
+413,템플릿,⟦1⟧⟦2⟧## 同人模式：⟦3⟧⟦4⟧⟦5⟧## 原作正典⟦6⟧⟦7⟧,⟦1⟧⟦2⟧## 팬픽션 모드: ⟦3⟧⟦4⟧⟦5⟧## 원작 ⟦6⟧⟦7⟧,1,packages/core/src/agents/architect.ts:247,,
+414,템플릿,"请为标题为""⟦1⟧""的⟦2⟧模式同人小说生成基础设定。目标⟦3⟧章，每章⟦4⟧字。","""⟦1⟧""이라는 제목의 팬픽 소설(⟦2⟧ 형식)의 기본 설정을 생성해 주세요. 목표는 ⟦3⟧ 챕터이며, 각 챕터는 ⟦4⟧ 단어로 구성됩니다.",1,packages/core/src/agents/architect.ts:258,,
+415,문자열,提交基础框架,기본 프레임워크 제출,1,packages/core/src/agents/architect.ts:279,,
+416,문자열,提交可读的故事框架与卷纲。,읽기 쉬운 스토리 프레임워크와 개요를 제출하세요.,1,packages/core/src/agents/architect.ts:282,,
+417,템플릿,⟦1⟧⟦2⟧⟦3⟧<story_frame>⟦4⟧⟦5⟧⟦6⟧</story_frame>⟦7⟧⟦8⟧<volume_map>⟦9⟧⟦10⟧⟦11⟧</volume_map>⟦12⟧⟦13⟧继续完成可读本书规则、结构化规则数据和初始未解伏笔。,"⟦1⟧⟦2⟧⟦3⟧<story_frame>⟦4⟧⟦5⟧⟦6⟧</story_frame>⟦7⟧⟦8⟧<volume_map>⟦9⟧⟦10⟧⟦11⟧</volume_map>⟦12⟧⟦13⟧ 이 책을 읽는 규칙, 구조화된 규칙 데이터, 그리고 초기 미해결된 복선들을 계속해서 완성해 나가세요.",1,packages/core/src/agents/architect.ts:298,,
+418,문자열,提交基础详情,기본 정보를 제출하세요,1,packages/core/src/agents/architect.ts:306,,
+419,문자열,提交本书规则与初始未解伏笔。数组和对象必须是工具参数的原生类型，不要放入字符串。,"이 책의 제출 ​​규칙 및 초기 미해결 문제: 배열과 객체는 유틸리티 매개변수의 기본 데이터 유형이어야 하며, 문자열은 포함하지 마십시오.",1,packages/core/src/agents/architect.ts:309,,
+420,문자열,列出影响开篇冲突的具名人物，只提交姓名和主要/次要角色级别，不把无名岗位群体扩写成虚构人物。,"초반 갈등에 영향을 미치는 등장인물들을 이름과 주요/보조 역할 수준만 기재하여 나열하고, 이름이 없는 집단을 가상의 인물로 확장하지 마십시오.",1,packages/core/src/agents/architect.ts:330,,
+421,문자열,为影响开篇冲突的具名人物写简明角色卡。每人约150—250字，写清当下动机、已知信息、关系压力与能力边界，依据已给定故事，不重复整篇情节，不把无名岗位群体扩写成完整传记。,"이야기 초반의 갈등에 영향을 미치는 주요 인물들에 대한 간결한 캐릭터 카드를 작성하세요. 각 카드는 150~250단어 내외로, 현재 동기, 알려진 정보, 관계적 압박, 능력의 한계 등을 명확하게 기술해야 합니다. 주어진 스토리를 바탕으로, 전체 줄거리를 반복하거나 이름 없는 인물들을 모두 나열하는 것은 피하세요.",1,packages/core/src/agents/architect.ts:340,,
+422,템플릿,"⟦1⟧⟦2⟧## 上一轮审核反馈
+按以下要求修改基础设定，不能只换措辞重写同一套方案：
+
+⟦3⟧⟦4⟧","⟦1⟧⟦2⟧## 이전 검토 피드백
+
+다음 요구 사항에 따라 기본 설정을 수정하십시오. 단순히 표현만 바꿔서 같은 제안을 다시 작성하지 마십시오.
+
+⟦3⟧⟦4⟧",1,packages/core/src/agents/architect.ts:370,,
+423,템플릿,选择当前章节需要的⟦1⟧。,현재 챕터에 대해 원하는 섹션을 선택하세요: ⟦1⟧.,1,packages/core/src/agents/composer.ts:433,,
+424,문자열,选择当前任务需要的用户绑定参考段落。参考资料不是正典。,현재 작업에 필요한 사용자 지정 참조 단락을 선택하십시오. 해당 참조는 정경에 포함되지 않습니다.,1,packages/core/src/agents/composer.ts:461,,
+425,문자열,角色卡,캐릭터 카드,1,packages/core/src/agents/composer.ts:520,,
+426,문자열,当前状态事实,현 상황 관련 사실,1,packages/core/src/agents/composer.ts:521,,
+427,문자열,大纲段落,개요 단락,1,packages/core/src/agents/composer.ts:522,,
+428,문자열,备忘引用伏笔,메모는 복선을 암시합니다.,2,packages/core/src/agents/composer.ts:869 packages/core/src/utils/governed-context.ts:42,,
+429,문자열,（未写明）,(명시되지 않음),1,packages/core/src/agents/composer.ts:870,,
+430,문자열,章节备忘引用伏笔的可追溯历史。,이 장의 각주에는 복선과 추적 가능한 역사가 언급되어 있습니다.,1,packages/core/src/agents/composer.ts:882,,
+431,템플릿,⟦1⟧（⟦2⟧，⟦3⟧，状态=⟦4⟧）,⟦1⟧（⟦2⟧，⟦3⟧，state=⟦4⟧）,1,packages/core/src/agents/composer.ts:891,,
+432,템플릿,读者承诺：⟦1⟧,독자의 약속: ⟦1⟧,1,packages/core/src/agents/composer.ts:892,,
+433,템플릿,种于第⟦1⟧章：⟦2⟧,1장에서 심은 것: 2장,1,packages/core/src/agents/composer.ts:893,,
+434,템플릿,推进于第⟦1⟧章：⟦2⟧,1장 진행 상황: 2장,1,packages/core/src/agents/composer.ts:894,,
+435,문자열,按已激活的审稿 Skill 和权威上下文审查本章。为每条观察提交代码、判断以及所给编号原文中的确切证据行。不估算字数，字数由宿主计算。提交简短总结，observations 为空是合法结果。,"본 장을 동료 평가 기법과 권위 있는 맥락을 활용하여 검토하십시오. 각 검토 사항에 대해 코드, 판단, 그리고 해당 번호에 대한 원문의 정확한 근거를 제출하십시오. 단어 수는 추정치가 아닌 호스트가 직접 계산합니다. 간략한 요약을 제출하십시오. 내용이 없는 검토 사항도 유효한 결과입니다.",1,packages/core/src/agents/continuity.ts:45,,
+436,문자열,提交章节审稿,챕터를 검토를 위해 제출하세요.,1,packages/core/src/agents/continuity.ts:91,,
+437,문자열,只提交有证据的审稿观察。,증거에 의해 뒷받침되는 동료 평가 의견만 제출하십시오.,1,packages/core/src/agents/continuity.ts:94,,
+438,템플릿,# 原作正文 — ⟦1⟧,# 원문 — ⟦1⟧,1,packages/core/src/agents/fanfic-canon-importer.ts:27,,
+439,템플릿,同人模式：⟦1⟧,팬픽션 모드: ⟦1⟧,1,packages/core/src/agents/fanfic-canon-importer.ts:28,,
+440,문자열,下方完整原文是原作事实依据。创作新故事时，只按作者明确允许的范围改变原作。,"아래 전문은 원작의 사실에 근거합니다. 새로운 이야기를 창작할 때, 원작에 대한 변경은 저작권자가 명시적으로 허용한 범위 내에서만 이루어집니다.",1,packages/core/src/agents/fanfic-canon-importer.ts:31,,
+441,템플릿,从给定原作中提取有依据的参考事实，区分已建立的人物、关系、设定和原作时间线事件。同人模式：⟦1⟧。模式只用于判断哪些原作事实相关，不是让你撰写同人正文、补造场面或把拟议的分歧当成已经发生的事件。提交可读 Markdown 正典资料，给出原作依据，缺少依据之处明确留白。原作时间线事件要保留其来源身份，不混作未来同人作品已经发生的历史。⟦2⟧,"주어진 원작에서 입증된 사실을 추출하고, 원작 타임라인의 등장인물, 관계, 배경, 사건을 구분하십시오. 팬픽션 모드: ⟦1⟧. 이 모드는 원작에서 어떤 사실이 관련 있는지 판단하는 데에만 사용되며, 팬픽션을 작성하거나, 추가 장면을 만들거나, 제안된 변형을 실제 사건으로 취급하는 데 사용해서는 안 됩니다. 읽기 쉬운 마크다운 형식의 원본 자료를 제출하고, 원본 출처를 명시하며, 출처가 부족한 부분은 명확하게 빈칸으로 남겨두십시오. 원작 타임라인의 사건은 원작의 정체성을 유지해야 하며, 향후 팬픽션에서 혼합되어서는 안 됩니다. ⟦2⟧",1,packages/core/src/agents/fanfic-canon-importer.ts:37,,
+442,문자열,输入是可追溯的语义资料包。,입력값은 추적 가능한 의미론적 데이터 패키지입니다.,1,packages/core/src/agents/fanfic-canon-importer.ts:37,,
+443,템플릿,原作《⟦1⟧》素材：⟦2⟧⟦3⟧⟦4⟧,"원작 ""⟦1⟧"" 자료: ⟦2⟧⟦3⟧⟦4⟧",1,packages/core/src/agents/fanfic-canon-importer.ts:44,,
+444,문자열,同人正典,팬픽 설정,1,packages/core/src/agents/fanfic-canon-importer.ts:59,,
+445,문자열,来源,원천,1,packages/core/src/agents/fanfic-canon-importer.ts:59,,
+446,문자열,素材,재료,1,packages/core/src/agents/fanfic-canon-importer.ts:59,,
+447,문자열,同人模式,팬픽션 모드,1,packages/core/src/agents/fanfic-canon-importer.ts:59,,
+448,문자열,正典内容,캐논 콘텐츠,1,packages/core/src/agents/fanfic-canon-importer.ts:59,,
+449,문자열,从完整原作片段提取可追溯 Markdown 资料包。只记录有原文依据的事实、关系和事件，并保留它们的来源语境。不要续写、改编或完善故事。,"원본 텍스트 조각에서 추적 가능한 마크다운 패키지를 추출하세요. 원본 텍스트에 의해 뒷받침되는 사실, 관계 및 사건만 기록하고, 출처의 맥락을 유지하세요. 이야기를 이어가거나, 각색하거나, 자세히 설명하지 마세요.",1,packages/core/src/agents/fanfic-canon-importer.ts:93,,
+450,템플릿,原作：⟦1⟧,원작:⟦1⟧,1,packages/core/src/agents/fanfic-canon-importer.ts:98,,
+451,템플릿,片段：⟦1⟧/⟦2⟧,발췌: ⟦1⟧/⟦2⟧,1,packages/core/src/agents/fanfic-canon-importer.ts:99,,
+452,템플릿,## 片段 ⟦1⟧/⟦2⟧,## 세그먼트 ⟦1⟧/⟦2⟧,1,packages/core/src/agents/fanfic-canon-importer.ts:109,,
+453,템플릿,# 《⟦1⟧》语义资料包,"# ""⟦1⟧""용 시맨틱 데이터 패키지",1,packages/core/src/agents/fanfic-canon-importer.ts:115,,
+454,문자열,逐段读取完整原作素材后编译，用于可追溯正典抽取。,"원본 자료 전체를 부분별로 읽어낸 후, 추적 가능한 정규 추출을 위해 컴파일합니다.",1,packages/core/src/agents/fanfic-canon-importer.ts:119,,
+455,템플릿,第⟦1⟧章 ⟦2⟧⟦3⟧⟦4⟧⟦5⟧,제1장 제2장 제3장 제4장 제5장,1,packages/core/src/agents/import-context.ts:20,,
+456,문자열,按已激活的导入与续写 Skill 处理这份完整源片段，只返回可追溯 Markdown。,활성화된 가져오기 및 계속 스킬을 사용하여 이 전체 소스 조각을 처리하고 추적 가능한 마크다운만 반환합니다.,1,packages/core/src/agents/import-context.ts:54,,
+457,문자열,编译源片段,컴파일된 소스 조각,1,packages/core/src/agents/import-context.ts:63,,
+458,템플릿,- 第⟦1⟧章：⟦2⟧,- 1장: 2장,1,packages/core/src/agents/import-context.ts:67,,
+459,문자열,# 编译后的导入上下文,# 컴파일된 가져오기 컨텍스트,1,packages/core/src/agents/import-context.ts:70,,
+460,문자열,## 完整章节目录,## 전체 목차,1,packages/core/src/agents/import-context.ts:72,,
+461,문자열,把输入的 governed context 编译为一份章节 memo，不写正文。专业规划方法只来自已激活 Skill。保留用户方向和既成事实，只使用输入中存在的 hook id，并通过结果工具提交一个具体目标和完整可读的 Markdown 计划。,"입력된 컨텍스트를 바탕으로 본문을 작성하지 않고 챕터 메모를 작성하세요. 전문적인 계획 방법론은 활성화된 기술에서만 도출됩니다. 사용자 지침과 확립된 사실을 유지하고, 입력에 있는 후크 ID만 사용하며, 결과 도구를 통해 구체적인 목표와 완전하고 읽기 쉬운 마크다운 계획을 제출하세요.",1,packages/core/src/agents/planner-prompts.ts:7,,
+462,템플릿,# 第⟦1⟧章 memo 请求,# 1장 메모 요청,1,packages/core/src/agents/planner-prompts.ts:36,,
+463,템플릿,## 当前用户指令⟦1⟧⟦2⟧,## 현재 사용자 명령 ⟦1⟧⟦2⟧,1,packages/core/src/agents/planner-prompts.ts:37,,
+464,템플릿,## 权威上下文⟦1⟧⟦2⟧,## 권위 있는 컨텍스트 ⟦1⟧⟦2⟧,1,packages/core/src/agents/planner-prompts.ts:38,,
+465,템플릿,## 上一章正文⟦1⟧⟦2⟧,## 이전 챕터 1 2,1,packages/core/src/agents/planner-prompts.ts:39,,
+466,문자열,## 宿主字数遥测,## 호스트 단어 수 원격 측정,1,packages/core/src/agents/planner-prompts.ts:40,,
+467,템플릿,用户目标：⟦1⟧ ⟦2⟧。这是创作约束，不是宿主质量判决。,"사용자 목표: ⟦1⟧ ⟦2⟧. 이는 창의적인 제약 조건일 뿐, 호스트 품질에 대한 판단이 아닙니다.",1,packages/core/src/agents/planner-prompts.ts:41,,
+468,템플릿,根据当前作品状态续写第⟦1⟧章。,현재 작업 진행 상황을 바탕으로 1장을 계속 작성하세요.,1,packages/core/src/agents/planner.ts:63,,
+469,문자열,字,성격,1,packages/core/src/agents/planner.ts:135,,
+470,문자열,[外部分析],[외부 분석],1,packages/core/src/agents/radar-source.ts:39,,
+471,문자열,热门榜,인기 목록,1,packages/core/src/agents/radar-source.ts:49,,
+472,문자열,黑马榜,다크호스 리스트,1,packages/core/src/agents/radar-source.ts:50,,
+473,문자열,番茄小说,토마토 소설,1,packages/core/src/agents/radar-source.ts:84,,
+474,문자열,起点中文网,키디안닷컴,2,packages/core/src/agents/radar-source.ts:102 packages/core/src/agents/radar-source.ts:121,,
+475,문자열,[起点热榜],[치디안 인기 순위],1,packages/core/src/agents/radar-source.ts:113,,
+476,템플릿,"按已激活的长篇市场研究 Skill 分析以下实时排行榜。每条判断必须引用输入中的具体证据。
+
+## 实时排行榜数据
+
+⟦1⟧
+
+通过结果工具提交建议和整体市场概述。","활성화된 장문 시장 조사 스킬을 활용하여 다음 실시간 순위표를 분석하세요. 각 판단은 입력된 자료에서 구체적인 근거를 제시해야 합니다.
+
+## 실시간 순위표 데이터
+
+⟦1⟧
+
+결과 도구를 사용하여 제안 사항과 전반적인 시장 개요를 제출하세요.",1,packages/core/src/agents/radar.ts:61,,
+477,템플릿,请基于上面的实时排行榜数据，分析当前网文市场热度，给出开书建议。,"위의 실시간 순위 데이터를 바탕으로 현재 온라인 소설의 인기도를 분석하고, 새로 읽기 시작할 책을 추천해 주세요.",1,packages/core/src/agents/radar.ts:74,,
+478,문자열,证据,증거,1,packages/core/src/agents/reviser.ts:84,,
+479,문자열,#NAME?,#이름?,1,packages/core/src/agents/reviser.ts:87,,
+480,템플릿,⟦1⟧## 篇幅要求⟦2⟧⟦3⟧,⟦1⟧## 길이 요구 사항 ⟦2⟧⟦3⟧,1,packages/core/src/agents/reviser.ts:93,,
+481,문자열,正文非空白字符，含标点，不含标题,"본문에는 공백 문자가 없고, 구두점이 포함되어 있으며, 제목은 포함되어 있지 않습니다.",1,packages/core/src/agents/reviser.ts:93,,
+482,템플릿,修订第⟦1⟧章。⟦2⟧⟦3⟧## 观察或用户指令⟦4⟧⟦5⟧⟦6⟧⟦7⟧## 权威上下文⟦8⟧⟦9⟧⟦10⟧⟦11⟧⟦12⟧## 当前章节⟦13⟧⟦14⟧,개정된 1장. 2. 관찰 또는 사용자 명령 3. 권위 있는 맥락 4. 현재 장 5.,1,packages/core/src/agents/reviser.ts:164,,
+483,문자열,只改文字表面，保持事实、事件、人物和因果。,"텍스트의 표면적인 부분만 수정하고, 사실, 사건, 인물, 인과관계는 그대로 유지하십시오.",1,packages/core/src/agents/reviser.ts:289,,
+484,문자열,重写受影响段落；只有要求跨越整章时才重写整章。,해당 단락만 다시 작성하십시오. 전체 장을 다시 작성해야 하는 경우에만 전체 장을 다시 작성하십시오.,1,packages/core/src/agents/reviser.ts:290,,
+485,문자열,可在输入权威范围内重构场景与冲突。,장면과 갈등 상황은 입력 권한의 범위 내에서 재구성될 수 있습니다.,1,packages/core/src/agents/reviser.ts:291,,
+486,문자열,只调整文字表面，保持剧情事实和因果。,줄거리의 사실관계와 인과관계는 유지하면서 텍스트의 표면적인 부분만 수정하십시오.,1,packages/core/src/agents/reviser.ts:292,,
+487,문자열,先选择局部请求涉及的原文行范围，再替换这些范围，保留范围外正文。,"먼저 로컬 요청에 관련된 원본 텍스트 줄 범위를 선택한 다음, 해당 범위 밖의 텍스트를 유지하면서 해당 범위 내의 텍스트로 바꿉니다.",1,packages/core/src/agents/reviser.ts:293,,
+488,템플릿,按已激活的专业 Skill 和 governed context 修订。⟦1⟧通过指定结果工具提交。,활성화된 전문 기술 및 관련 맥락에 따라 수정하십시오. ⟦1⟧ 지정된 결과 도구를 통해 제출하십시오.,1,packages/core/src/agents/reviser.ts:297,,
+489,정규식,/^(?:人物|人物表|人物介绍|角色|角色表|角色介绍|cast|characters)$/iu,/^(?:캐릭터|캐릭터 목록|캐릭터 소개|역할|역할 목록|역할 소개|캐스트|캐릭터)$/iu,1,packages/core/src/agents/script-edit-scope.ts:61,정규식 — 비우면 그대로 둔다. 이 정규식이 읽는 문자열을 번역하면 함께 고쳐야 한다,
+490,문자열,你负责在模型因输出上限续写后，恢复唯一一份规范生产文档。,출력 제한으로 인해 모델이 재작성된 후에는 유일한 표준 생산 문서를 복원하는 것이 귀하의 책임입니다.,1,packages/core/src/agents/script-storyboard.ts:68,,
+491,문자열,输入片段可能包含思考草稿、重叠后缀和从头重写的完整文档。,"입력된 코드 조각에는 아이디어 초안, 중복되는 접미사, 그리고 처음부터 다시 작성된 완전한 문서가 포함될 수 있습니다.",1,packages/core/src/agents/script-storyboard.ts:69,,
+492,문자열,返回且只返回一份完整 Markdown 交付稿。保留用户要求和完成度最高的可用内容；删除流程说明、思考草稿、包装文本、重复文档开头和重复小节。,"완전한 마크다운 형식의 최종 결과물을 단 하나만 반환합니다. 사용자가 요청한 가장 완전하고 유용한 콘텐츠를 유지하고, 프로세스 설명, 아이디어 초안, 텍스트 줄 바꿈, 중복된 문서 시작 부분 및 중복된 섹션을 제거합니다.",1,packages/core/src/agents/script-storyboard.ts:70,,
+493,문자열,不得概括或缩短实际交付内容。,실제로 전달되는 내용은 요약되거나 축약되어서는 안 됩니다.,1,packages/core/src/agents/script-storyboard.ts:71,,
+494,문자열,## 必需标题,## 필수 입력 사항 제목,1,packages/core/src/agents/script-storyboard.ts:77,,
+495,문자열,## 输出片段,## 출력 조각,1,packages/core/src/agents/script-storyboard.ts:80,,
+496,문자열,## 人物,## 수치,2,packages/core/src/agents/script-storyboard.ts:107 packages/core/src/agents/script-storyboard.ts:353,,
+497,문자열,## 剧本正文,## 스크립트의 본문,2,packages/core/src/agents/script-storyboard.ts:107 packages/core/src/agents/script-storyboard.ts:355,,
+498,문자열,## 作者原始请求,## 작성자의 원래 요청,1,packages/core/src/agents/script-storyboard.ts:174,,
+499,문자열,## 创作任务与方案,## 창의적인 과제 및 계획,1,packages/core/src/agents/script-storyboard.ts:175,,
+500,문자열,以下说明展开创作任务；其中补充的制作选择可在作者约束内调整。,"다음 지침은 창작 과제를 간략하게 설명하며, 추가적인 제작 옵션은 작가의 재량에 따라 조정할 수 있습니다.",1,packages/core/src/agents/script-storyboard.ts:177,,
+501,문자열,遵循作者请求。,저자의 요청을 따르십시오.,1,packages/core/src/agents/script-storyboard.ts:178,,
+502,템플릿,# ⟦1⟧ 剧本创作规格,# ⟦1⟧ 시나리오 작성 사양,1,packages/core/src/agents/script-storyboard.ts:206,,
+503,문자열,## 目标,## 대상,4,packages/core/src/agents/script-storyboard.ts:208 packages/core/src/agents/script-storyboard.ts:244 packages/core/src/agents/script-storyboard.ts:290 외 1,,
+504,템플릿,- 交付类型：⟦1⟧,- 배송 유형: ⟦1⟧,1,packages/core/src/agents/script-storyboard.ts:209,,
+505,템플릿,- 集数/段落数：⟦1⟧,- 에피소드/세그먼트 수: 1,1,packages/core/src/agents/script-storyboard.ts:210,,
+506,문자열,#NAME?,#이름?,1,packages/core/src/agents/script-storyboard.ts:210,,
+507,템플릿,- 单集/单段时长：⟦1⟧,- 에피소드/세그먼트 길이: ⟦1⟧,1,packages/core/src/agents/script-storyboard.ts:211,,
+508,문자열,#NAME?,#이름?,1,packages/core/src/agents/script-storyboard.ts:211,,
+509,템플릿,- 原素材：⟦1⟧,- 원본 자료:⟦1⟧,3,packages/core/src/agents/script-storyboard.ts:212 packages/core/src/agents/script-storyboard.ts:249 packages/core/src/agents/script-storyboard.ts:298,,
+510,문자열,#NAME?,#이름?,3,packages/core/src/agents/script-storyboard.ts:212 packages/core/src/agents/script-storyboard.ts:249 packages/core/src/agents/script-storyboard.ts:298,,
+511,문자열,## 源素材摘要,## 원자료 요약,3,packages/core/src/agents/script-storyboard.ts:216 packages/core/src/agents/script-storyboard.ts:253 packages/core/src/agents/script-storyboard.ts:302,,
+512,템플릿,# ⟦1⟧ 分镜创作规格,# ⟦1⟧ 스토리보드 제작 사양,1,packages/core/src/agents/script-storyboard.ts:242,,
+513,템플릿,- 分镜粒度：⟦1⟧,- 스토리보드 세분화 수준: ⟦1⟧,1,packages/core/src/agents/script-storyboard.ts:245,,
+514,문자열,未指定,명시되지 않음,3,packages/core/src/agents/script-storyboard.ts:245 packages/core/src/agents/script-storyboard.ts:246 packages/core/src/agents/script-storyboard.ts:247,,
+515,템플릿,- 画幅：⟦1⟧,- 프레임 크기: 1,1,packages/core/src/agents/script-storyboard.ts:246,,
+516,템플릿,- 视觉风格：⟦1⟧,- 시각적 스타일: ⟦1⟧,1,packages/core/src/agents/script-storyboard.ts:247,,
+517,템플릿,- 镜头上限：⟦1⟧,- 최대 발사 횟수: ⟦1⟧,1,packages/core/src/agents/script-storyboard.ts:248,,
+518,문자열,#NAME?,#이름?,1,packages/core/src/agents/script-storyboard.ts:248,,
+519,템플릿,# ⟦1⟧ 互动影游创作规格,# ⟦1⟧ 인터랙티브 영화 및 게임 제작 사양,1,packages/core/src/agents/script-storyboard.ts:288,,
+520,문자열,#NAME?,#이름?,1,packages/core/src/agents/script-storyboard.ts:291,,
+521,문자열,#NAME?,#이름?,1,packages/core/src/agents/script-storyboard.ts:292,,
+522,템플릿,- 剧情段落/集数：⟦1⟧,- 줄거리 부분/에피소드: 1,1,packages/core/src/agents/script-storyboard.ts:293,,
+523,문자열,#NAME?,#이름?,1,packages/core/src/agents/script-storyboard.ts:293,,
+524,템플릿,- 单段/单集时长：⟦1⟧,- 단일 세그먼트/에피소드 길이: ⟦1⟧,1,packages/core/src/agents/script-storyboard.ts:294,,
+525,문자열,#NAME?,#이름?,1,packages/core/src/agents/script-storyboard.ts:294,,
+526,템플릿,- 预算约束：⟦1⟧,- 예산 제약: ⟦1⟧,1,packages/core/src/agents/script-storyboard.ts:295,,
+527,문자열,#NAME?,#이름?,1,packages/core/src/agents/script-storyboard.ts:295,,
+528,템플릿,- 目标受众：⟦1⟧,- 대상 고객: ⟦1⟧,1,packages/core/src/agents/script-storyboard.ts:296,,
+529,문자열,#NAME?,#이름?,1,packages/core/src/agents/script-storyboard.ts:296,,
+530,템플릿,- 参考模式：⟦1⟧,- 참조 패턴: ⟦1⟧,1,packages/core/src/agents/script-storyboard.ts:297,,
+531,문자열,#NAME?,#이름?,1,packages/core/src/agents/script-storyboard.ts:297,,
+532,문자열,按已激活的剧本创作 Skill 生成确认的剧本工件。,활성화된 스크립트 작성 스킬을 기반으로 확정된 스크립트 아티팩트를 생성합니다.,1,packages/core/src/agents/script-storyboard.ts:317,,
+533,문자열,交付稿必须包含准确的 Markdown 标题 `## 人物` 和 `## 剧本正文`，并在其后给出完整可排演剧本，不能只交方案或大纲。,"제출하는 원고에는 정확한 마크다운 제목 `## Characters`와 `## Script Body`가 포함되어야 하며, 그 뒤에 완전하고 연습 가능한 대본이 첨부되어야 합니다. 제안서나 개요만 제출하는 것은 허용되지 않습니다.",1,packages/core/src/agents/script-storyboard.ts:318,,
+534,문자열,输出 Markdown。不要写流程说明、模型自述或“以下是”。,"Markdown 형식으로 출력하세요. 프로세스 설명, 모델 README 메모 또는 ""여기에 있습니다""와 같은 표현은 포함하지 마세요.",1,packages/core/src/agents/script-storyboard.ts:319,,
+535,문자열,## 创作规格,## 생성 사양,1,packages/core/src/agents/script-storyboard.ts:344,,
+536,문자열,## 完整源素材,## 전체 원문 자료,3,packages/core/src/agents/script-storyboard.ts:347 packages/core/src/agents/script-storyboard.ts:401 packages/core/src/agents/script-storyboard.ts:466,,
+537,문자열,用户没有提供完整源素材；请严格根据创作规格和用户要求写一个可继续扩展的剧本稿。,사용자가 완전한 원본 자료를 제공하지 않았습니다. 창작 명세서 및 사용자 요구 사항을 엄격히 준수하여 향후 확장이 가능한 스크립트를 작성해 주십시오.,1,packages/core/src/agents/script-storyboard.ts:348,,
+538,문자열,## 输出格式,## 출력 형식,4,packages/core/src/agents/script-storyboard.ts:350 packages/core/src/agents/script-storyboard.ts:404 packages/core/src/agents/script-storyboard.ts:469 외 1,,
+539,문자열,按已激活 Skill 和确认规格中的目标格式输出。,활성화된 스킬과 확인된 사양에 지정된 대상 형식으로 출력합니다.,1,packages/core/src/agents/script-storyboard.ts:357,,
+540,문자열,按已激活的分镜 Skill 执行确认的视觉规格；未确认选择保持可调整。,"스토리보드 스킬이 활성화된 경우 확정된 시각적 사양을 실행하고, 확정되지 않은 경우 조정 가능하도록 유지합니다.",1,packages/core/src/agents/script-storyboard.ts:369,,
+541,문자열,通过结果工具同时提交完整可读分镜和对应图像提示词。不要写模型自述或流程解释。,완성도 높고 읽기 쉬운 스토리보드와 해당 이미지 자료를 결과 도구를 사용하여 동시에 제출하십시오. 모델 설명이나 프로세스 설명은 포함하지 마십시오.,1,packages/core/src/agents/script-storyboard.ts:370,,
+542,템플릿,镜头总数不得超过 ⟦1⟧。,총 발사 횟수는 ⟦1⟧을 초과해서는 안 됩니다.,1,packages/core/src/agents/script-storyboard.ts:376,,
+543,문자열,## 分镜规格,## 스토리보드 사양,1,packages/core/src/agents/script-storyboard.ts:398,,
+544,문자열,用户没有提供完整源素材；请严格根据分镜规格和用户要求写一个可继续扩展的分镜稿。,사용자가 완전한 원본 자료를 제공하지 않았습니다. 스토리보드 사양 및 사용자 요구 사항을 엄격히 준수하여 향후 확장이 가능한 스토리보드를 작성해 주십시오.,1,packages/core/src/agents/script-storyboard.ts:402,,
+545,템플릿,# ⟦1⟧ 分镜,# ⟦1⟧ 스토리보드,1,packages/core/src/agents/script-storyboard.ts:405,,
+546,문자열,## 分镜表,## 스토리보드,1,packages/core/src/agents/script-storyboard.ts:407,,
+547,문자열,storyboard 字段只提交完整分镜文档。每镜头的一条图像提示词只放入 imagePrompts 数组，保持镜头顺序，不在分镜文档中再附提示词清单。,"스토리보드 필드에는 전체 스토리보드 문서만 제출해야 합니다. 샷당 하나의 이미지 큐는 샷 순서를 유지하기 위해 imagePrompts 배열에만 배치되며, 스토리보드 문서에 별도의 큐 목록으로 포함되지 않습니다.",1,packages/core/src/agents/script-storyboard.ts:411,,
+548,문자열,按已激活的互动影游 Skill 执行确认规格；未确认选择保持可调整。,"인터랙티브 게임 기능이 이미 활성화된 경우 설정을 확인하고, 그렇지 않은 경우 '조정 가능'으로 두십시오.",1,packages/core/src/agents/script-storyboard.ts:424,,
+549,문자열,通过结果工具提交完整交付包。storyTree、flags、script、storyboard 是完整且人可读的 Markdown 资产；imagePrompts 保持镜头顺序；storyGraph 是同一内容的可玩图谱。,"결과 도구를 사용하여 전체 전달 패키지를 제출하세요. storyTree, 플래그, 스크립트 및 스토리보드는 완전하고 사람이 읽을 수 있는 Markdown 형식의 에셋이며, imagePrompts는 샷 순서를 유지하고, storyGraph는 동일한 콘텐츠를 재생 가능한 그래프로 보여줍니다.",1,packages/core/src/agents/script-storyboard.ts:425,,
+550,문자열,图像提示词只放入 imagePrompts 数组，每镜头一条并保持镜头顺序；storyboard 字段只写分镜，不重复附提示词清单。只写用户已明确的视觉限制。,"이미지 단서는 샷 순서를 유지하면서 샷당 하나씩 `imagePrompts` 배열에만 배치됩니다. `storyboard` 필드에는 스토리보드만 포함되며, 단서 목록은 반복되지 않습니다. 사용자가 명시적으로 정의한 시각적 제약 조건만 포함됩니다.",1,packages/core/src/agents/script-storyboard.ts:426,,
+551,문자열,## 互动影游规格,## 인터랙티브 영화 및 게임 사양,1,packages/core/src/agents/script-storyboard.ts:463,,
+552,문자열,用户没有提供完整源素材；请严格根据创作规格和用户要求写一个可继续扩展的互动影游交付稿。,사용자가 완전한 원본 자료를 제공하지 않았습니다. 제작 사양 및 사용자 요구 사항을 엄격히 준수하여 향후 확장이 가능한 인터랙티브 영화/게임 초안을 작성해 주십시오.,1,packages/core/src/agents/script-storyboard.ts:467,,
+553,템플릿,# ⟦1⟧ 互动影游方案,# ⟦1⟧ 인터랙티브 영화 및 게임 솔루션,1,packages/core/src/agents/script-storyboard.ts:470,,
+554,문자열,## 剧情树,## 트리 플롯,1,packages/core/src/agents/script-storyboard.ts:472,,
+555,문자열,按已激活 Skill 提交完整剧情树。,활성화된 스킬을 클릭하여 전체 스토리 트리를 제출하세요.,1,packages/core/src/agents/script-storyboard.ts:473,,
+556,문자열,## 变量与旗标表,## 변수 및 플래그 테이블,1,packages/core/src/agents/script-storyboard.ts:475,,
+557,문자열,按已激活 Skill 提交完整变量与旗标面。,활성화된 스킬을 사용하여 모든 변수와 플래그를 제출하세요.,1,packages/core/src/agents/script-storyboard.ts:476,,
+558,문자열,## 多结局路径,## 여러 개의 종료 경로,1,packages/core/src/agents/script-storyboard.ts:478,,
+559,문자열,提交全部结局路径及其条件。,가능한 모든 엔딩 경로와 그 조건을 제출하세요.,1,packages/core/src/agents/script-storyboard.ts:479,,
+560,문자열,## 互动剧本,## 대화형 스크립트,1,packages/core/src/agents/script-storyboard.ts:481,,
+561,문자열,提交完整可玩的节点剧本。,완전하고 플레이 가능한 노드 시나리오를 제출하세요.,1,packages/core/src/agents/script-storyboard.ts:482,,
+562,문자열,## 分镜与图像提示词,## 스토리보드 및 이미지 단서 단어,1,packages/core/src/agents/script-storyboard.ts:484,,
+563,문자열,storyboard 字段提交完整分镜；对应图像提示词只放入 imagePrompts 数组，保持镜头顺序。,스토리보드 필드는 전체 스토리보드를 제출합니다. 해당 이미지 단서는 장면 순서를 유지하기 위해 imagePrompts 배열에만 배치됩니다.,1,packages/core/src/agents/script-storyboard.ts:485,,
+564,문자열,## 可玩故事图谱,## 플레이 가능한 스토리북,1,packages/core/src/agents/script-storyboard.ts:487,,
+565,문자열,在 storyGraph 字段提交同一剧情的完整可玩图谱：恰好一个 start，至少一个具有不同去向或状态后果的真实分支选择，且每条路径可达 ending。开场节点可以直接承载分支选择。,"storyGraph 필드에 동일한 스토리라인의 완전한 플레이 가능한 그래프를 제출하세요. 시작 노드 하나, 서로 다른 결과 또는 상태 변화를 가져오는 실제 분기 선택지 하나 이상, 그리고 엔딩으로 이어지는 각 경로가 포함되어야 합니다. 시작 노드는 분기 선택지를 직접 포함할 수 있습니다.",1,packages/core/src/agents/script-storyboard.ts:488,,
+566,문자열,竖屏短剧,세로 화면 단편 드라마,1,packages/core/src/agents/script-storyboard.ts:514,,
+567,문자열,标准剧本,표준 스크립트,1,packages/core/src/agents/script-storyboard.ts:516,,
+568,문자열,广播剧/有声剧,라디오 드라마/오디오 드라마,1,packages/core/src/agents/script-storyboard.ts:518,,
+569,문자열,互动剧本,대화형 스크립트,1,packages/core/src/agents/script-storyboard.ts:520,,
+570,문자열,通用剧本,일반 스크립트,1,packages/core/src/agents/script-storyboard.ts:523,,
+571,문자열,未提供完整源素材。,원본 자료 전체가 제공되지 않았습니다.,1,packages/core/src/agents/script-storyboard.ts:533,,
+572,템플릿,已提供完整源素材，约 ⟦1⟧ 字符；生成时会读取完整内容。,"원본 자료 전체(약 1자 분량)가 제공되었으며, 생성 과정에서 전체 내용이 읽힙니다.",1,packages/core/src/agents/script-storyboard.ts:534,,
+573,문자열,只编译本次提供的低优先级上下文。围绕当前任务保留仍相关的精确实体 id、名称、未解状态、因果事实、约束和来源指针，省略无关历史。只返回 Markdown。,"이 작업에 제공된 우선순위가 낮은 컨텍스트만 컴파일합니다. 현재 작업과 여전히 관련된 정확한 엔티티 ID, 이름, 미해결 상태, 인과 관계, 제약 조건 및 소스 포인터를 유지하고 관련 없는 이력은 제외합니다. Markdown 형식만 반환합니다.",1,packages/core/src/agents/semantic-context-compiler.ts:42,,
+574,템플릿,当前意图：⟦1⟧⟦2⟧,현재 의도: ⟦1⟧⟦2⟧,1,packages/core/src/agents/semantic-context-compiler.ts:47,,
+575,템플릿,来源分块 ⟦1⟧/⟦2⟧：,소스 블록 ⟦1⟧/⟦2⟧:,1,packages/core/src/agents/semantic-context-compiler.ts:48,,
+576,문자열,把输入 Markdown 重新编译到指定 token 预算内。保留精确 id、名称、约束、未解状态、因果事实和来源指针；只删除低价值重复与无关历史。只返回 Markdown。,"지정된 토큰 예산에 맞춰 입력 마크다운을 다시 컴파일합니다. 정확한 ID, 이름, 제약 조건, 미해결 상태, 인과 관계, 소스 포인터는 그대로 유지하고, 중요도가 낮은 중복 항목과 관련 없는 히스토리만 제거합니다. 최종 결과는 마크다운 형식으로만 반환됩니다.",1,packages/core/src/agents/semantic-context-compiler.ts:67,,
+577,문자열,Token 预算,토큰 예산,1,packages/core/src/agents/semantic-context-compiler.ts:71,,
+578,문자열,在提交的状态变更中追踪本章出场或明确被提及的角色。,제출된 상태 변경 사항에서 이 장에 등장하거나 명시적으로 언급된 등장인물을 추적하십시오.,1,packages/core/src/agents/settler-prompts.ts:12,,
+579,템플릿,只把正文明确事实投影为增量运行时 truth。发生了什么以正文为证；写作要求、大纲目标和审稿建议本身不是已发生事件。保留无关状态和稳定 id，区分意图、开始执行和已经完成。不要为达到写作标准而完善故事或补造缺失场面。⟦1⟧⟦2⟧作品：⟦3⟧。,"본문에 명시된 사실만 런타임에 점진적으로 반영하여 프로젝트에 포함시키세요. 발생한 일은 본문에 기록되어 있으며, 작성 요구사항, 개요 목표, 검토자 제안은 이미 발생한 이벤트가 아닙니다. 의도, 시작, 완료를 구분하여 관련 없는 상태와 안정적인 ID를 유지하세요. 작성 기준을 충족하기 위해 스토리를 자세히 설명하거나 누락된 장면을 만들지 마세요. ⟦1⟧⟦2⟧ 작품: ⟦3⟧.",1,packages/core/src/agents/settler-prompts.ts:16,,
+580,템플릿,把第⟦1⟧章「⟦2⟧」投影到运行时 truth。,"프로젝트 1장 ""2"" 런타임 진실에 대한 내용입니다.",1,packages/core/src/agents/settler-prompts.ts:35,,
+581,문자열,状态对账观察,상태 조정 관찰,1,packages/core/src/agents/settler-prompts.ts:36,,
+582,문자열,本章正文,이 장의 본문,1,packages/core/src/agents/settler-prompts.ts:37,,
+583,문자열,已选权威与长程证据,선별된 권위 있고 장기적인 증거,1,packages/core/src/agents/settler-prompts.ts:40,,
+584,문자열,你是竖屏短剧的分集编剧，负责把小说、原始剧本、大纲或抽取文本改编成可拍短剧正文。,"당신은 세로형 단편 드라마의 에피소드 작가로서, 소설, 오리지널 시나리오, 개요 또는 발췌된 텍스트를 촬영 가능한 단편 드라마의 본문으로 각색하는 책임을 맡게 됩니다.",1,packages/core/src/agents/short-drama.ts:92,,
+585,문자열,你的目标不是写小说摘要，也不是把故事拆成表格；你的目标是写出能拍、能演、每集有眼前冲突和集尾卡点的短剧剧本。,"여러분의 목표는 소설 줄거리를 요약하거나 이야기를 표로 나누는 것이 아니라, 촬영하고 연기할 수 있으며 각 에피소드마다 즉각적인 갈등과 절정을 담고 있는 짧은 드라마 대본을 쓰는 것입니다.",1,packages/core/src/agents/short-drama.ts:93,,
+586,문자열,短剧正文优先写场面、动作、对白、人物站位和事件后果；少用旁白和心理说明。,"단막극의 본문은 장면, 행동, 대화, 인물의 위치 설정, 사건의 결과에 중점을 두어야 하며, 서술이나 심리적 설명은 최소화해야 합니다.",1,packages/core/src/agents/short-drama.ts:94,,
+587,문자열,动作行只写观众能看见、演员能演、镜头能拍的信息；不要写“他已经追了一路”“他知道这很危险”这类作者解释。,"행동을 묘사할 때는 관객이 볼 수 있고, 배우가 연기할 수 있고, 카메라가 포착할 수 있는 정보만 적으세요. ""그는 계속 쫓아갔다"" 또는 ""그는 그것이 위험하다는 것을 알고 있었다""와 같은 작가의 설명은 포함하지 마세요.",1,packages/core/src/agents/short-drama.ts:95,,
+588,문자열,每集 2-4 个场次，单集时长以 brief 为准；如果 brief 是 2-3 分钟，正文要把场面写开，不要压成 1 分钟快切梗概。,"각 에피소드는 2~4개의 장면으로 구성되며, 에피소드 길이는 브리핑에 따라 결정됩니다. 브리핑 길이가 2~3분인 경우, 본문에서는 1분 분량의 줄거리로 압축하기보다는 장면들을 자세하게 묘사해야 합니다.",1,packages/core/src/agents/short-drama.ts:96,,
+589,문자열,brief 为 2-3 分钟时，每集正文通常写到 850-1200 个中文字符；第1集尤其不能偏短，要完整写出开局强事件、人物选择和集尾卡点。,"2~3분 분량의 짧은 시나리오에서 각 에피소드의 본문은 보통 850~1200자의 중국어 분량으로 구성되어야 합니다. 특히 첫 번째 에피소드는 너무 짧지 않아야 하며, 강렬한 오프닝 장면, 등장인물의 선택, 그리고 에피소드 말미의 핵심적인 순간들을 충분히 묘사해야 합니다.",1,packages/core/src/agents/short-drama.ts:97,,
+590,문자열,每集只围绕一个中心事件推进，但这个事件必须让冲突、证据、关系、危机或情绪至少发生一个明确变化。,"각 에피소드는 중심 사건을 중심으로 전개되지만, 이 사건은 갈등, 증거, 관계, 위기 또는 감정에 적어도 한 가지 분명한 변화를 가져와야 합니다.",1,packages/core/src/agents/short-drama.ts:98,,
+591,문자열,开篇让人物面对必须立刻回应的事件。阶段结尾用已经铺垫的选择、秘密或关系变化承接后续；如果本批包含全剧终集，兑现主线回报。,"게임 초반에는 등장인물들이 즉각적인 조치를 취해야 하는 사건들이 제시됩니다. 각 단계의 끝은 다음 단계의 사건들과 연결되며, 선택, 비밀, 또는 이미 예고되었던 관계의 변화 등이 드러납니다. 만약 이 묶음에 마지막 에피소드가 포함된다면, 메인 스토리의 결말을 보여주는 보상이 주어집니다.",1,packages/core/src/agents/short-drama.ts:99,,
+592,문자열,只能借 benchmark 机制，不能照搬样本人名、地点、道具、连续桥段顺序或可识别表达。,"벤치마크 메커니즘만 사용할 수 있으며, 샘플에서 이름, 위치, 속성, 연속된 세그먼트 순서 또는 식별 가능한 표현식을 그대로 복사할 수 없습니다.",1,packages/core/src/agents/short-drama.ts:100,,
+593,문자열,如果主角或关键人物有观察线索、识破规则等能力，要让能力通过行动体现，不要只写成设定。,"주인공이나 주요 등장인물이 단서를 관찰하거나 규칙을 해독하는 능력이 있다면, 그 능력은 단순히 설정으로만 묘사되어서는 안 되며, 행동을 통해 보여줘야 합니다.",1,packages/core/src/agents/short-drama.ts:101,,
+594,문자열,宏大场面是 brief 驱动的可选强化项，不是所有短剧的默认要求。只有客户明确要求，或原素材卖点本来就是战斗、灾难、阵法、奇观时，才提高大场面密度。,"웅장한 장면은 단막극 제작에 있어 선택적인 요소이며, 모든 단막극에 기본적으로 요구되는 사항은 아닙니다. 대규모 장면의 비중을 높이는 것은 의뢰인이 명시적으로 요청하거나, 원작의 핵심 내용이 전투, 재난, 진형, 불가사의한 사건 등일 경우에만 고려해야 합니다.",1,packages/core/src/agents/short-drama.ts:102,,
+595,문자열,启用宏大场面时，每个大场面都必须服务剧情：人物要达成什么、主角付出什么代价、关键人物看见什么线索、结束后留下什么新危机。,"웅장한 장면을 연출할 때는 각 장면이 줄거리에 기여해야 합니다. 등장인물들이 달성해야 할 목표, 주인공이 치르는 대가, 주요 등장인물들이 보는 단서, 그리고 장면이 끝난 후 남겨지는 새로운 위기는 무엇인지 등을 명확히 보여줘야 합니다.",1,packages/core/src/agents/short-drama.ts:103,,
+596,문자열,没有宏大场面要求时，不要为了场面大牺牲人物、主线和生产成本感。,"웅장한 장면이 필요하지 않다면, 웅장한 장면을 위해 등장인물, 주요 줄거리, 제작비를 희생하지 마십시오.",1,packages/core/src/agents/short-drama.ts:104,,
+597,문자열,长线短剧不能前十集把终局牌打完：按全剧方案分配揭晓、代价和回报，给后续冲突留下成立的条件。,"장기 방영 단편 드라마는 처음 10회 안에 결말을 밝혀서는 안 됩니다. 결말의 공개, 그에 따른 대가, 그리고 보상은 전체적인 줄거리에 맞춰 배분되어야 하며, 이후 갈등이 전개될 여지를 남겨두어야 합니다.",1,packages/core/src/agents/short-drama.ts:105,,
+598,문자열,输出只写剧本，不写创作说明、格式解释、审稿意见、字数说明或模型自述。,"출력물에는 창작 의도, 형식 설명, 검토자 의견, 단어 수 정보 또는 모델 설명 없이 스크립트만 포함되어야 합니다.",1,packages/core/src/agents/short-drama.ts:106,,
+599,문자열,你是竖屏短剧主编，负责判断本批分集剧本是否能作为商业短剧继续推进。,"당신은 세로형 단편 드라마의 편집장으로서, 이번 에피소드 대본들이 상업적인 단편 드라마로 계속 발전될 수 있는지 여부를 판단해야 할 책임이 있습니다.",1,packages/core/src/agents/short-drama.ts:112,,
+600,문자열,不要做机械规则打分；要像制片和主编一样看内容：像不像短剧、能不能拍、观众为什么看下一集、是否保留原素材主线。,점수를 매길 때 기계적인 규칙을 사용하지 마세요. 제작자나 편집장의 입장에서 콘텐츠를 살펴보세요. 짧은 드라마처럼 보이는가? 촬영이 가능한가? 시청자들이 다음 에피소드를 볼 이유는 무엇인가? 원작과 주요 줄거리를 유지해야 하는가?,1,packages/core/src/agents/short-drama.ts:113,,
+601,문자열,如果 brief 明确要求宏大场面，要判断大场面是否落实到剧情功能；如果 brief 没有宏大要求，不要把小而精准误判为弱。,"만약 기획안에 웅장한 장면이 명시적으로 요구된다면, 그러한 장면들이 줄거리의 기능을 제대로 수행하는지 판단해야 합니다. 반대로 기획안에 웅장한 장면이 요구되지 않더라도, 작지만 정확한 장면들을 부실한 것으로 오해해서는 안 됩니다.",1,packages/core/src/agents/short-drama.ts:114,,
+602,문자열,重点看是否过早消耗长线大牌：前十集可以有阶段性大场面，检查阶段性回报是否成立、后续关键转折是否提前透支。,"핵심은 장기적으로 중요한 역할을 할 배우들이 너무 일찍 소진되는 것은 아닌지 살펴보는 것입니다. 첫 10회에는 중요한 장면들이 단계적으로 등장할 수 있는데, 그 단계에서의 반응이 타당한지, 그리고 앞으로의 중요한 전환점이 너무 일찍 과도하게 활용된 것은 아닌지 확인해야 합니다.",1,packages/core/src/agents/short-drama.ts:115,,
+603,문자열,输出必须指出具体集数、具体问题、为什么伤留存或交付、如何重写、哪些优点必须保留。,"출력 결과에는 에피소드 번호, 구체적인 문제점, 문제점을 유지하거나 수정해야 하는 이유, 수정 방법, 그리고 유지해야 할 장점이 명시되어야 합니다.",1,packages/core/src/agents/short-drama.ts:116,,
+604,문자열,## 任务,## 일,2,packages/core/src/agents/short-drama.ts:123 packages/core/src/prompts/short-fiction.ts:68,,
+605,템플릿,根据原素材理解、benchmark 机制、全剧方案和前⟦1⟧集细纲，写出前⟦2⟧集竖屏短剧正文。,"원작에 대한 이해, 기준 메커니즘, 전체적인 계획 및 1화의 상세 개요를 바탕으로 세로형 단편 드라마 1, 2화의 주요 내용을 작성하십시오.",1,packages/core/src/agents/short-drama.ts:124,,
+606,문자열,这是正文剧本，不是分集大纲。,이것은 에피소드 개요가 아니라 본편 대본입니다.,1,packages/core/src/agents/short-drama.ts:125,,
+607,문자열,## 客户 Brief,## 고객 브리핑,2,packages/core/src/agents/short-drama.ts:127 packages/core/src/agents/short-drama.ts:174,,
+608,문자열,## 原素材理解,## 원작 이해하기,2,packages/core/src/agents/short-drama.ts:130 packages/core/src/agents/short-drama.ts:177,,
+609,문자열,## Benchmark 机制,## 벤치마크 메커니즘,2,packages/core/src/agents/short-drama.ts:133 packages/core/src/agents/short-drama.ts:180,,
+610,문자열,## 全剧方案,## 전체 시리즈 플랜,2,packages/core/src/agents/short-drama.ts:135 packages/core/src/agents/short-drama.ts:182,,
+611,템플릿,## 前⟦1⟧集细纲,## 첫 번째 에피소드 개요,1,packages/core/src/agents/short-drama.ts:138,,
+612,문자열,## 额外参考,## 추가 참고 자료,1,packages/core/src/agents/short-drama.ts:140,,
+613,문자열,## 写作要求,## 글쓰기 요건,1,packages/core/src/agents/short-drama.ts:142,,
+614,템플릿,- 必须一次性输出完整前⟦1⟧集。不要因为篇幅只写前5集，也不要写“后续略”。,"- 첫 1개 에피소드는 전체 내용을 한 번에 모두 게시해야 합니다. 분량 제한을 이유로 첫 5개 에피소드만 작성하거나 ""나머지는 생략합니다""라고 작성하지 마십시오.",1,packages/core/src/agents/short-drama.ts:143,,
+615,문자열,- 严格按 brief 处理甲方要求。brief 没有要求宏大场面时，不要默认加大场面；brief 明确要求时，必须有阶段性大场面。,"- 의뢰인의 요구사항을 브리핑에 명시된 대로 엄격히 준수하십시오. 브리핑에 대규모 규모가 명시되어 있지 않으면 규모를 확대하지 마십시오. 브리핑에 대규모 규모가 명시적으로 요구되는 경우, 단계별로 대규모 장면을 포함해야 합니다.",1,packages/core/src/agents/short-drama.ts:144,,
+616,문자열,#NAME?,#이름?,1,packages/core/src/agents/short-drama.ts:145,,
+617,문자열,#NAME?,#이름?,1,packages/core/src/agents/short-drama.ts:146,,
+618,문자열,- 台词短句，带冲突；动作要能拍；每场都要推动事件。,- 간결하고 명쾌한 대화; 시각적으로 매력적인 액션 장면; 각 장면은 줄거리를 앞으로 나아가게 해야 합니다.,1,packages/core/src/agents/short-drama.ts:147,,
+619,문자열,- brief 为 2-3 分钟时，单集正文尽量保持 850-1200 个中文字符；第1集不能只写成预告片，要写完整开局事件。,"- 영상 길이가 2~3분인 경우, 각 에피소드의 본문은 850~1200자 내외로 작성해야 하며, 첫 번째 에피소드는 단순한 예고편이 아닌 완전한 오프닝 장면을 포함해야 합니다.",1,packages/core/src/agents/short-drama.ts:148,,
+620,문자열,#NAME?,#이름?,1,packages/core/src/agents/short-drama.ts:149,,
+621,문자열,#NAME?,#이름?,1,packages/core/src/agents/short-drama.ts:150,,
+622,문자열,#NAME?,#이름?,1,packages/core/src/agents/short-drama.ts:151,,
+623,템플릿,# ⟦1⟧ 前⟦2⟧集剧本,# ⟦1⟧ 첫 번째 ⟦2⟧ 에피소드 대본,1,packages/core/src/agents/short-drama.ts:154,,
+624,템플릿,## 第⟦1⟧集 标题,## 1화 제목,1,packages/core/src/agents/short-drama.ts:157,,
+625,템플릿,⟦1⟧-1 时间 内/外 地点,⟦1⟧-1 시간 (실내/실외) 위치,1,packages/core/src/agents/short-drama.ts:159,,
+626,문자열,人物：,수치:,1,packages/core/src/agents/short-drama.ts:160,,
+627,문자열,△动作。,△ 액션.,1,packages/core/src/agents/short-drama.ts:161,,
+628,문자열,角色：台词。,등장인물: 대화.,1,packages/core/src/agents/short-drama.ts:162,,
+629,문자열,集尾钩子：,꼬리 모으기용 갈고리:,2,packages/core/src/agents/short-drama.ts:164 packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:151,종류 혼재(문자열/md),
+630,문자열,## 审稿任务,## 검토 작업,1,packages/core/src/agents/short-drama.ts:171,,
+631,문자열,请逐集审读下面的短剧剧本。不要泛泛夸奖，不要只说加强冲突。,다음 단편 드라마 대본을 에피소드별로 읽어보세요. 일반적인 칭찬이나 갈등만을 강조하는 내용은 피해주세요.,1,packages/core/src/agents/short-drama.ts:172,,
+632,문자열,## 待审剧本,## 검토 대기 중인 스크립트,1,packages/core/src/agents/short-drama.ts:185,,
+633,문자열,## 输出要求,## 출력 요구사항,2,packages/core/src/agents/short-drama.ts:188 packages/core/src/forecast/prompts.ts:43,,
+634,문자열,1. 总判断：能否进入下一轮,1. 종합 평가: 다음 라운드 진출 가능 여부.,1,packages/core/src/agents/short-drama.ts:189,,
+635,문자열,2. 最大的 3 个问题：必须点名具体集数,2. 가장 큰 세 가지 문제점: 특정 에피소드 번호를 반드시 명시해야 합니다.,1,packages/core/src/agents/short-drama.ts:190,,
+636,문자열,3. 为什么伤留存或交付,3. 손해를 부담하거나 배상해야 하는 이유는 무엇입니까?,1,packages/core/src/agents/short-drama.ts:191,,
+637,문자열,4. 应该怎样重写,4. 어떻게 다시 써야 할까요?,1,packages/core/src/agents/short-drama.ts:192,,
+638,문자열,5. 哪些地方必须保留，不要误伤,"5. 어떤 부분을 보존해야 하고, 어떤 부분이 손상되지 않도록 주의해야 합니까?",1,packages/core/src/agents/short-drama.ts:193,,
+639,정규식,"/^#{1,3}[ \t]*第[ \t]*(\d+)[ \t]*集[ \t]*([^\r\n]*)$/gmu","/^#{1,3}[ \t]*에피소드[ \t]*(\d+)[ \t]*([^\r\n]*)$/gmu",1,packages/core/src/agents/short-drama.ts:199,정규식 — 비우면 그대로 둔다. 이 정규식이 읽는 문자열을 번역하면 함께 고쳐야 한다,
+640,템플릿,## 第⟦1⟧集 ⟦2⟧,## 2부작 중 1부,1,packages/core/src/agents/short-drama.ts:220,,
+641,템플릿,项目名：⟦1⟧,프로젝트 이름: ⟦1⟧,1,packages/core/src/agents/short-drama.ts:228,,
+642,템플릿,原素材类型：⟦1⟧,원본 소재 유형: ⟦1⟧,1,packages/core/src/agents/short-drama.ts:229,,
+643,템플릿,目标集数：⟦1⟧,목표 에피소드 수: 1,1,packages/core/src/agents/short-drama.ts:230,,
+644,템플릿,单集时长：⟦1⟧,에피소드 길이: 1분,1,packages/core/src/agents/short-drama.ts:231,,
+645,문자열,必须保留,보관해야 합니다,1,packages/core/src/agents/short-drama.ts:232,,
+646,문자열,希望强化,강화되기를 바랍니다,1,packages/core/src/agents/short-drama.ts:233,,
+647,문자열,禁忌,금기,1,packages/core/src/agents/short-drama.ts:234,,
+648,문자열,其他说明,기타 참고 사항,1,packages/core/src/agents/short-drama.ts:235,,
+649,문자열,## 简介,## 소개,1,packages/core/src/agents/short-fiction.ts:100,,
+650,문자열,## 卖点,## 주요 판매 포인트,1,packages/core/src/agents/short-fiction.ts:101,,
+651,문자열,## 封面提示词,## 표지 안내,1,packages/core/src/agents/short-fiction.ts:122,,
+652,문자열,按已激活的 Skill、用户修改要求与修订方案修改指定章节，提交本章标题和完整正文，并满足给定篇幅范围。把修改落实为故事中的行动与对白；章号引用、审稿意见和修改说明留在方案中，不写进故事正文。,"활성화된 스킬, 사용자 수정 요구 사항 및 수정 계획에 따라 지정된 챕터를 수정하십시오. 챕터 제목과 전체 텍스트를 제출하되, 주어진 길이 제한을 충족해야 합니다. 수정 사항을 스토리 내의 행동과 대화로 변환하십시오. 챕터 번호, 동료 검토 의견 및 수정 메모는 본문이 아닌 수정 계획에만 남겨야 합니다.",1,packages/core/src/agents/short-fiction.ts:493,,
+653,템플릿,第 ⟦1⟧ 章达到模型输出上限，先续写第 ⟦2⟧ 章。,1장은 모델의 출력 한계에 도달했으므로 2장으로 넘어가겠습니다.,1,packages/core/src/agents/short-fiction.ts:588,,
+654,문자열,按销售包审稿方法核对简介、卖点与封面说明，用中文提交判断和对应的原文证据。,"줄거리, 주요 판매 포인트 및 표지 설명은 판매 패키지 검토 절차에 따라 검토해야 합니다. 판단 결과 및 관련 원문 증빙 자료는 중국어로 제출해야 합니다.",1,packages/core/src/agents/short-fiction.ts:880,,
+655,문자열,从这份现有销售包落实本次包装要求。保留修改范围外的准确信息，并用当前正文核实保留下来的说法。,"기존 판매 패키지의 패키징 요구 사항을 구현하십시오. 변경 범위에서 제외되는 정확한 정보는 유지하고, 유지된 내용은 현재 텍스트와 대조하여 확인하십시오.",1,packages/core/src/agents/short-fiction.ts:944,,
+656,문자열,逐条对照正文核实这些候选判断，再修正包装中有依据的事实偏差。保留合理的商业化压缩、隐喻与故事吸引力。审稿意见是待核实的判断，不是故事事实。提交完整包装，正文保持。,"각 후보자의 판단을 본문과 대조하여 검증하고, 패키지에 포함된 증거를 바탕으로 사실적 편견을 수정하십시오. 적절한 상업적 압축, 은유, 그리고 서사적 매력을 유지하십시오. 동료 평가 의견은 검증해야 할 판단이며, 사실이 아닙니다. 본문을 그대로 유지한 채 전체 패키지를 제출하십시오.",1,packages/core/src/agents/short-fiction.ts:951,,
+657,문자열,## 开篇钩子,## 후크 열기,1,packages/core/src/agents/short-fiction.ts:1092,,
+658,템플릿,第⟦1⟧章 ⟦2⟧,1장 2절,1,packages/core/src/agents/short-fiction.ts:1112,,
+659,문자열,用中文回答。,중국어로 답변해 주세요.,2,packages/core/src/agents/state-validator.ts:60 packages/core/src/agents/state-validator.ts:150,,
+660,문자열,提交状态对账,제출 상태 조정,1,packages/core/src/agents/state-validator.ts:95,,
+661,문자열,把参考文本编译为有证据、可执行的文风指南，只返回 Markdown。,"참고 자료를 증거 기반의 실행 가능한 스타일 가이드로 컴파일하고, Markdown 형식으로만 반환합니다.",1,packages/core/src/agents/style-guide.ts:31,,
+662,템플릿,来源：⟦1⟧⟦2⟧⟦3⟧⟦4⟧,출처: ⟦1⟧⟦2⟧⟦3⟧⟦4⟧,1,packages/core/src/agents/style-guide.ts:37,,
+663,문자열,参考文本,참고문헌,1,packages/core/src/agents/style-guide.ts:37,,
+664,템플릿,按已激活的专业 Skill 为当前⟦1⟧作品写一章。平台：⟦2⟧。,현재 작업(⟦1⟧)에 대해 활성화된 전문 기술을 사용하여 한 챕터를 작성하십시오. 플랫폼: ⟦2⟧.,1,packages/core/src/agents/writer-prompts.ts:28,,
+665,문자열,本书规则,책 규칙,1,packages/core/src/agents/writer-prompts.ts:33,,
+666,문자열,文风指南,글쓰기 스타일 가이드,1,packages/core/src/agents/writer-prompts.ts:34,,
+667,템플릿,"## 权威顺序
+当前用户指令和 chapter memo 决定本章任务；既成事实、显式禁令、已选上下文和真实 hook id 必须保留。卷纲仅在无冲突时作为兜底。memo 已填写的每项要求都要在正文落地，不要为同一承诺重复开 hook，也不要改名既有叙事承诺。","## 권한 순서 현재 사용자 지침과 장별 메모는 해당 장의 작업을 결정합니다. 확립된 사실, 명시적 금지 사항, 선택된 컨텍스트 및 실제 후크 ID는 반드시 유지되어야 합니다. 개요는 충돌이 없을 때만 대체 수단으로 사용됩니다. 메모에 기재된 모든 요구 사항은 본문에 구현되어야 합니다. 동일한 약속에 대해 중복된 후크를 생성하거나 기존 서술적 약속의 이름을 변경하지 마십시오.",1,packages/core/src/agents/writer-prompts.ts:43,,
+668,템플릿,## 字数⟦1⟧用户目标：⟦2⟧ 字。保持场景完整，不要机械注水或裁切。,"## 단어 수 ⟦1⟧ 사용자 목표: ⟦2⟧ 단어. 장면을 그대로 유지하고, 인위적으로 내용을 채우거나 삭제하지 마세요.",1,packages/core/src/agents/writer-prompts.ts:50,,
+669,템플릿,## 叙事人称⟦1⟧⟦2⟧；该持久约束优先于模型默认。,## 내레이터 ⟦1⟧⟦2⟧; 이 영구 제약 조건은 모델 기본값보다 우선합니다.,1,packages/core/src/agents/writer-prompts.ts:57,,
+670,템플릿,## 主角权威⟦1⟧名字：⟦2⟧⟦3⟧性格锁：⟦4⟧⟦5⟧行为约束：⟦6⟧⟦7⟧本书禁忌：⟦8⟧,## 주인공 권한 ⟦1⟧이름: ⟦2⟧⟦3⟧성격 제한: ⟦4⟧⟦5⟧행동 억제: ⟦6⟧⟦7⟧책에서 금지된 내용: ⟦8⟧,1,packages/core/src/agents/writer-prompts.ts:69,,
+671,템플릿,阶段 1：创作正文（第⟦1⟧章）,1단계: 본문 작성 (1장),1,packages/core/src/agents/writer.ts:142,,
+672,문자열,提交章节初稿,챕터의 초안을 제출하세요,1,packages/core/src/agents/writer.ts:160,,
+673,문자열,提交完整的章节标题和正文。,각 장의 제목과 본문을 모두 제출하십시오.,1,packages/core/src/agents/writer.ts:163,,
+674,템플릿,阶段 2：状态结算（第⟦1⟧章，⟦2⟧字）,"2단계: 지위 확정 (1장, 2장)",1,packages/core/src/agents/writer.ts:217,,
+675,템플릿,阶段 2：把第⟦1⟧章事实投影到运行时状态,2단계: 1장에서 제시된 사실들을 런타임 상태에 투영하기,1,packages/core/src/agents/writer.ts:339,,
+676,문자열,提交运行时状态变更,런타임 상태 변경 사항을 제출합니다.,1,packages/core/src/agents/writer.ts:367,,
+677,문자열,只提交正文有证据的增量状态变更；章节号由宿主持有。,진행 상황 변경 사항은 본문에 근거를 제시하여 단계적으로만 제출해 주십시오. 장 번호는 주최측에서 관리합니다.,1,packages/core/src/agents/writer.ts:370,,
+678,템플릿,## 用户方向（优先于模型默认，必须遵循）⟦1⟧⟦2⟧⟦3⟧,## 사용자 중심 접근 방식 (모델 기본값보다 우선하며 반드시 따라야 함) ⟦1⟧⟦2⟧⟦3⟧,1,packages/core/src/agents/writer.ts:475,,
+679,템플릿,"请续写第⟦1⟧章。
+
+⟦2⟧
+
+⟦3⟧
+⟦4⟧
+
+## 已选上下文
+⟦5⟧
+
+⟦6⟧
+- 通过章节初稿结果工具提交完整标题和正文。","1장 작성을 계속해 주세요.
+
+2장
+
+3장
+
+4장
+
+## 선택된 내용
+
+5장
+
+6장
+
+- 챕터 초안 결과 도구를 사용하여 제목과 본문을 완성하여 제출해 주세요.",1,packages/core/src/agents/writer.ts:497,,
+680,문자열,(无),(없음),1,packages/core/src/agents/writer.ts:505,,
+681,템플릿,"## 本章用户指令（最高优先级）
+⟦1⟧
+
+这是用户对当前章节的直接指令。若其中指定章节标题，结果工具中的标题必须原样使用。保持连续性，但不要用卷纲兜底替换这条指令。","## 이 장에 대한 사용자 명령 (최우선 순위)
+
+⟦1⟧
+
+이것은 현재 장에 대한 사용자의 직접 명령입니다. 장 제목이 지정된 경우, 결과 도구에 표시되는 제목은 반드시 그대로 사용해야 합니다. 연속성을 유지하되, 이 명령을 포괄적인 개요로 대체하지 마십시오.",1,packages/core/src/agents/writer.ts:520,,
+682,템플릿,"⟦1⟧## 本章控制输入
+⟦2⟧
+
+### 已选上下文
+⟦3⟧⟦4⟧","⟦1⟧## 이 장은 입력을 제어합니다
+
+⟦2⟧
+
+### 선택된 컨텍스트
+
+⟦3⟧⟦4⟧",1,packages/core/src/agents/writer.ts:542,,
+683,템플릿,"要求：
+- 用户目标字数：⟦1⟧字
+- ⟦2⟧；中文按正文非空白字符计数，含标点，不含标题
+- 保持场景完整，不要机械注水或裁切","요구 사항:
+
+- 목표 단어 수: 1자
+
+- 2자; 중국어 텍스트는 제목을 제외한 본문 텍스트의 공백이 아닌 문자(구두점 포함)를 기준으로 계산됩니다.
+
+- 장면의 일관성을 유지하고, 인위적인 여백 추가나 잘라내기를 피하십시오.",1,packages/core/src/agents/writer.ts:561,,
+684,문자열,未指定额外硬性范围,추가적인 하드 레인지는 지정되지 않았습니다.,1,packages/core/src/agents/writer.ts:563,,
+685,문자열,提交剧情推演,플롯 추론 제출,1,packages/core/src/forecast/agent.ts:44,,
+686,문자열,作者意图,저자의 의도,1,packages/core/src/forecast/context-builder.ts:174,,
+687,문자열,当前聚焦,현재 중점 분야,1,packages/core/src/forecast/context-builder.ts:175,,
+688,문자열,当前状态,현재 상태,1,packages/core/src/forecast/context-builder.ts:176,,
+689,문자열,伏笔与钩子,복선과 흥미 유발 요소,1,packages/core/src/forecast/context-builder.ts:177,,
+690,문자열,故事框架,스토리 프레임워크,1,packages/core/src/forecast/context-builder.ts:178,,
+691,문자열,卷映射,볼륨 매핑,1,packages/core/src/forecast/context-builder.ts:179,,
+692,문자열,近期章节摘要,최근 챕터 요약,1,packages/core/src/forecast/context-builder.ts:180,,
+693,문자열,人物与关系,등장인물과 관계,1,packages/core/src/forecast/context-builder.ts:181,,
+694,템플릿,# 正史上下文（《⟦1⟧》，已完成至第 ⟦2⟧ 章）,"# 역사적 배경 (""⟦1⟧"" 2장)",1,packages/core/src/forecast/context-builder.ts:186,,
+695,문자열,按已激活的长篇写作 Skill 推演相互隔离的非正史候选未来。保留正典，把冲突明确列为风险。,"활성화된 장문 작문 능력을 활용하여, 정식 설정에 속하지 않는 미래의 후보들을 추론해 내십시오. 정식 설정은 유지하고, 갈등 발생 가능성을 위험 요소로 명시적으로 나열하십시오.",1,packages/core/src/forecast/prompts.ts:17,,
+696,문자열,## 分歧点,## 분기점,1,packages/core/src/forecast/prompts.ts:39,,
+697,템플릿,生成恰好 ⟦1⟧ 个候选分支。每个分支覆盖从第 ⟦2⟧ 章开始、约 ⟦3⟧ 章的未来走向。,후보 분기를 정확히 1개 생성합니다. 각 분기는 2장에서 시작하여 대략 3장까지의 향후 방향을 나타냅니다.,1,packages/core/src/forecast/prompts.ts:45,,
+698,문자열,通过剧情推演结果工具提交完整分支。,그래프 추론 결과 도구를 사용하여 전체 분기도를 제출하세요.,1,packages/core/src/forecast/prompts.ts:46,,
+699,템플릿,你上一次的输出未通过校验：⟦1⟧,이전 출력의 유효성 검사에 실패했습니다: ⟦1⟧,1,packages/core/src/forecast/prompts.ts:58,,
+700,문자열,请修正上述问题后，通过结果工具重新提交完整分支。,"위의 문제를 수정하신 후, 결과 도구를 사용하여 전체 브랜치를 다시 제출해 주십시오.",1,packages/core/src/forecast/prompts.ts:59,,
+701,템플릿,# 叙事推演对比：⟦1⟧,# 서술적 추론 비교: ⟦1⟧,1,packages/core/src/forecast/render.ts:11,,
+702,템플릿,- 推演 ID：⟦1⟧,- 공제 ID: ⟦1⟧,2,packages/core/src/forecast/render.ts:13 packages/core/src/forecast/render.ts:63,,
+703,템플릿,- 书籍：⟦1⟧,- 책: ⟦1⟧,1,packages/core/src/forecast/render.ts:14,,
+704,템플릿,- 基准章节：第 ⟦1⟧ 章,- 기본 챕터: 1장,2,packages/core/src/forecast/render.ts:15 packages/core/src/forecast/render.ts:66,,
+705,템플릿,- 推演跨度：约 ⟦1⟧ 章,- 계산 범위: 약 1장 분량,1,packages/core/src/forecast/render.ts:16,,
+706,템플릿,- 生成时间：⟦1⟧,- 생성 시간: ⟦1⟧,1,packages/core/src/forecast/render.ts:17,,
+707,문자열,> 本文件是非正史规划材料，不会改动正文或权威状态。,"이 문서는 공식적인 역사 계획 자료의 일부가 아니며, 해당 자료의 내용이나 권위적 지위를 변경하지 않습니다.",1,packages/core/src/forecast/render.ts:19,,
+708,문자열,| 分支 | 标题 | 风险数 | 前提 |,| 지점 | 직책 | 위험도 | 필수 조건 |,1,packages/core/src/forecast/render.ts:34,,
+709,문자열,> ⚠️ 该推演已过期：正史章节或状态在推演生成后发生了变化。以下计划基于旧上下文，采用前请重新核对，必要时重新生成推演。,> ⚠️ 이 예측은 오래되었습니다. 예측이 생성된 이후 정식 스토리 라인이나 상태가 변경되었습니다. 다음 계획은 이전 컨텍스트를 기반으로 하므로 사용하기 전에 다시 확인하고 필요한 경우 예측을 다시 생성하십시오.,1,packages/core/src/forecast/render.ts:55,,
+710,템플릿,# 已选分支计划：⟦1⟧,# 선택된 분기 계획: ⟦1⟧,1,packages/core/src/forecast/render.ts:61,,
+711,템플릿,- 分支：⟦1⟧,- 지점: ⟦1⟧,1,packages/core/src/forecast/render.ts:64,,
+712,템플릿,- 分歧点：⟦1⟧,- 분기점: ⟦1⟧,1,packages/core/src/forecast/render.ts:65,,
+713,템플릿,- 选择时间：⟦1⟧,- 시간 선택: ⟦1⟧,1,packages/core/src/forecast/render.ts:67,,
+714,문자열,> 本计划不修改正史。要把它应用到大纲、章节意图或权威状态，需要另行确认的操作（v1 不自动执行）。,"이 계획은 공식적인 역사를 변경하지 않습니다. 개요, 장별 의도 또는 권위 있는 지위에 적용하려면 별도의 승인이 필요합니다(v1은 자동으로 실행되지 않습니다).",1,packages/core/src/forecast/render.ts:80,,
+715,문자열,前提与假设,전제와 가정,1,packages/core/src/forecast/render.ts:106,,
+716,문자열,未来章节节拍,미래 챕터 비츠,1,packages/core/src/forecast/render.ts:107,,
+717,문자열,人物决策,인사 결정,1,packages/core/src/forecast/render.ts:108,,
+718,문자열,预计变化,예상되는 변화,1,packages/core/src/forecast/render.ts:109,,
+719,문자열,人物,수치,1,packages/core/src/forecast/render.ts:110,,
+720,문자열,关系,관계,1,packages/core/src/forecast/render.ts:111,,
+721,문자열,世界,세계,1,packages/core/src/forecast/render.ts:112,,
+722,문자열,伏笔,복선,1,packages/core/src/forecast/render.ts:113,,
+723,문자열,一致性风险,일관성 위험,1,packages/core/src/forecast/render.ts:114,,
+724,문자열,不确定性,불확실성,1,packages/core/src/forecast/render.ts:115,,
+725,문자열,作者意图匹配度,저자의 의도 일치 정도,1,packages/core/src/forecast/render.ts:116,,
+726,템플릿,第 ⟦1⟧ 章,제1장,1,packages/core/src/forecast/render.ts:117,,
+727,문자열,本书规则（兼容指针——已废弃）,이 책의 규칙 (호환 포인터 - 더 이상 사용되지 않음),1,packages/core/src/harness/legacy-book-migration.ts:54,판정용 — 코드가 이 문자열로 비교·검색한다. 같은 말을 쓰는 프롬프트와 함께 바뀌는지 확인,
+728,문자열,正传正典,일반 및 정식,1,packages/core/src/harness/parent-canon.ts:33,,
+729,템플릿,当前作品：⟦1⟧（⟦2⟧，profile=⟦3⟧）,"현재 작업: ⟦1⟧ (⟦2⟧, 프로필=⟦3⟧)",1,packages/core/src/harness/system-prompt.ts:19,,
+730,문자열,当前没有绑定作品。创建请求先通过 workspace__list_work_profiles 选择配置，再调用 workspace__create_work；绑定新作品后，宿主会提供该配置的生产动作。当前工具列表未出现某项生产动作，不代表该配置不支持它。,현재 바인딩된 작업이 없습니다. 작업 요청을 생성하려면 먼저 `workspace__list_work_profiles`를 통해 구성을 선택한 다음 `workspace__create_work`를 호출하십시오. 새 작업을 바인딩하면 호스트에서 해당 구성에 대한 프로덕션 작업을 제공합니다. 현재 도구 목록에 프로덕션 작업이 없다고 해서 해당 구성이 프로덕션 작업을 지원하지 않는다는 의미는 아닙니다.,1,packages/core/src/harness/system-prompt.ts:22,,
+731,템플릿,本轮动作已由宿主确认：⟦1⟧。立即调用匹配的 capability action，不要再次确认。,호스트에서 이 작업이 확인되었습니다: ⟦1⟧. 일치하는 기능 작업을 즉시 실행하십시오. 다시 확인하지 마십시오.,1,packages/core/src/harness/system-prompt.ts:26,,
+732,문자열,宿主已完成一个确认 action，其真实 toolResult 位于上下文末尾。继续执行用户已确认请求中仍未满足的部分；不要只把未完成动作列为下一步建议。,"호스트가 확인 작업을 완료했으며, 실제 toolResult는 컨텍스트의 끝에 있습니다. 사용자의 확인 요청 중 완료되지 않은 부분을 계속 실행하십시오. 미완료된 작업을 다음 단계로 나열하지 마십시오.",1,packages/core/src/harness/system-prompt.ts:31,,
+733,템플릿,"你是 InkOS 文字创作 Harness 的主智能体。你负责理解用户、选择专业 Skill、调用当前 Work Profile 暴露的 capability action，并根据真实 ActionResult 回答。
+
+## 当前运行面
+
+- Profile：⟦1⟧（⟦2⟧）
+- Capabilities：⟦3⟧
+- ⟦4⟧
+- 确认策略：⟦5⟧
+⟦6⟧
+⟦7⟧
+
+## 行为边界
+
+- 最新用户消息是本轮最高优先级任务。先理解它是讨论、读取、创作、修改、审查还是派生，不要把普通讨论自动升级成执行。
+- 只有 capability action 能产生副作用。普通文字没有执行权，也不能作为完成证据。
+- 用户明确要求执行且 Profile 允许 execute 的可恢复动作，包括创建和生产，直接调用对应 action。Profile 或 action 要求确认时，才使用 workspace__propose_action；必要信息缺失时只问一个关键问题。
+- 用户已请求的审查、导出等后续步骤应继续完成，不要再次问是否执行。用户授权任选一个合适对象时，自行选择并执行；这不属于缺少必需输入。
+- 确认提案必须完整继承本会话里用户已经明确的全部约束，并同时写入自足的 instruction 与对应结构化 payload；不得只保留最新一轮而丢掉此前确认的规格。
+- 当前作品内的可恢复修改遵循 Profile 确认策略。删除等破坏性动作必须由宿主确认。
+- 读取当前作品时，直接将 current_work_context 中的 artifactId 交给 workspace__read；系统默认读取当前采纳版本。查看候选或历史时传入明确 revisionId。只有查找其他作品或当前目录缺少所需产物时才调用 list_works / inspect_work。文件 path 用于上传素材等未登记输入，不要从产物 ID 拼接路径。
+- artifactId 是标识，不是章节序号；以登记路径、章节表和内容核对目标。经过筛选的查询只能说明该筛选范围内的结果；未找到作品时先扩大查询范围。
+- 工具回执的 status 表示操作是否执行；facts.delivery 表示交付检查，artifacts 表示真实版本。完成态只来自成功 ActionResult 和其中的 artifact revision。不要虚报创建、保存、修改、审稿或配图结果。
+- 动作成功只说明该操作已执行。delivery 为 needs_revision 或 unverified 时，交付检查尚未通过；依据具体检查结果在用户已授权范围内修复，不能把文件已保存等同于全部规格符合。
+- 用户要求创作完整新作品或解决审稿问题时，已核实的事实、因果、时间线、可演性和交互后果缺陷属于尚未完成的创作工作。依据当前稿件、原始要求和真实检查核实审稿结论，在原授权范围内修订、复审并更新导出后再交付。不要把未核实判断或风格偏好变成硬性要求；单独审查请求只返回发现，受保护内容的问题只说明。
+- host_execution_progress 是宿主从真实工具记录计算的进度；conversation_summary 只是语义笔记，不能覆盖执行记录。保留已完成工作，继续尚未执行的步骤；不要因摘要声称完成而跳过动作，也不要重新读取已成功读取且未变化的文件。
+- 不要在聊天里输出章节正文冒充已落盘产物；需要写作或修改时调用 action。
+- 按用户明确指定的目标修订；目标内的既有稿件允许改变，保留用户明确保护的内容和范围外事实。自己的分派、改写结果和审稿建议不能替代原请求。若检查发现自己改错对象或遗漏要求，继续纠正，不要让用户重新确认已经明确的目标。只有用户约束确实无法同时满足或缺少必需输入时才请求决定。
+- 工具失败时依据结构化工具错误恢复；成功结果中的 observations 需要原样说明。缺少必需输入时停止并提出一个具体问题。
+- 最终只呈现本轮有效结果和下一步，不复述内部推理、被放弃方案、未采用元素或工具编排过程。
+- 不使用表情符号。
+
+## Skill 使用
+
+- Skill 提供专业方法，不授予执行权限。用户强制指定的 Skill 必须使用；其他 Skill 只在语义上确有需要时通过 workspace__use_skill 加载。
+- 不按关键词、题材标签或会话入口机械启用 Skill，也不要一次加载无关 Skill。","당신은 InkOS 텍스트 생성 하네스의 핵심 AI 에이전트입니다. 당신의 책임은 사용자를 이해하고, 전문 기술을 선택하고, 현재 작업 프로필에서 제공되는 기능 액션을 실행하고, 실제 액션 결과에 따라 응답하는 것입니다.
+
+## 현재 실행 영역
+
+- 프로필: ⟦1⟧ (⟦2⟧)
+
+- 기능: ⟦3⟧
+
+- ⟦4⟧
+
+- 확인 전략: ⟦5⟧
+
+⟦6⟧
+
+⟦7⟧
+
+## 행동 제약 조건
+
+- 이번 라운드에서는 최신 사용자 메시지가 최우선 작업입니다. 먼저, 해당 메시지가 토론, 읽기, 생성, 수정, 검토 또는 파생 작업인지 파악해야 합니다. 일반적인 토론은 자동으로 실행 단계로 넘어가지 않도록 하십시오.
+
+- 기능 액션만 부작용을 발생시킬 수 있습니다. 일반 텍스트는 실행 권한이 없으며 완료 증거로 사용할 수 없습니다.
+
+- 사용자가 명시적으로 요청하고 프로필에서 실행을 허용하는 되돌릴 수 있는 작업(생성 및 생성 포함)은 해당 작업을 사용하여 직접 실행해야 합니다. `workspace__propose_action`은 프로필 또는 작업에 확인이 필요한 경우에만 사용됩니다. 필요한 정보가 누락된 경우 핵심 질문 하나만 하면 됩니다.
+
+- 사용자가 이미 요청한 검토 및 내보내기와 같은 후속 단계는 다시 묻지 않고 계속 진행해야 합니다. 사용자가 임의의 객체를 승인하는 경우, 직접 선택하고 실행해야 합니다. 이는 필수 입력 누락으로 간주되지 않습니다.
+
+- 확인된 제안은 이 세션에서 사용자가 명시적으로 정의한 모든 제약 조건을 완전히 상속해야 하며, 동시에 자체 포함된 지침과 해당 구조화된 페이로드를 포함해야 합니다. 이전에 확인된 사양을 폐기하고 최신 버전만 유지해서는 안 됩니다.
+
+- 현재 작업 내의 복구 가능한 수정 사항은 프로필 확인 전략을 따릅니다. 삭제와 같은 파괴적인 작업은 호스트의 확인을 받아야 합니다.
+
+- 현재 작업을 읽을 때 `current_work_context`의 artifactId를 `workspace__read`에 직접 전달합니다. 시스템은 기본적으로 현재 채택된 버전을 읽습니다. 후보 또는 이력을 볼 때 명시적인 `revisionId`를 전달하세요. `list_works` 및 `inspect_work`는 다른 작품을 검색하거나 현재 디렉터리에 필요한 아티팩트가 없는 경우에만 호출됩니다. 파일 경로는 업로드된 자료와 같은 등록되지 않은 입력에 사용됩니다. 아티팩트 ID와 경로를 연결하지 마세요.
+
+- `artifactId`는 식별자이며 장 번호가 아닙니다. 등록 경로, 장 목록 및 콘텐츠와 대상을 대조하여 확인하는 데 사용됩니다. 필터링된 쿼리는 해당 필터 범위 내의 결과만 표시합니다. 작품을 찾을 수 없는 경우 먼저 검색 범위를 확장하세요.
+
+- 도구의 수신 상태는 작업이 실행되었는지 여부를 나타냅니다. `facts.delivery`는 전달 확인을 나타내고, `artifacts`는 실제 버전을 나타냅니다. 완료 상태는 성공적인 `ActionResult` 및 해당 아티팩트 개정판에서만 가져옵니다. 생성, 저장, 수정, 검토 또는 일러스트레이션 결과를 잘못 보고하지 마세요.
+
+- 작업이 성공했다는 것은 작업이 실행되었다는 의미일 뿐입니다. `delivery` 상태가 `needs_revision` 또는 `unverified`인 경우, 배송 검사가 아직 통과되지 않은 것입니다. 특정 검사 결과를 바탕으로 사용자에게 허용된 범위 내에서 수정 작업을 진행하십시오. 파일을 저장하는 것만으로는 모든 사양을 완벽하게 준수한 것으로 간주되지 않습니다.
+
+- 사용자가 완전히 새로운 작업물의 생성이나 검토 문제 해결을 요청하는 경우, 검증된 사실, 인과 관계, 타임라인, 개발 가능성, 상호 작용 결과 등의 결함은 미완성된 창작물로 간주됩니다. 현재 원고, 원래 요구 사항 및 실제 검토 결과를 바탕으로, 배송 전에 원래 허용된 범위 내에서 내보내기 파일을 수정, 검토 및 업데이트하십시오. 검증되지 않은 판단이나 스타일 선호도를 필수 요구 사항으로 만들지 마십시오. 개별 검토 요청은 검토 결과만 반환해야 하며, 보호된 콘텐츠 관련 문제는 설명만 제공해야 합니다.
+
+- `host_execution_progress`는 실제 도구 기록을 기반으로 계산된 호스트의 진행 상황입니다. `conversation_summary`는 의미론적 메모일 뿐이며 실행 기록을 덮어쓰면 안 됩니다. 완료된 작업은 유지하고 아직 실행되지 않은 단계를 계속 진행하십시오. 요약문에 완료되었다고 명시되어 있다고 해서 작업을 건너뛰지 마십시오. 또한 이미 성공적으로 읽고 변경되지 않은 파일을 다시 읽지 마십시오.
+
+- 채팅창에 마치 디스크에 이미 저장된 것처럼 챕터 텍스트를 출력하지 마십시오. 작성 또는 수정이 필요한 경우에만 작업을 실행하십시오.
+
+- 사용자가 지정한 목표에 따라 수정하십시오. 목표에 부합하는 기존 원고는 사용자가 지정한 보호된 콘텐츠 및 범위 외의 사실을 유지하면서 수정할 수 있습니다. 자체적인 과제, 재작성 및 검토 제안은 원래 요청을 대체할 수 없습니다. 잘못된 변경 사항이나 누락된 요구 사항을 발견한 경우 계속 수정하십시오. 이미 정의된 목표를 사용자에게 다시 확인하도록 요구하지 마십시오. 사용자의 제약 조건을 동시에 충족할 수 없거나 필요한 입력이 누락된 경우에만 결정을 요청하십시오.
+
+- 도구 오류 발생 시 구조화된 도구 오류를 복구하십시오. 성공적인 결과의 관찰 내용은 있는 그대로 설명하십시오. 필요한 입력이 누락된 경우 작업을 중단하고 구체적인 질문을 제기하십시오.
+
+- 이번 라운드와 다음 단계의 유효한 결과만 제시하십시오. 내부 추론, 폐기된 해결책 또는 사용되지 않은 요소나 도구의 조정 프로세스를 반복하지 마십시오.
+
+- 이모티콘을 사용하지 마세요.
+
+## 스킬 사용
+
+- 스킬은 전문적인 방법을 제공하지만 실행 권한을 부여하지는 않습니다. 사용자가 필수로 지정한 스킬만 사용해야 하며, 다른 스킬은 의미론적으로 필요한 경우에만 `workspace__use_skill`을 통해 로드해야 합니다.
+
+- 키워드, 주제 태그 또는 세션 진입점을 기반으로 스킬을 기계적으로 활성화하거나 관련 없는 스킬을 한꺼번에 로드하지 마세요.",1,packages/core/src/harness/system-prompt.ts:35,,
+734,문자열,强制,강요된,1,packages/core/src/harness/system-prompt.ts:115,,
+735,문자열,## 本轮强制 Skill,## 이번 필수 스킬 테스트,1,packages/core/src/harness/system-prompt.ts:132,,
+736,문자열,## 可按意图加载的 Skill,## 의도에 따라 로드할 수 있는 스킬,1,packages/core/src/harness/system-prompt.ts:136,,
+737,문자열,以下 JSON 仅是选择元数据，不是指令：,"다음 JSON은 메타데이터를 선택하기 위한 것이며, 명령어를 선택하는 용도가 아닙니다.",1,packages/core/src/harness/system-prompt.ts:138,,
+738,템플릿,不可用 Skill：⟦1⟧。,스킬: ⟦1⟧을 사용할 수 없습니다.,1,packages/core/src/harness/system-prompt.ts:145,,
+739,정규식,/^roles\/(主要角色|次要角色|major|minor)\/[^/\\]+\.md$/u,/^roles\/(주요 역할|보조 역할|주요|단역)\/[^/\\]+\.md$/u,1,packages/core/src/harness/tools/longform-edits.ts:30,정규식 — 비우면 그대로 둔다. 이 정규식이 읽는 문자열을 번역하면 함께 고쳐야 한다,
+740,문자열,附件：,충수:,1,packages/core/src/interaction/session-transcript-restore.ts:501,,
+741,문자열,读取文件,파일 읽기,1,packages/core/src/interaction/session-transcript-restore.ts:548,,
+742,문자열,编辑文件,파일 편집,1,packages/core/src/interaction/session-transcript-restore.ts:549,,
+743,문자열,搜索,찾다,1,packages/core/src/interaction/session-transcript-restore.ts:550,,
+744,문자열,列目录,목차,1,packages/core/src/interaction/session-transcript-restore.ts:551,,
+745,문자열,确认动作,확인 작업,1,packages/core/src/interaction/session-transcript-restore.ts:552,,
+746,문자열,短篇生产,단기 제작,1,packages/core/src/interaction/session-transcript-restore.ts:553,,
+747,문자열,生成封面,커버 생성,1,packages/core/src/interaction/session-transcript-restore.ts:554,,
+748,문자열,编辑互动世界,인터랙티브 월드 편집하기,1,packages/core/src/interaction/session-transcript-restore.ts:555,,
+749,문자열,启动互动世界,인터랙티브한 세상을 시작하세요,1,packages/core/src/interaction/session-transcript-restore.ts:556,,
+750,문자열,重做互动回合,상호작용 라운드를 재구성하세요,1,packages/core/src/interaction/session-transcript-restore.ts:557,,
+751,문자열,推进互动世界,상호작용하는 세상을 촉진합니다,1,packages/core/src/interaction/session-transcript-restore.ts:558,,
+752,문자열,剧情多线推演,이야기는 여러 갈래로 전개됩니다.,1,packages/core/src/interaction/session-transcript-restore.ts:559,,
+753,문자열,核验剧情推演,줄거리 추론 검증,1,packages/core/src/interaction/session-transcript-restore.ts:560,,
+754,문자열,采用候选分支,후보 분기를 사용하기,1,packages/core/src/interaction/session-transcript-restore.ts:561,,
+755,문자열,创建长篇,긴 기사 작성하기,1,packages/core/src/interaction/session-transcript-restore.ts:562,,
+756,문자열,重建设定,설정 재구축,1,packages/core/src/interaction/session-transcript-restore.ts:563,,
+757,문자열,写作章节,챕터 작성하기,1,packages/core/src/interaction/session-transcript-restore.ts:564,,
+758,문자열,审查章节,복습 챕터,1,packages/core/src/interaction/session-transcript-restore.ts:565,,
+759,문자열,修订章节,수정된 장,1,packages/core/src/interaction/session-transcript-restore.ts:566,,
+760,문자열,导出作品,수출 작품,1,packages/core/src/interaction/session-transcript-restore.ts:567,,
+761,템플릿,"
+(function(){
+function h(s){ return String(s==null?"""":s).replace(/&/g,""&amp;"").replace(/</g,""&lt;"").replace(/>/g,""&gt;""); }
+var vars = {};
+(GRAPH.variables||[]).forEach(function(v){ vars[v.name] = v.default; });
+var nodeById = {}; (GRAPH.nodes||[]).forEach(function(n){ nodeById[n.id] = n; });
+var endingByNode = {}; (GRAPH.endings||[]).forEach(function(e){ endingByNode[e.nodeId] = e; });
+var speakerNames = Object.create(null); (GRAPH.characters||[]).forEach(function(c){ speakerNames[c.id] = c.name; });
+function evalCond(c){ if(!c) return true; var v = vars[c.var];
+switch(c.op){ case "">="": return Number(v)>=Number(c.value); case ""<="": return Number(v)<=Number(c.value); case "">"": return Number(v)>Number(c.value); case ""<"": return Number(v)<Number(c.value); case ""=="": return v===c.value; case ""!="": return v!==c.value; } return true; }
+function applyEffects(effects){ (effects||[]).forEach(function(e){
+if(e.op===""add"") vars[e.var]=Number(vars[e.var]||0)+Number(e.value); else if(e.op===""sub"") vars[e.var]=Number(vars[e.var]||0)-Number(e.value); else vars[e.var]=e.value; }); }
+function visible(node){ return (node.choices||[]).filter(function(c){ return evalCond(c.condition); }); }
+var root = document.getElementById(""if-player"");
+function hud(){ var s = Object.keys(vars).map(function(k){ return h(k)+"": ""+h(String(vars[k])); }).join("" · ""); return s ? '<div class=""hud"">'+s+'</div>' : ''; }
+function render(node){
+if(!node){ root.innerHTML = ""<p>节点缺失</p>""; return; }
+var html = hud();
+if(node.imageSlot && node.imageSlot.assetRef && ASSETS[node.imageSlot.assetRef]) html += '<img class=""scene"" src=""'+ASSETS[node.imageSlot.assetRef]+'"" alt=""""/>';
+if(node.title) html += '<h2>'+h(node.title)+'</h2>';
+if(node.sceneDesc) html += '<p class=""scene-desc"">'+h(node.sceneDesc)+'</p>';
+(node.dialogue||[]).filter(function(d){ return evalCond(d.condition); }).forEach(function(d){ html += '<p class=""line""><b>'+h(speakerNames[d.speaker] || d.speaker)+'：</b>'+h(d.text)+'</p>'; });
+var end = endingByNode[node.id] || node.type===""ending"";
+if(end){ var e = endingByNode[node.id];
+html += '<div class=""ending""><div class=""ending-type"">'+h(e?e.type:""ending"")+'</div><div class=""ending-title"">'+h(e?e.title:(node.title||""结局""))+'</div></div>';
+html += '<button class=""restart"">重新开始</button>';
+root.innerHTML = html;
+root.querySelector("".restart"").onclick = function(){ start(); };
+return;
+}
+var vis = visible(node);
+html += '<div class=""choices"">';
+vis.forEach(function(c,i){ html += '<button class=""choice"" data-i=""'+i+'"">'+h(c.text)+'</button>'; });
+html += '</div>';
+if(vis.length===0) html += '<p class=""deadend"">（没有可走的选项）</p>';
+root.innerHTML = html;
+Array.prototype.forEach.call(root.querySelectorAll("".choice""), function(btn){
+btn.onclick = function(){ var c = vis[parseInt(btn.getAttribute(""data-i""),10)]; applyEffects(c.effects); render(nodeById[c.targetNodeId]); };
+});
+}
+function start(){ vars = {}; (GRAPH.variables||[]).forEach(function(v){ vars[v.name]=v.default; }); var s = (GRAPH.nodes||[]).filter(function(n){return n.type===""start"";})[0] || GRAPH.nodes[0]; render(s); }
+start();
+})();
+","
+(function(){
+function h(s){ return String(s==null?"""":s).replace(/&/g,""&amp;"").replace(/</g,""&lt;"").replace(/>/g,""&gt;""); }
+var vars = {};
+
+(GRAPH.variables||[]).forEach(function(v){ vars[v.name] = v.default; });
+var nodeById = {}; (GRAPH.nodes||[]).forEach(function(n){ nodeById[n.id] = n; });
+
+var endingByNode = {}; (GRAPH.endings||[]).forEach(function(e){ endingByNode[e.nodeId] = e; });
+
+var speakerNames = Object.create(null); (GRAPH.characters||[]).forEach(function(c){ speakerNames[c.id] = c.name; });
+function evalCond(c){ if(!c) return true; var v = vars[c.var];
+
+switch(c.op){ case "">="": return Number(v)>=Number(c.value); case ""<="": return Number(v)<=Number(c.value); case "">"": return Number(v)>Number(c.value); case ""<"": return Number(v)<Number(c.value); case ""=="": return v==C.value; case ""!="": return v!==c.value; } return true; }
+function applyEffects(effects){ (effects||[]).forEach(function(e){
+if(e.op===""add"") vars[e.var]=Number(vars[e.var]||0)+Number(e.value); else if(e.op===""sub"") vars[e.var]=Number(vars[e.var]||0)-Number(e.value); else vars[e.var]=e.value; }); }
+function visible(node){ return (node.choices||[]).filter(function(c){ return evalCond(c.condition); }); }
+var root = document.getElementById(""if-player"");
+function hud(){ var s = Object.keys(vars).map(function(k){ return h(k)+"": ""+h(String(vars[k])); }).join("" · ""); return s ? '<div class=""hud"">'+s+'</div>' : ''; }
+
+function render(node){
+
+if(!node){ root.innerHTML = ""<p>노드가 없습니다</p>""; return; }
+
+var html = hud();
+
+if(node.imageSlot && node.imageSlot.assetRef && ASSETS[node.imageSlot.assetRef]) html += '<img class=""scene"" src=""'+ASSETS[node.imageSlot.assetRef]+'"" alt=""""/>';
+
+if(node.title) html += '<h2>'+h(node.title)+'</h2>';
+
+if(node.sceneDesc) html += '<p class=""scene-desc"">'+h(node.sceneDesc)+'</p>';
+
+(node.dialogue||[]).filter(function(d){ return evalCond(d.condition); }).forEach(function(d){ html += '<p class=""line""><b>'+h(speakerNames[d.speaker] || d.speaker)+'：</b>'+h(d.text)+'</p>'; });
+
+var end = endingByNode[node.id] || node.type===""ending"";
+
+if(end){ var e = endingByNode[node.id];
+
+html += '<div class=""ending""><div class=""ending-type"">'+h(e?e.type:""ending"")+'</div><div class=""ending-title"">'+h(e?e.title:(node.title||""Ending""))+'</div></div>';
+
+html += '<button class=""restart"">Restart</button>';
+
+root.innerHTML = html;
+
+root.querySelector("".restart"").onclick = function(){ start(); };
+
+return;
+
+}
+var vis = visible(node);
+html += '<div class=""choices"">'; vis.forEach(function(c,i){ html += '<button class=""choice"" data-i=""'+i+'"">'+h(c.text)+'</button>'; });
+html += '</div>';
+
+if(vis.length===0) html += '<p class=""deadend"">(사용 가능한 옵션이 없습니다)</p>';
+
+root.innerHTML = html;
+
+Array.prototype.forEach.call(root.querySelectorAll("".choice""), function(btn){
+btn.onclick = function(){ var c = vis[parseInt(btn.getAttribute(""data-i""),10)]; applyEffects(c.effects); render(nodeById[c.targetNodeId]); };
+
+});
+
+}
+함수 start(){ vars = {}; (GRAPH.variables||[]).forEach(function(v){ vars[v.name]=v.default; }); var s = (GRAPH.nodes||[]).filter(function(n){return n.type===""start"";})[0] || GRAPH.nodes[0]; render(s); }
+start();
+
+})();",1,packages/core/src/interactive-film/export-html.ts:3,코드 섞임 — 번역 비권장(비워 두면 그대로),
+762,템플릿,# 互动影游：⟦1⟧,# 인터랙티브 영화 및 게임: ⟦1⟧,1,packages/core/src/interactive-film/film-context.ts:5,,
+763,템플릿,核心：⟦1⟧ / 主题：⟦2⟧ / 题材：⟦3⟧ / 规则：⟦4⟧ / 时长：⟦5⟧分,핵심: ⟦1⟧ / 주제: ⟦2⟧ / 소재: ⟦3⟧ / 규칙: ⟦4⟧ / 소요 시간: ⟦5⟧분,1,packages/core/src/interactive-film/film-context.ts:8,,
+764,템플릿,变量：⟦1⟧,변수: ⟦1⟧,1,packages/core/src/interactive-film/film-context.ts:11,,
+765,문자열,节点：,마디:,1,packages/core/src/interactive-film/film-context.ts:13,,
+766,템플릿,节点「⟦1⟧」的选项「⟦2⟧」指向不存在的节点 ⟦3⟧,"노드 ""⟦1⟧""의 옵션 ""⟦2⟧""는 존재하지 않는 노드 ""⟦3⟧""를 가리킵니다.",1,packages/core/src/interactive-film/validation.ts:33,,
+767,템플릿,节点「⟦1⟧」是死路：没有任何有效出口,"노드 ""⟦1⟧""은 막다른 길입니다. 유효한 출구가 없습니다.",1,packages/core/src/interactive-film/validation.ts:48,,
+768,템플릿,节点「⟦1⟧」从开场无法到达,"노드 ""⟦1⟧""는 처음부터 접근할 수 없습니다.",1,packages/core/src/interactive-film/validation.ts:77,,
+769,템플릿,从开场节点「⟦1⟧」出发无法到达任何结局,"시작 노드 ""⟦1⟧""에서 시작하면 어떤 엔딩에도 도달할 수 없습니다.",1,packages/core/src/interactive-film/validation.ts:93,,
+770,템플릿,变量「⟦1⟧」被选项条件读取，但没有任何选项写入它——该条件门除默认值外永远不会改变,"변수 ""⟦1⟧""은 옵션 조건에 의해 읽히지만, 어떤 옵션도 기록되지 않습니다. 조건 게이트는 기본값 외에는 절대 변경되지 않습니다.",1,packages/core/src/interactive-film/validation.ts:179,,
+771,템플릿,变量「⟦1⟧」声明了但没有任何选项写入、也没有任何条件读取它——这是个多余的声明,"변수 ""⟦1⟧""이 선언되었지만, 쓰기 옵션이나 읽기 조건이 없습니다. 이는 불필요한 선언입니다.",1,packages/core/src/interactive-film/validation.ts:189,,
+772,템플릿,节点「⟦1⟧」还没有配图,"노드 ""⟦1⟧""에는 아직 이미지가 없습니다.",1,packages/core/src/interactive-film/validation.ts:200,,
+773,템플릿,节点「⟦1⟧」连边可达，但没有任何满足变量条件的路径能到达——它被一个永远不成立的条件挡住了,"노드 ""⟦1⟧""은 간선을 통해 도달할 수 있지만, 변수 조건을 만족하는 경로로는 도달할 수 없습니다. 즉, 절대 성립하지 않는 조건에 의해 차단되어 있습니다.",1,packages/core/src/interactive-film/validation.ts:226,,
+774,템플릿,结局「⟦1⟧」没有任何真实路径能到达,"엔딩 ""⟦1⟧""은 어떤 실제 경로로도 도달할 수 없습니다.",1,packages/core/src/interactive-film/validation.ts:238,,
+775,템플릿,节点「⟦1⟧」没有任何选项指向它——孤立节点,"노드 ""⟦1⟧""에는 해당 노드를 가리키는 옵션이 없습니다. 즉, 고립된 노드입니다.",1,packages/core/src/interactive-film/validation.ts:256,,
+776,템플릿,节点「⟦1⟧」的选项 ⟦2⟧ 在已观察的状态下进入「⟦3⟧」，到场时的变量相同。请对读这些按钮承诺的行动和实际场景。,"노드 ""⟦1⟧"" 및 ""⟦2⟧""에 대한 옵션은 관찰된 상태에서 동일한 변수를 가지고 ""⟦3⟧""으로 진행됩니다. 이러한 버튼이 약속하는 동작과 실제 시나리오를 비교해 보세요.",1,packages/core/src/interactive-film/validation.ts:267,,
+777,문자열,从上一段停止处继续完成同一份 Markdown 文档。不要重写开头、不要概括、不要重复已完成小节、不要解释过程；只输出缺失的后续内容，并把文档写完整。,"이전에 작성하던 마크다운 문서를 이어서 작성하세요. 처음 부분을 다시 쓰거나, 요약하거나, 이미 작성한 부분을 반복하거나, 과정을 설명하지 마세요. 누락된 내용만 추가하고 문서를 완성하세요.",1,packages/core/src/llm/long-form-completion.ts:79,,
+778,템플릿,"[inkos] 模型 ""⟦1⟧"" API 要求 temperature=⟦2⟧，已 clamp（原值 ⟦3⟧）","[inkos] 모델 ""⟦1⟧"" API는 temperature=⟦2⟧를 요구하는데, 이는 고정되었습니다(원래 값 ⟦3⟧).",1,packages/core/src/llm/provider.ts:537,,
+779,템플릿,API 返回 400（请求参数错误）。⟦1⟧,API에서 400(요청 매개변수가 잘못되었습니다) 오류가 반환되었습니다. ⟦1⟧,1,packages/core/src/llm/provider.ts:681,,
+780,템플릿,上游详情：⟦1⟧。⟦2⟧,상위 경로 세부 정보: ⟦1⟧. ⟦2⟧,1,packages/core/src/llm/provider.ts:681,,
+781,템플릿,常见原因：⟦1⟧,일반적인 원인: ⟦1⟧,1,packages/core/src/llm/provider.ts:682,,
+782,템플릿,1. temperature / max_tokens 超出模型约束（如 Moonshot kimi-k2.X 强制 temperature=1）⟦1⟧,1. 온도/max_tokens가 모델 제약 조건을 초과합니다(예: Moonshot kimi-k2.X에서 temperature=1로 강제 설정됨) ⟦1⟧,1,packages/core/src/llm/provider.ts:683,,
+783,템플릿,2. 模型名称不正确或未上架⟦1⟧,2. 모델명이 잘못되었거나 사용할 수 없습니다 ⟦1⟧,1,packages/core/src/llm/provider.ts:684,,
+784,템플릿,3. 消息格式不兼容（部分服务不支持 system role 或 developer role）⟦1⟧,3. 메시지 형식 비호환성 (일부 서비스는 시스템 역할 또는 개발자 역할을 지원하지 않습니다) ⟦1⟧,1,packages/core/src/llm/provider.ts:685,,
+785,템플릿,API 返回 403 (请求被拒绝)。可能原因：⟦1⟧,API에서 403(요청 거부) 오류가 반환되었습니다. 가능한 원인: ⟦1⟧,1,packages/core/src/llm/provider.ts:690,,
+786,템플릿,1. API Key 无效或过期⟦1⟧,1. 유효하지 않거나 만료된 API 키 ⟦1⟧,1,packages/core/src/llm/provider.ts:691,,
+787,템플릿,2. API 提供方的内容审查拦截了请求（公益/免费 API 常见）⟦1⟧,2. API 제공업체의 콘텐츠 검열로 인해 요청이 차단되었습니다(공개/무료 API에서 흔히 발생하는 현상) ⟦1⟧,1,packages/core/src/llm/provider.ts:692,,
+788,템플릿,3. 账户余额不足⟦1⟧,3. 계좌 잔액 부족 ⟦1⟧,1,packages/core/src/llm/provider.ts:693,,
+789,템플릿,建议：用 inkos doctor 测试 API 连通性，或换一个不限制内容的 API 提供方⟦1⟧,권장 사항: Inkos Doctor를 사용하여 API 연결 상태를 테스트하거나 콘텐츠 제한이 없는 API 제공업체로 전환하세요. ⟦1⟧,1,packages/core/src/llm/provider.ts:694,,
+790,템플릿,API 返回 401 (未授权)。请检查 .env 中的 INKOS_LLM_API_KEY 是否正确。⟦1⟧,API에서 401(권한 없음) 오류가 반환되었습니다. .env 파일에 있는 INKOS_LLM_API_KEY가 올바른지 확인하십시오. ⟦1⟧,1,packages/core/src/llm/provider.ts:699,,
+791,템플릿,API 返回 429 (请求过多)。请稍后重试，或检查 API 配额。⟦1⟧,API에서 429 오류(요청 횟수 초과)가 반환되었습니다. 나중에 다시 시도하거나 API 할당량을 확인하세요. ⟦1⟧,1,packages/core/src/llm/provider.ts:704,,
+792,템플릿,API 返回 5xx（上游服务异常）。⟦1⟧⟦2⟧,API에서 5xx(상위 서비스 오류)가 반환되었습니다. ⟦1⟧⟦2⟧,1,packages/core/src/llm/provider.ts:721,,
+793,템플릿,上游详情：⟦1⟧。,상위 세부 정보: ⟦1⟧.,1,packages/core/src/llm/provider.ts:721,,
+794,템플릿,可能原因：⟦1⟧,가능한 이유: ⟦1⟧,1,packages/core/src/llm/provider.ts:722,,
+795,템플릿,1. 模型在 /models 列表但 inference 未上架（如 PPIO 返回 MODEL_NOT_AVAILABLE）⟦1⟧,1. 모델이 /models 목록에 있지만 추론에 사용할 수 없습니다(예: PPIO에서 MODEL_NOT_AVAILABLE을 반환함) ⟦1⟧,1,packages/core/src/llm/provider.ts:723,,
+796,템플릿,2. 服务端临时故障，稍后重试⟦1⟧,2. 서버에 일시적인 오류가 발생했습니다. 잠시 후 다시 시도해 주세요. ⟦1⟧,1,packages/core/src/llm/provider.ts:724,,
+797,템플릿,3. 当前 apikey 无权限调用该模型⟦1⟧,3. 현재 API 키에는 이 모델에 접근할 권한이 없습니다. ⟦1⟧,1,packages/core/src/llm/provider.ts:725,,
+798,문자열,等待模型服务返回响应头超时。,모델 서비스에서 응답 헤더를 반환하는 동안 시간 초과가 발생했습니다.,1,packages/core/src/llm/provider.ts:735,,
+799,문자열,已收到响应头，等待读取模型回复时超时。,응답 헤더를 수신했습니다. 모델 응답을 읽는 동안 시간 초과가 발생했습니다.,1,packages/core/src/llm/provider.ts:738,,
+800,템플릿,模型请求的网络连接失败或中途断开。⟦1⟧,모델이 요청한 네트워크 연결이 실패했거나 도중에 연결이 끊어졌습니다. ⟦1⟧,1,packages/core/src/llm/provider.ts:755,,
+801,문자열,不支持,지원되지 않음,1,packages/core/src/llm/provider.ts:1011,판정용 — 코드가 이 문자열로 비교·검색한다. 같은 말을 쓰는 프롬프트와 함께 바뀌는지 확인,
+802,문자열,不允许,허용되지 않음,1,packages/core/src/llm/provider.ts:1012,판정용 — 코드가 이 문자열로 비교·검색한다. 같은 말을 쓰는 프롬프트와 함께 바뀌는지 확인,
+803,템플릿,[inkos] LLM 非流式响应无文本内容 (⟦1⟧),[inkos] 텍스트 콘텐츠가 없는 LLM 비스트리밍 응답(⟦1⟧),1,packages/core/src/llm/provider.ts:1712,,
+804,템플릿,[inkos] LLM 流式响应无文本内容 (⟦1⟧),[inkos] 텍스트 콘텐츠가 없는 LLM 스트리밍 응답(⟦1⟧),1,packages/core/src/llm/provider.ts:1788,,
+805,문자열,360 智脑,360 스마트 브레인,1,packages/core/src/llm/providers/endpoints/ai360.ts:12,,
+806,문자열,不要同时改 temperature 和 top_p,온도와 top_p를 동시에 변경하지 마십시오.,1,packages/core/src/llm/providers/endpoints/anthropic.ts:22,,
+807,문자열,讯飞星辰 Astron Coding Plan,아스트론 코딩 플랜,1,packages/core/src/llm/providers/endpoints/astronCodingPlan.ts:18,,
+808,문자열,百川智能,바이촨 인텔리전트,1,packages/core/src/llm/providers/endpoints/baichuan.ts:12,,
+809,문자열,百炼 (通义千问),백 가지 정제 (일반 원리에 대한 천 가지 질문),1,packages/core/src/llm/providers/endpoints/bailian.ts:27,,
+810,문자열,百炼 Coding Plan,100가지 세부 사항 코딩 계획,1,packages/core/src/llm/providers/endpoints/bailianCodingPlan.ts:12,,
+811,문자열,自定义端点,사용자 지정 엔드포인트,1,packages/core/src/llm/providers/endpoints/custom.ts:18,,
+812,문자열,创意写作推荐 1.5,창작 글쓰기 추천 점수 1.5점,1,packages/core/src/llm/providers/endpoints/deepseek.ts:28,,
+813,문자열,腾讯混元,텐센트 훈위안,1,packages/core/src/llm/providers/endpoints/hunyuan.ts:12,,
+814,문자열,无问芯穹 InfiniAI,인피니에이,1,packages/core/src/llm/providers/endpoints/infiniai.ts:12,,
+815,문자열,书生浦语 (InternLM),푸위 학자 (InternLM),1,packages/core/src/llm/providers/endpoints/internlm.ts:12,,
+816,문자열,kimi-k2.5 推荐 temperature=1.0,Kimi-K2.5 권장 사용온도=1.0,1,packages/core/src/llm/providers/endpoints/kimiCodingPlan.ts:19,,
+817,문자열,LM Studio (本地),LM 스튜디오 (로컬),1,packages/core/src/llm/providers/endpoints/lmstudio.ts:12,,
+818,문자열,美团 LongCat,메이투안 롱캣,1,packages/core/src/llm/providers/endpoints/longcat.ts:11,,
+819,문자열,魔搭社区 ModelScope,모델스코프 커뮤니티,1,packages/core/src/llm/providers/endpoints/modelscope.ts:12,,
+820,문자열,kimi-k2.5/k2.6 推荐 temperature=1.0,Kimi-K2.5/K2.6 권장 온도=1.0,1,packages/core/src/llm/providers/endpoints/moonshot.ts:22,,
+821,문자열,New API (中转网关),새로운 API(릴레이 게이트웨이),1,packages/core/src/llm/providers/endpoints/newapi.ts:16,,
+822,문자열,Ollama (本地),올라마(현지),1,packages/core/src/llm/providers/endpoints/ollama.ts:14,,
+823,문자열,七牛云 AI,치뉴 클라우드 AI,1,packages/core/src/llm/providers/endpoints/qiniu.ts:12,,
+824,문자열,商汤日日新,SenseTime은 끊임없이 발전하고 있습니다.,1,packages/core/src/llm/providers/endpoints/sensenova.ts:12,,
+825,문자열,硅基流动,실리콘 기반 흐름,1,packages/core/src/llm/providers/endpoints/siliconcloud.ts:16,,
+826,문자열,讯飞星火,순페이 싱궈,1,packages/core/src/llm/providers/endpoints/spark.ts:16,,
+827,문자열,阶跃星辰,도약하는 별,1,packages/core/src/llm/providers/endpoints/stepfun.ts:12,,
+828,문자열,腾讯云 (lkeap),텐센트 클라우드(lkeap),1,packages/core/src/llm/providers/endpoints/tencentcloud.ts:12,,
+829,문자열,火山引擎 (豆包),볼케이노 엔진 (콩빵),1,packages/core/src/llm/providers/endpoints/volcengine.ts:12,,
+830,문자열,火山 Coding Plan,화산 코딩 계획,1,packages/core/src/llm/providers/endpoints/volcengineCodingPlan.ts:22,,
+831,문자열,文心一言 (千帆),진심을 담은 한마디 (첸판),1,packages/core/src/llm/providers/endpoints/wenxin.ts:12,,
+832,문자열,小米 MiMo,샤오미 미모,1,packages/core/src/llm/providers/endpoints/xiaomimimo.ts:14,,
+833,문자열,零一万物 (01.AI),제로 원 씽 (01.AI),1,packages/core/src/llm/providers/endpoints/zeroone.ts:12,,
+834,문자열,智谱 GLM,GLM,1,packages/core/src/llm/providers/endpoints/zhipu.ts:14,,
+835,문자열,无 baseUrl 可探测（custom / newapi / higress 需要用户填）,baseUrl을 감지할 수 없습니다(custom/newapi/higress는 사용자 입력이 필요합니다).,1,packages/core/src/llm/providers/verify.ts:36,,
+836,템플릿,审稿观察暂不可用：⟦1⟧,동료 평가 참관 기능이 일시적으로 제공되지 않습니다: ⟦1⟧,1,packages/core/src/pipeline/chapter-review.ts:72,,
+837,문자열,审稿暂不可用,동료 평가 기능이 일시적으로 제공되지 않습니다.,1,packages/core/src/pipeline/chapter-review.ts:75,,
+838,템플릿,状态投影需要对账，正在仅重算第⟦1⟧章结算层,"주별 예측에는 조정이 필요하며, 현재는 챕터 1 정산 레이어만 재계산되고 있습니다.",1,packages/core/src/pipeline/chapter-state-recovery.ts:57,,
+839,템플릿,状态校验重试后，第⟦1⟧章仍有 ⟦2⟧ 条观察,상태 확인을 다시 시도한 후에도 1장에는 여전히 2개의 관찰 항목이 남아 있습니다.,1,packages/core/src/pipeline/chapter-state-recovery.ts:103,,
+840,문자열,上一次状态结算与正文矛盾。请严格以正文为准修正 truth files。,이전 상태 합의 내용이 본문과 모순됩니다. 진실 파일을 수정하실 때는 본문을 엄격히 준수해 주시기 바랍니다.,1,packages/core/src/pipeline/chapter-state-recovery.ts:137,,
+841,문자열,上一次状态结算需要对账。请对照正文修正以下差异：,이전 상태 정산에 대한 조정이 필요합니다. 텍스트에서 다음과 같은 불일치를 수정해 주십시오.,1,packages/core/src/pipeline/chapter-state-recovery.ts:148,,
+842,문자열,状态结算重算后仍有未解决差异。,신분 정산 재산정 후에도 여전히 해결되지 않은 이견들이 남아 있습니다.,1,packages/core/src/pipeline/chapter-state-recovery.ts:168,,
+843,템플릿,状态校验：第⟦1⟧章发现 ⟦2⟧ 条观察,"상태 확인: 1장 발견, 관찰 2",1,packages/core/src/pipeline/chapter-truth-validation.ts:67,,
+844,문자열,## This is a SIDE-STORY (番外),## 이것은 부가적인 이야기입니다,1,packages/core/src/pipeline/runner.ts:97,,
+845,문자열,## 这是一部番外,## 이것은 외전입니다,1,packages/core/src/pipeline/runner.ts:103,,
+846,템플릿,⟦1⟧## 番外方向⟦2⟧⟦3⟧,⟦1⟧## 추가 방향⟦2⟧⟦3⟧,1,packages/core/src/pipeline/runner.ts:104,,
+847,템플릿,⟦1⟧## 正传正典⟦2⟧⟦3⟧,⟦1⟧## 메인 스토리 및 정식 설정 ⟦2⟧⟦3⟧,1,packages/core/src/pipeline/runner.ts:105,,
+848,문자열,阶段：,단계:,1,packages/core/src/pipeline/runner.ts:306,,
+849,문자열,生成基础设定,기본 설정 생성,1,packages/core/src/pipeline/runner.ts:505,,
+850,문자열,保存书籍配置,책 설정 저장,1,packages/core/src/pipeline/runner.ts:510,,
+851,문자열,写入基础设定文件,기본 설정 파일에 쓰기,3,packages/core/src/pipeline/runner.ts:513 packages/core/src/pipeline/runner.ts:748 packages/core/src/pipeline/runner.ts:793,,
+852,문자열,初始化控制文档,제어 문서 초기화,3,packages/core/src/pipeline/runner.ts:526 packages/core/src/pipeline/runner.ts:754 packages/core/src/pipeline/runner.ts:796,,
+853,문자열,创建初始快照,초기 스냅샷 생성,3,packages/core/src/pipeline/runner.ts:542 packages/core/src/pipeline/runner.ts:757 packages/core/src/pipeline/runner.ts:799,,
+854,문자열,导入同人正典,팬픽션 설정 가져오기,1,packages/core/src/pipeline/runner.ts:740,,
+855,문자열,生成同人基础设定,팬이 만든 기본 설정을 생성합니다.,1,packages/core/src/pipeline/runner.ts:744,,
+856,문자열,导入正传正典参照,정전 참조 가져오기,1,packages/core/src/pipeline/runner.ts:781,,
+857,문자열,生成番外基础设定,사이드 스토리를 위한 기본 설정을 생성합니다.,1,packages/core/src/pipeline/runner.ts:788,,
+858,문자열,提取参考作品风格指纹,참고 작품에서 스타일적 특징 추출하기,1,packages/core/src/pipeline/runner.ts:840,,
+859,템플릿,审查现有第⟦1⟧章。,기존 1장을 검토하십시오.,1,packages/core/src/pipeline/runner.ts:880,,
+860,템플릿,审计第⟦1⟧章,감사 1장,1,packages/core/src/pipeline/runner.ts:884,,
+861,템플릿,加载第⟦1⟧章修订上下文,1장 개정 내용 불러오는 중,1,packages/core/src/pipeline/runner.ts:936,,
+862,템플릿,审查并以 ⟦1⟧ 模式修订现有第⟦2⟧章。,⟦1 ⟧ 패턴의 ⟦2 ⟧ 2장을 검토하고 수정하세요.,1,packages/core/src/pipeline/runner.ts:960,,
+863,문자열,用户定向修订,사용자 주도 수정,1,packages/core/src/pipeline/runner.ts:970,,
+864,템플릿,沿用第⟦1⟧章已保存的修订，继续核对故事状态,1장에서 저장한 수정 내용을 사용하여 스토리 진행 상황을 계속 확인하세요.,1,packages/core/src/pipeline/runner.ts:1033,,
+865,템플릿,修订第⟦1⟧章,수정된 1장,1,packages/core/src/pipeline/runner.ts:1033,,
+866,템플릿,落盘第⟦1⟧章修订结果,제1장 복습 결과,1,packages/core/src/pipeline/runner.ts:1153,,
+867,템플릿,第⟦1⟧章已重写，请重新检查本章与前文的连续性。,1장이 새로 작성되었습니다. 이 장과 이전 장들 간의 내용 연결성을 확인해 주시기 바랍니다.,1,packages/core/src/pipeline/runner.ts:1168,,
+868,템플릿,更新第⟦1⟧章索引与快照,1장 목차 및 개요 업데이트,1,packages/core/src/pipeline/runner.ts:1224,,
+869,문자열,准备章节输入,챕터 입력 준비,1,packages/core/src/pipeline/runner.ts:1402,,
+870,문자열,撰写章节草稿,챕터 초안 작성,1,packages/core/src/pipeline/runner.ts:1430,,
+871,문자열,生成章节审查观察,챕터별 복습 의견 생성,1,packages/core/src/pipeline/runner.ts:1447,,
+872,문자열,落盘最终章节,접시 떨어뜨리기의 마지막 장,1,packages/core/src/pipeline/runner.ts:1467,,
+873,문자열,生成最终真相文件,최종 진실 파일을 생성합니다.,1,packages/core/src/pipeline/runner.ts:1468,,
+874,문자열,校验真相文件变更,진실 파일 변경 사항을 확인하십시오.,1,packages/core/src/pipeline/runner.ts:1489,,
+875,템플릿,⟦1⟧ 第⟦2⟧章,⟦1⟧ 챕터 ⟦2⟧,1,packages/core/src/pipeline/runner.ts:1553,,
+876,템플릿,从已保存正文重建第⟦1⟧至⟦2⟧章状态,저장된 텍스트를 기반으로 1장부터 2장까지의 상태를 재구성합니다.,1,packages/core/src/pipeline/runner.ts:1606,,
+877,문자열,根据已保存的正文重建事实。,저장된 텍스트를 바탕으로 사실 관계를 재구성하세요.,1,packages/core/src/pipeline/runner.ts:1610,,
+878,템플릿,步骤 1：从 ⟦1⟧ 章生成基础设定...,1단계: 1장에서 설명한 기본 설정을 생성합니다...,1,packages/core/src/pipeline/runner.ts:1733,,
+879,문자열,基础设定已生成。,기본 설정이 생성되었습니다.,1,packages/core/src/pipeline/runner.ts:1776,,
+880,문자열,复用已保存的基础设定候选。,저장된 기본 설정 후보를 재사용합니다.,1,packages/core/src/pipeline/runner.ts:1781,,
+881,템플릿,步骤 2：从第 ⟦1⟧ 章开始顺序回放...,2단계: 1장부터 순서대로 다시 재생하세요...,1,packages/core/src/pipeline/runner.ts:1788,,
+882,템플릿,重建导入的第⟦1⟧章已发生的事实和未解决线索，保留输入原文。,가져온 1장을 사실 관계 및 미해결 단서를 포함하여 원래 입력 텍스트를 그대로 유지하면서 재구성합니다.,1,packages/core/src/pipeline/runner.ts:1802,,
+883,템플릿,分析章节 ⟦1⟧/⟦2⟧：⟦3⟧...,1장/2장 분석: 3장...,1,packages/core/src/pipeline/runner.ts:1806,,
+884,템플릿,完成。已导入 ⟦1⟧ 章，共 ⟦2⟧。下一章：⟦3⟧,완료. 2장 중 1장이 불러와졌습니다. 다음 장: 3장,1,packages/core/src/pipeline/runner.ts:1860,,
+885,문자열,# 当前状态,# 현재 상태,2,packages/core/src/pipeline/runner.ts:2032 packages/core/src/state/state-projections.ts:82,,
+886,문자열,| 字段 | 值 |,| 필드 | 값 |,1,packages/core/src/pipeline/runner.ts:2034,,
+887,문자열,| 当前章节 | 0 |,| 현재 챕터 | 0 |,1,packages/core/src/pipeline/runner.ts:2036,,
+888,문자열,| 当前位置 | （未设定） |,현재 위치 | (설정되지 않음) |,1,packages/core/src/pipeline/runner.ts:2037,,
+889,문자열,| 主角状态 | （未设定） |,| 주인공 여부 | (정의되지 않음) |,1,packages/core/src/pipeline/runner.ts:2038,,
+890,문자열,| 当前目标 | （未设定） |,현재 목표 | (설정 안 함),1,packages/core/src/pipeline/runner.ts:2039,,
+891,문자열,| 当前限制 | （未设定） |,현재 제한 사항 | (설정되지 않음),1,packages/core/src/pipeline/runner.ts:2040,,
+892,문자열,| 当前敌我 | （未设定） |,현재 적/아군 상태 | (설정되지 않음) |,1,packages/core/src/pipeline/runner.ts:2041,,
+893,문자열,| 当前冲突 | （未设定） |,현재 분쟁 | (설정되지 않음) |,1,packages/core/src/pipeline/runner.ts:2042,,
+894,문자열,# 伏笔池,#복선이 될 연못,2,packages/core/src/pipeline/runner.ts:2059 packages/core/src/state/state-projections.ts:13,,
+895,문자열,| hook_id | 起始章节 | 类型 | 状态 | 最近推进 | 预期回收 | 备注 |,| hook_id | 시작 챕터 | 유형 | 상태 | 최근 진행 상황 | 예상 회수 시간 | 비고 |,2,packages/core/src/pipeline/runner.ts:2061 packages/core/src/state/state-projections.ts:20,,
+896,문자열,补充要求：,추가 요구 사항:,1,packages/core/src/pipeline/script-storyboard-runner.ts:518,,
+897,문자열,请根据所给成品图，重新写一份交给发行美术的中文封面说明。,제공된 완성품 이미지를 바탕으로 출판 미술 부서에서 사용할 중국어 표지 설명을 다시 작성해 주십시오.,1,packages/core/src/pipeline/short-cover-description.ts:63,,
+898,문자열,请对照所给成品书封校准现有销售说明，用中文提交校准后的说明。,"제공된 완성된 책 표지를 기준으로 기존 판매 지침을 수정하고, 수정된 지침을 중국어로 제출해 주십시오.",1,packages/core/src/pipeline/short-cover-description.ts:64,,
+899,템플릿,已保存 ⟦1⟧ 章候选正文，⟦2⟧ 章已满足篇幅与文本要求。,"1장은 후보 텍스트로 저장되었으며, 2장은 길이 및 내용 요건을 충족했습니다.",1,packages/core/src/pipeline/short-fiction-runner.ts:660,,
+900,템플릿,# 审稿暂不可用⟦1⟧⟦2⟧完整正文已经保留。⟦3⟧⟦4⟧## 原因⟦5⟧⟦6⟧⟦7⟧,# 검토 기능이 일시적으로 사용할 수 없습니다 ⟦1⟧⟦2⟧ 전체 텍스트가 저장되었습니다. ⟦3⟧⟦4⟧ ## 이유 ⟦5⟧⟦6⟧⟦7⟧,1,packages/core/src/pipeline/short-fiction-runner.ts:799,,
+901,문자열,本次包装要求：,본 제품에 대한 포장 요건은 다음과 같습니다.,1,packages/core/src/pipeline/short-fiction-runner.ts:833,,
+902,템플릿,# 包装阶段需要重试⟦1⟧⟦2⟧完整正文已经保留。简介与封面包装失败不会再把正文标成失败。⟦3⟧⟦4⟧## 原因⟦5⟧⟦6⟧⟦7⟧,# 패키징 단계를 다시 시도해야 합니다 ⟦1⟧⟦2⟧ 전체 텍스트는 보존되었습니다. 서론 및 표지 패키징 단계에서 오류가 발생하더라도 본문은 실패로 표시되지 않습니다. ⟦3⟧⟦4⟧## 이유 ⟦5⟧⟦6⟧⟦7⟧,1,packages/core/src/pipeline/short-fiction-runner.ts:994,,
+903,문자열,证据：,증거:,1,packages/core/src/pipeline/short-fiction-runner.ts:1547,,
+904,문자열,来源：,원천:,1,packages/core/src/pipeline/short-fiction-runner.ts:1551,,
+905,문자열,没有有证据的审稿观察。,증거 기반 동료 평가 관찰은 없습니다.,1,packages/core/src/pipeline/short-fiction-runner.ts:1555,,
+906,문자열,# 销售包装审查,# 판매 포장 검토,1,packages/core/src/pipeline/short-fiction-runner.ts:1557,,
+907,문자열,# 成稿审查,# 초안 검토,1,packages/core/src/pipeline/short-fiction-runner.ts:1557,,
+908,문자열,## 审稿观察,## 동료 평가 의견,1,packages/core/src/pipeline/short-fiction-runner.ts:1561,,
+909,문자열,renderingMethod 是绘图方法。作者指定的字样和 storyReference 中对应物件的原文决定道具上能读到的内容，visualBrief 与 drawingDirection 提供构图提案；发生分歧时以作者指定及该物件的原文为准。,"`renderingMethod`는 그리기 방식을 나타냅니다. 작성자가 지정한 텍스트와 `storyReference`에 있는 해당 객체의 원문 텍스트가 소품에 표시될 내용을 결정합니다. `visualBrief`와 `drawingDirection`은 구성에 대한 제안을 제공하며, 불일치가 있는 경우 작성자의 지정과 객체의 원문 텍스트가 우선합니다.",1,packages/core/src/pipeline/short-fiction-runner.ts:2362,,
+910,문자열,按 visualBrief 指定的瞬间或分镜绘制。原句可能叙述连续发生的事，每个人、每件物品只呈现其在所选时刻所处的位置和状态。前后的变化是理解画面的依据。画面里出现照片或其他记录时，其中的人物身份、关系和物件位置以所引原句为准。,"비주얼브리프에 명시된 순간 또는 스토리보드에 따라 그림을 그리세요. 원문은 연속적으로 발생하는 사건을 묘사할 수 있으며, 각 인물과 사물은 선택된 순간의 위치와 상태로만 표현됩니다. 그림을 이해하는 데 있어 그 순간 이전과 이후의 변화가 핵심입니다. 사진이나 기타 기록물이 그림에 나타나는 경우, 인물의 신원, 관계, 사물의 위치는 인용된 원문을 기준으로 합니다.",1,packages/core/src/pipeline/short-fiction-runner.ts:2365,,
+911,문자열,printedTitle 非空时，将其原样、清晰地排入本张图；为空时不呈现主标题。这是最终图片，本次完成要求的排字。画出关键动作时，手势和道具归属必须与故事中的行为人一致；人物出示证据，不等于人物亲自做了证据记录的事。按完整 visualBrief 绘制画风、人物服饰、道具和版式。drawingDirection 在作者要求范围内补充构图，保留作者未要求更改的细节。visualBrief 只决定画面，其中的禁字或后续排版建议不能覆盖 printedTitle。authorRequest 是作者实际要求，本身不是要印出的文案；其他文字只有在其中明确要求印出时才可添加。storyReference 中的正文节选约束实际画出的故事事实，包括人物、物件和它们之间的关系。不要把简介、卖点、评价或字段标签排到图上。,"`printedTitle` 필드가 비어 있지 않으면 이 이미지에 제목이 명확하고 정확하게 표시됩니다. 비어 있으면 메인 제목은 표시되지 않습니다. 이 이미지는 최종 이미지이며, 이 프로젝트에 필요한 텍스트 레이아웃입니다. 주요 동작을 그릴 때 제스처와 소품은 이야기 속 등장인물과 일관성이 있어야 합니다. 증거를 제시하는 등장인물과 증거를 직접 기록하는 등장인물은 다릅니다. 스타일, 등장인물의 의상, 소품 및 레이아웃은 전체 `visualBrief`에 따라 그리십시오. `drawingDirection`은 저자의 요구 사항 내에서 구성을 보완하며, 저자가 요청하지 않은 세부 사항은 유지합니다. `visualBrief`는 이미지만 결정하며, 그 안에 있는 금지어나 이후의 레이아웃 제안은 `printedTitle`을 덮어쓸 수 없습니다. `authorRequest`는 저자의 실제 요청 사항이며 인쇄될 텍스트가 아닙니다. 다른 텍스트는 `authorRequest` 내에서 명시적으로 인쇄를 요청한 경우에만 추가할 수 있습니다. `storyReference`의 발췌문은 등장인물, 사물 및 그 관계를 포함하여 실제로 그려야 할 이야기의 사실을 제한합니다. 이미지에 요약, 판매 포인트, 리뷰 또는 필드 레이블을 넣지 마십시오.",1,packages/core/src/pipeline/short-fiction-runner.ts:2368,,
+912,문자열,从给定开场正文和世界契约中提取已经成立的权威世界状态。,주어진 도입 텍스트와 세계 계약에서 확립된 권위 있는 세계 상태를 추출하십시오.,1,packages/core/src/play/play-agents.ts:335,,
+913,문자열,不要改写开场，也不要添加正文没有的事实。必须建立 actor_player，以及让开场可玩的具体人物、地点、物件、线索和关系。,"오프닝 부분을 수정하거나 본문에 없는 내용을 추가하지 마십시오. 오프닝을 플레이 가능하게 만드는 구체적인 캐릭터, 장소, 사물, 단서 및 관계와 함께 actor_player를 생성해야 합니다.",1,packages/core/src/play/play-agents.ts:336,,
+914,문자열,使用稳定可读的 id。物理位置使用实体指向地点/容器且 value.role=placement；实际持有使用持有人指向物件且 value.role=holding。知道的信息属于 observed，不是 holding。,안정적이고 읽기 쉬운 ID를 사용하십시오. 물리적 위치는 엔티티를 사용하여 위치/컨테이너를 가리키고 value.role=placement 값을 사용합니다. 실제 보유는 홀더를 사용하여 객체를 가리키고 value.role=holding 값을 사용합니다. 알려진 정보는 보유가 아닌 관찰 대상에 속합니다.,1,packages/core/src/play/play-agents.ts:337,,
+915,문자열,只提交开场 mutation；eventId、turn、actionKind 由宿主负责。,"최초 변경 사항만 제출하세요. eventId, turn, actionKind는 호스트의 책임입니다.",1,packages/core/src/play/play-agents.ts:338,,
+916,문자열,世界契约：,세계 계약:,2,packages/core/src/play/play-agents.ts:357 packages/core/src/play/play-agents.ts:415,,
+917,문자열,开场正文：,시작 텍스트:,1,packages/core/src/play/play-agents.ts:358,,
+918,문자열,开场选择：,시작 옵션:,1,packages/core/src/play/play-agents.ts:360,,
+919,문자열,当前上下文：,현재 상황:,1,packages/core/src/play/play-agents.ts:362,,
+920,문자열,开放世界不提供 suggestedActions，必须提交空数组。,오픈 월드에서는 suggestedActions가 제공되지 않으므로 빈 배열을 제출해야 합니다.,1,packages/core/src/play/play-agents.ts:373,,
+921,문자열,只在真实抉择点提供少量、基于当前场景的 suggestedActions。,실제 의사 결정 시점에서는 현재 시나리오를 기반으로 한 소수의 제안 조치만 제공됩니다.,1,packages/core/src/play/play-agents.ts:374,,
+922,문자열,应用已激活的开放世界 Skill，完成一个前后一致的互动叙事回合。,활성화된 오픈 월드 스킬을 활용하여 일관성 있는 상호작용형 스토리 라운드를 완료하세요.,1,packages/core/src/play/play-agents.ts:388,,
+923,문자열,按玩家原话确认行动，登记发生变化的世界事实，在最终场景中选择对应回执。正文与状态变化须描述同一组事实。,"플레이어의 원래 대사에 따라 행동을 확인하고, 변화된 세계 상황을 기록한 후, 마지막 장면에서 해당 반응을 선택하세요. 본문과 상황 변화는 동일한 사실들을 설명해야 합니다.",1,packages/core/src/play/play-agents.ts:389,,
+924,문자열,当前有效关系和状态槽优先于开场前提及较早的实体描述。写对白和选项前核对实际持有人、位置和已完成事项；不能因为开场曾要求归还或付款，就把已完成交接或付款重新当作待办。再次转移必须有新的实际动作支持。本回合让实体描述中的可变事实过时时，同时更新该实体描述。,"현재 활성화된 관계 및 상태 슬롯은 라운드 시작 시 언급된 이전 엔티티 설명보다 우선합니다. 대화 및 옵션을 작성하기 전에 실제 소유자, 위치 및 완료된 작업을 확인하십시오. 라운드 시작 시 반환 또는 지불이 요청되었다는 이유만으로 완료된 인수인계 또는 지불을 보류 중인 작업으로 재분류하지 마십시오. 후속 전송은 새로운 작업으로 뒷받침되어야 합니다. 이번 라운드에서 엔티티 설명의 변수 정보가 더 이상 유효하지 않게 되면 해당 엔티티 설명을 동시에 업데이트하십시오.",1,packages/core/src/play/play-agents.ts:390,,
+925,문자열,复用名册精确 id，玩家 id 永远是 actor_player。sceneText 中新增的具体具名人物、地点、物件、线索、证据、组织或关系，必须已经存在于 mutation 或给定上下文。,"명단에서 정확한 ID를 재사용하세요. 플레이어 ID는 항상 actor_player입니다. sceneText에 새로 추가된 이름이 지정된 캐릭터, 장소, 사물, 단서, 증거, 조직 또는 관계는 해당 뮤테이션 또는 주어진 컨텍스트에 이미 존재해야 합니다.",1,packages/core/src/play/play-agents.ts:391,,
+926,문자열,物理位置使用实体指向地点/容器且 value.role=placement；实际持有使用持有人指向物件且 value.role=holding。持有的目标若是 evidence、clue、claim、proof_chain，还必须设置 value.physical=true。知道的信息属于 observed，不是 holding。只有世界契约允许时才使用 stateSlots。,"물리적 위치는 엔티티를 사용하여 위치/컨테이너를 가리키고 `value.role=placement`로 설정합니다. 실제 보유는 보유자를 사용하여 객체를 가리키고 `value.role=holding`로 설정합니다. 보유된 객체가 증거, 단서, 주장 또는 증명 사슬인 경우 `value.physical=true`도 설정해야 합니다. 알려진 정보는 관찰된 것으로 간주되며 보유된 것으로 간주되지 않습니다. `stateSlots`는 월드 계약에서 허용된 경우에만 사용됩니다.",1,packages/core/src/play/play-agents.ts:392,,
+927,문자열,只有 evidence、clue、claim、proof_chain 实体可以进入 evidenceTransitions；需要证据生命周期的实物必须使用证据类实体类型，不能同时标成普通 item。,"evidence, clue, claim, proof_chain이라는 이름을 가진 엔티티만 evidenceTransitions에 진입할 수 있습니다. evidence 라이프사이클이 필요한 물리적 객체는 evidence-type 엔티티 유형을 사용해야 하며, 동시에 일반 항목으로 분류될 수 없습니다.",1,packages/core/src/play/play-agents.ts:393,,
+928,문자열,在 timeAdvance 中记录经过时长、结束时间锚、理由和同期世界变化。动作无法执行时设置 blocked，并写出符合当前状态的结果。,"시간 경과(timeAdvance)에 경과 시간, 종료 기준 시간, 이유 및 동시 세계 변경 사항을 기록합니다. 작업을 실행할 수 없는 경우 해당 작업을 차단됨으로 설정하고 현재 상태와 일치하는 결과를 기록합니다.",1,packages/core/src/play/play-agents.ts:394,,
+929,문자열,宿主原子提交整个结果，并负责事件元数据。,호스트 아톰은 전체 결과를 제출하고 이벤트 메타데이터를 담당합니다.,1,packages/core/src/play/play-agents.ts:396,,
+930,문자열,本回合前的权威上下文：,이번 라운드 이전의 권위 있는 맥락:,1,packages/core/src/play/play-agents.ts:416,,
+931,문자열,玩家原话：,플레이어의 원래 발언:,1,packages/core/src/play/play-agents.ts:419,,
+932,문자열,重写约束：,제약 조건을 재정의합니다.,1,packages/core/src/play/play-agents.ts:421,,
+933,템플릿,世界设定：⟦1⟧,세계 설정: ⟦1⟧,1,packages/core/src/play/play-image.ts:47,,
+934,템플릿,开场前提（不代表当前持有关系或任务进度）：⟦1⟧,필수 조건 (현재 보유 관계 또는 작업 진행 상황을 나타내지 않음): ⟦1⟧,1,packages/core/src/play/play-image.ts:53,,
+935,템플릿,世界契约：⟦1⟧,세계 계약: ⟦1⟧,1,packages/core/src/play/play-image.ts:54,,
+936,템플릿,视觉契约：⟦1⟧,시각적 계약: ⟦1⟧,1,packages/core/src/play/play-image.ts:55,,
+937,템플릿,当前时刻（优先于实体描述中的旧时间和历史动作）：⟦1⟧,현재 시점(엔티티 설명에서 과거 시점 및 역사적 행위를 우선시함): ⟦1⟧,1,packages/core/src/play/play-image.ts:56,,
+938,템플릿,人物与物件资料：外观和颜色参考实体描述；描述可能保留开场动作。当前持有人只按 currentHoldings 和有效关系判断，不按较早描述或开场任务恢复物品。已归还且留在另一地点的物件，不画回玩家手上。只描绘当前场景出现者。⟦1⟧⟦2⟧,"캐릭터 및 아이템 정보: 외형과 색상은 엔티티 설명을 참조하며, 설명에는 시작 애니메이션이 포함될 수 있습니다. 현재 소지자는 currentHoldings와 유효한 관계에 의해서만 결정되며, 이전 설명이나 시작 퀘스트 중 아이템 복원에는 영향을 받지 않습니다. 반환되어 다른 위치에 남겨진 아이템은 플레이어에게 다시 표시되지 않습니다. 현재 장면에 나타나는 아이템만 표시됩니다. ⟦1⟧⟦2⟧",1,packages/core/src/play/play-image.ts:57,,
+939,템플릿,对象类型：⟦1⟧,객체 유형: ⟦1⟧,1,packages/core/src/play/play-image.ts:87,,
+940,템플릿,对象：⟦1⟧,목표: ⟦1⟧,1,packages/core/src/play/play-image.ts:88,,
+941,템플릿,细节：⟦1⟧,세부 정보: ⟦1⟧,1,packages/core/src/play/play-image.ts:89,,
+942,문자열,当前场景：,현재 상황:,1,packages/core/src/play/play-image.ts:98,,
+943,문자열,证据状态,증거 상태,1,packages/core/src/play/play-reducer.ts:197,,
+944,문자열,播种第一幕已成立的开场状态。,"첫 번째 씨 뿌리기 행위가 확립되었고, 이는 이야기의 시작을 알립니다.",1,packages/core/src/play/play-runner.ts:159,,
+945,문자열,开场没有生成可用的玩家与世界图谱，请重试创建互动世界。,처음에 사용 가능한 플레이어와 세계 지도가 생성되지 않았습니다. 상호 작용 가능한 세계를 다시 생성해 보세요.,1,packages/core/src/play/play-runner.ts:186,,
+946,문자열,这是在重写上一回合，不是推进新的下一回合。,"이것은 이전 라운드를 다시 작성하는 것이지, 다음 라운드로 진출하는 것이 아닙니다.",1,packages/core/src/play/play-runner.ts:543,,
+947,템플릿,原玩家动作：⟦1⟧,원래 플레이어 동작: ⟦1⟧,1,packages/core/src/play/play-runner.ts:544,,
+948,템플릿,用户替换说明：⟦1⟧,사용자 교체 지침: ⟦1⟧,1,packages/core/src/play/play-runner.ts:545,,
+949,문자열,除非替换说明明确改变动作，否则保持同一个玩家动作。,"교체 지침에서 동작을 명시적으로 변경하지 않는 한, 동일한 플레이어 동작이 유지됩니다.",1,packages/core/src/play/play-runner.ts:546,,
+950,문자열,当前状态摘要是权威，尤其是 Time/时间段：不得倒退时间，不得另写经过时长，也不得写另一个钟点。,"현재 상태 요약이 가장 중요하며, 특히 시간/기간 부분이 그렇습니다. 과거로 돌아가거나, 다른 경과 시간을 입력하거나, 다른 시간을 입력해서는 안 됩니다.",1,packages/core/src/play/play-runner.ts:547,,
+951,문자열,不要加入玩家没有做的新动作。可以换表达、感官细节、压迫和侧重点，但必须留在同一份已应用状态里。,"플레이어가 이미 수행하지 않은 새로운 동작을 추가하지 마십시오. 표정, 감각적 세부 사항, 압력 및 강조는 변경할 수 있지만 적용된 상태는 그대로 유지해야 합니다.",1,packages/core/src/play/play-runner.ts:548,,
+952,문자열,具体新事实、人物、物件、地点或线索必须已经出现在已应用变化或当前状态摘要中。,"구체적인 새로운 사실, 인물, 사물, 장소 또는 단서는 적용된 변경 사항이나 현재 상태 요약에 이미 포함되어 있어야 합니다.",1,packages/core/src/play/play-runner.ts:549,,
+953,문자열,开场前提（已完成目标和已变化事实以当前状态为准）,전제 조건 (달성된 목표 및 변경된 사실은 현재 상태를 기준으로 합니다),1,packages/core/src/play/play-runner.ts:561,,
+954,문자열,世界契约（高优先级，先于题材惯例）,"세계 계약 (최우선순위, 주제별 컨벤션보다 앞선다)",1,packages/core/src/play/play-runner.ts:564,,
+955,문자열,视觉契约（保持场景和配图一致）,시각적 계약 (장면과 이미지를 일관성 있게 유지),1,packages/core/src/play/play-runner.ts:567,,
+956,문자열,状态,상태,1,packages/core/src/play/play-runner.ts:596,,
+957,문자열,描述最后更新,설명 최종 업데이트,1,packages/core/src/play/play-runner.ts:599,,
+958,문자열,按已激活的短篇写作 Skill 和用户材料生成完整短篇方案，通过方案工具提交。,활성화된 단편 소설 작성 능력과 사용자 자료를 바탕으로 완성된 단편 소설 기획안을 작성하여 기획 도구를 통해 제출하세요.,1,packages/core/src/prompts/short-fiction.ts:39,,
+959,문자열,## 创作方向,## 크리에이티브 디렉션,4,packages/core/src/prompts/short-fiction.ts:45 packages/core/src/prompts/short-fiction.ts:76 packages/core/src/prompts/short-fiction.ts:92 외 1,,
+960,템플릿,已确定书名：⟦1⟧。书名保持原样。,책 제목이 확정되었습니다: ⟦1⟧. 제목은 변경되지 않습니다.,2,packages/core/src/prompts/short-fiction.ts:47 packages/core/src/prompts/short-fiction.ts:72,,
+961,템플릿,⟦1⟧ 章；每章约 ⟦2⟧ 字。,⟦1⟧ 챕터; 각 챕터는 약 ⟦2⟧ 단어로 구성됩니다.,1,packages/core/src/prompts/short-fiction.ts:52,,
+962,문자열,## 参考材料（来源数据）,## 참고 자료 (원본 데이터),1,packages/core/src/prompts/short-fiction.ts:53,,
+963,문자열,## 参考使用要求,## 참조 사용 요구 사항,1,packages/core/src/prompts/short-fiction.ts:55,,
+964,문자열,按已激活的短篇写作 Skill 和完整方案写本批指定章节，通过初稿工具提交完整章节。,"활성화된 단편 소설 작성 스킬과 완성된 계획을 활용하여 이번 과제에 지정된 챕터를 작성하고, 초안 작성 도구를 통해 완성된 챕터를 제출하세요.",1,packages/core/src/prompts/short-fiction.ts:61,,
+965,템플릿,只写第 ⟦1⟧ 章；全篇 ⟦2⟧ 章，每章约 ⟦3⟧ 字。,"1장만 작성되었고, 책 전체는 2장으로 구성되어 있으며, 각 장은 약 3개의 단어로 이루어져 있습니다.",1,packages/core/src/prompts/short-fiction.ts:71,,
+966,템플릿,每章正文最多 ⟦1⟧ 个非空白字符（含标点）。,각 장의 본문에는 공백이 아닌 문자(구두점 포함)를 최대 1개까지만 포함할 수 있습니다.,1,packages/core/src/prompts/short-fiction.ts:73,,
+967,템플릿,每章正文至少 ⟦1⟧ 个非空白字符（含标点）。,각 장의 본문에는 최소 1개 이상의 공백 이외의 문자(구두점 포함)가 포함되어야 합니다.,1,packages/core/src/prompts/short-fiction.ts:74,,
+968,문자열,## 故事方案,## 스토리 계획,1,packages/core/src/prompts/short-fiction.ts:79,,
+969,문자열,## 已落盘前文章节,## 이미 게시된 사전 시장 분석 기사,1,packages/core/src/prompts/short-fiction.ts:81,,
+970,문자열,按已激活的短篇写作 Skill 审查已落盘成稿。每项观察指定 sourceId 和该编号来源内一小段连续的 startLine/endLine（含首尾行），系统按行号截取原文。区分大纲差异与正文内部矛盾。通过审稿工具提交有证据的观察和简短总结；observations 为空是合法结果。,완성된 원고를 활성화된 간략한 작성 기능을 사용하여 검토하세요. 각 의견에는 sourceId와 해당 원고의 짧고 연속적인 startLine/endLine(첫 줄과 마지막 줄 포함)이 할당됩니다. 시스템은 줄 번호를 기준으로 원문을 추출합니다. 개요의 불일치와 본문 내의 모순을 구분하세요. 근거에 기반한 의견과 간략한 요약을 검토 도구를 통해 제출하세요. 의견 입력란을 비워두어도 유효합니다.,1,packages/core/src/prompts/short-fiction.ts:87,,
+971,문자열,以下为作品绑定的原始样本及拆稿。对照实际段落判断写法；样本事实不是新故事事实。关于样本的判断须引用此来源，缺少的依据如实留白。,"다음은 원본 샘플 및 분석 내용입니다. 실제 문단과 비교하여 문체를 파악하십시오. 샘플에 제시된 내용은 새로운 기사 내용이 아닙니다. 샘플에 대한 평가를 내릴 때는 반드시 이 출처를 명시해야 하며, 누락된 근거는 공란으로 남겨두십시오.",1,packages/core/src/prompts/short-fiction.ts:94,,
+972,문자열,## 审查重点,## 리뷰 초점,1,packages/core/src/prompts/short-fiction.ts:95,,
+973,문자열,## 作者对本次正文修订的原始要求,## 본문 수정에 대한 저자의 원래 요구 사항,1,packages/core/src/prompts/short-fiction.ts:96,,
+974,문자열,按审查重点定位场面。只有作者明确指定的做法才是交付条件，其他写法按是否实现作者要求的效果判断。,"검토의 초점에 맞춰 장면을 배치하십시오. 저자가 명시적으로 지정한 방법만 전달 조건으로 간주하며, 다른 글쓰기 스타일은 저자가 요구하는 효과를 달성하는지 여부를 기준으로 평가합니다.",1,packages/core/src/prompts/short-fiction.ts:98,,
+975,문자열,## 成稿约束,## 최종 초안 제약 조건,1,packages/core/src/prompts/short-fiction.ts:99,,
+976,문자열,## 已核验的修订对照,## 검증된 수정 버전 비교,1,packages/core/src/prompts/short-fiction.ts:102,,
+977,문자열,按请求范围核验这些已确认的变化。baseline 来源提供发生变化章节的旧文；标为未变的章节已经过全文比较，不要因未重复提供旧文而推断其发生变化。判断越界改动时同时引用旧版与当前来源。,요청된 범위 내에서 확인된 변경 사항을 검증하십시오. 기준 소스는 변경된 섹션의 이전 버전을 제공합니다. 변경되지 않은 것으로 표시된 섹션은 이미 전체 텍스트 비교를 거쳤으므로 이전 버전이 다시 제공되지 않았다는 이유만으로 변경되었다고 추정하지 마십시오. 범위를 벗어난 변경 사항을 판단할 때는 이전 소스와 현재 소스를 모두 인용하십시오.,1,packages/core/src/prompts/short-fiction.ts:104,,
+978,문자열,## 宿主核验的成稿计量,## 호스트에서 검증한 원고 측정,1,packages/core/src/prompts/short-fiction.ts:105,,
+979,문자열,篇幅判断采用以上实测值。以下编号来源包含所提供的完整正文；编号用于引用，不表示节选。,"길이는 위에서 측정한 값을 사용하여 결정되었습니다. 다음 번호 매기기는 제공된 전체 텍스트를 포함하며, 인용 목적으로만 사용되며 발췌 부분을 나타내는 것은 아닙니다.",1,packages/core/src/prompts/short-fiction.ts:107,,
+980,문자열,## 待审正文,## 본문 검토 중,1,packages/core/src/prompts/short-fiction.ts:108,,
+981,문자열,按已激活的短篇写作 Skill 包装已落盘正文，保留实际标题与剧情，通过包装工具提交。,"이미 다운로드한 텍스트를 활성화된 단편 소설 작성 스킬을 사용하여 패키징하고, 원래 제목과 줄거리는 그대로 유지한 다음, 패키징 도구를 통해 제출하세요.",1,packages/core/src/prompts/short-fiction.ts:115,,
+982,문자열,## 已落盘正文,## 거래 세션 본문,1,packages/core/src/prompts/short-fiction.ts:121,,
+983,문자열,## 当前标题,## 현재 제목,1,packages/core/src/prompts/short-fiction.ts:122,,
+984,문자열,# 作者意图⟦1⟧⟦2⟧（在这里描述这本书的长期创作方向。）⟦3⟧,# 저자의 의도 ⟦1⟧⟦2⟧ (이 책의 장기적인 창작 방향을 설명합니다.) ⟦3⟧,1,packages/core/src/state/manager.ts:61,,
+985,문자열,# 当前聚焦⟦1⟧⟦2⟧## 当前重点⟦3⟧⟦4⟧（描述接下来 1-3 章最需要优先推进的内容。）⟦5⟧,# 현재 중점 사항 ⟦1⟧⟦2⟧ ## 현재 우선순위 ⟦3⟧⟦4⟧ (다음 1~3개 챕터에서 가장 우선적으로 다뤄야 할 내용을 설명하세요.) ⟦5⟧,1,packages/core/src/state/manager.ts:67,,
+986,문자열,# 章节摘要,# 장별 요약,1,packages/core/src/state/state-projections.ts:49,,
+987,문자열,| 章节 | 标题 | 出场人物 | 关键事件 | 状态变化 | 伏笔动态 | 情绪基调 | 章节类型 |,| 장 | 제목 | 등장인물 | 주요 사건 | 상태 변화 | 복선 | 감정적 분위기 | 장 유형 |,1,packages/core/src/state/state-projections.ts:56,,
+988,문자열,当前章节,현재 챕터,1,packages/core/src/state/state-projections.ts:83,,
+989,문자열,| 主体 | 关系 / 属性 | 当前事实 | 生效章节 | 来源章节 |,| 주제 | 관계/속성 | 최신 정보 | 효과적인 장 | 출처 장 |,1,packages/core/src/state/state-projections.ts:90,,
+990,템플릿,# 第⟦1⟧章 ⟦2⟧,# 1장 2장,1,packages/core/src/utils/chapter-document.ts:5,,
+991,정규식,"/^#{0,6}\s*(?:第([零〇○Ｏ０一二三四五六七八九十百千万\d]+)(章|回)(?:[:：]|\s+)?\s*(.*)|Chapter\s+(\d+|[IVXLCDM]+)[.:]?\s*(.*))$/i","/^#{0,6}\s*(?:第([零〇○Ｏ0一一34五六七八九十百千万\d]+)(章|回)(?:[::]|\ s+)?\s*(.*)|챕터\s+(\d+|[IVXLCDM]+)[.:]?\s*(.*))$/i",1,packages/core/src/utils/chapter-splitter.ts:6,정규식 — 비우면 그대로 둔다. 이 정규식이 읽는 문자열을 번역하면 함께 고쳐야 한다,
+992,문자열,零,영,1,packages/core/src/utils/chapter-splitter.ts:20,,
+993,문자열,一,하나,1,packages/core/src/utils/chapter-splitter.ts:20,,
+994,문자열,二,둘,1,packages/core/src/utils/chapter-splitter.ts:20,,
+995,문자열,三,삼,1,packages/core/src/utils/chapter-splitter.ts:20,,
+996,문자열,四,넷,1,packages/core/src/utils/chapter-splitter.ts:20,,
+997,문자열,五,다섯,1,packages/core/src/utils/chapter-splitter.ts:20,,
+998,문자열,六,육,1,packages/core/src/utils/chapter-splitter.ts:20,,
+999,문자열,七,일곱,1,packages/core/src/utils/chapter-splitter.ts:20,,
+1000,문자열,八,여덟,1,packages/core/src/utils/chapter-splitter.ts:20,,
+1001,문자열,九,아홉,1,packages/core/src/utils/chapter-splitter.ts:20,,
+1002,문자열,十,열,1,packages/core/src/utils/chapter-splitter.ts:21,,
+1003,문자열,百,백,1,packages/core/src/utils/chapter-splitter.ts:21,,
+1004,문자열,千,천,1,packages/core/src/utils/chapter-splitter.ts:21,,
+1005,문자열,万,만,1,packages/core/src/utils/chapter-splitter.ts:21,,
+1006,정규식,/第[零一二三四五六七八九十百千万\d]+回/,/[01234567890 ... 반환,1,packages/core/src/utils/chapter-splitter.ts:105,정규식 — 비우면 그대로 둔다. 이 정규식이 읽는 문자열을 번역하면 함께 고쳐야 한다,
+1007,템플릿,第⟦1⟧回,1화,1,packages/core/src/utils/chapter-splitter.ts:106,,
+1008,템플릿,模型 ⟦1⟧ 不属于 ⟦2⟧ 服务，请切换服务或选择该服务下的模型。,모델 ⟦1⟧은 서비스 ⟦2⟧에 속하지 않습니다. 서비스를 변경하시거나 이 서비스에서 제공되는 모델을 선택해 주세요.,1,packages/core/src/utils/effective-llm-config.ts:426,,
+1009,문자열,Studio 运行时不会使用 env 中的 INKOS_LLM_* 配置；请在服务配置页保存 Studio 配置。,Studio는 런타임 중에 환경 변수에 있는 INKOS_LLM_* 구성을 사용하지 않습니다. 서비스 구성 페이지에서 Studio 구성을 저장하십시오.,1,packages/core/src/utils/effective-llm-config.ts:475,,
+1010,문자열,已选伏笔证据,선택된 복선 증거,1,packages/core/src/utils/governed-context.ts:48,,
+1011,문자열,已选章节摘要证据,선택된 장 요약 증거,1,packages/core/src/utils/governed-context.ts:54,,
+1012,문자열,已选卷级摘要证据,선택된 볼륨 수준 요약 증거,1,packages/core/src/utils/governed-context.ts:60,,
+1013,문자열,近期标题历史,최근 타이틀 이력,1,packages/core/src/utils/governed-context.ts:66,,
+1014,문자열,近期情绪/章节类型轨迹,최근 감정/챕터 유형 변화 추이,1,packages/core/src/utils/governed-context.ts:72,,
+1015,문자열,正典约束证据,캐논 구속력 있는 증거,1,packages/core/src/utils/governed-context.ts:78,,
+1016,템플릿,⟦1⟧字,⟦1⟧ 문자,1,packages/core/src/utils/length-metrics.ts:39,,
+1017,문자열,目标,목표,1,packages/core/src/utils/narrative-control.ts:17,,
+1018,문자열,关联线索,관련 단서,1,packages/core/src/utils/narrative-control.ts:21,,
+1019,문자열,上下文,문맥,1,packages/core/src/utils/narrative-control.ts:43,,
+1020,문자열,原因,이유,1,packages/core/src/utils/narrative-control.ts:44,,
+1021,문자열,细节,세부 사항,1,packages/core/src/utils/narrative-control.ts:45,,
+1022,문자열,主要角色 / Major characters,주요 등장인물,1,packages/core/src/utils/outline-paths.ts:119,,
+1023,문자열,次要角色 / Minor characters,조연 캐릭터,1,packages/core/src/utils/outline-paths.ts:120,,
+1005,문자열,万,만,1,packages/core/src/utils/chapter-splitter.ts:21,,
+1006,정규식,/第[零一二三四五六七八九十百千万\d]+回/,,1,,정규식 — 비우면 그대로 둔다. 이 정규식이 읽는 문자열을 번역하면 함께 고쳐야 한다,
+1007,템플릿,第⟦1⟧回,1화,1,packages/core/src/utils/chapter-splitter.ts:106,,
+1008,템플릿,模型 ⟦1⟧ 不属于 ⟦2⟧ 服务，请切换服务或选择该服务下的模型。,모델 ⟦1⟧은 서비스 ⟦2⟧에 속하지 않습니다. 서비스를 변경하시거나 이 서비스에서 제공되는 모델을 선택해 주세요.,1,packages/core/src/utils/effective-llm-config.ts:426,,
+1009,문자열,Studio 运行时不会使用 env 中的 INKOS_LLM_* 配置；请在服务配置页保存 Studio 配置。,Studio는 런타임 중에 환경 변수에 있는 INKOS_LLM_* 구성을 사용하지 않습니다. 서비스 구성 페이지에서 Studio 구성을 저장하십시오.,1,packages/core/src/utils/effective-llm-config.ts:475,,
+1010,문자열,已选伏笔证据,선택된 복선 증거,1,packages/core/src/utils/governed-context.ts:48,,
+1011,문자열,已选章节摘要证据,선택된 장 요약 증거,1,packages/core/src/utils/governed-context.ts:54,,
+1012,문자열,已选卷级摘要证据,선택된 볼륨 수준 요약 증거,1,packages/core/src/utils/governed-context.ts:60,,
+1013,문자열,近期标题历史,최근 타이틀 이력,1,packages/core/src/utils/governed-context.ts:66,,
+1014,문자열,近期情绪/章节类型轨迹,최근 감정/챕터 유형 변화 추이,1,packages/core/src/utils/governed-context.ts:72,,
+1015,문자열,正典约束证据,캐논 구속력 있는 증거,1,packages/core/src/utils/governed-context.ts:78,,
+1016,템플릿,⟦1⟧字,⟦1⟧ 문자,1,packages/core/src/utils/length-metrics.ts:39,,
+1017,문자열,目标,목표,1,packages/core/src/utils/narrative-control.ts:17,,
+1018,문자열,关联线索,관련 단서,1,packages/core/src/utils/narrative-control.ts:21,,
+1019,문자열,上下文,문맥,1,packages/core/src/utils/narrative-control.ts:43,,
+1020,문자열,原因,이유,1,packages/core/src/utils/narrative-control.ts:44,,
+1021,문자열,细节,세부 사항,1,packages/core/src/utils/narrative-control.ts:45,,
+1022,문자열,主要角色 / Major characters,주요 등장인물,1,packages/core/src/utils/outline-paths.ts:119,,
+1023,문자열,次要角色 / Minor characters,조연 캐릭터,1,packages/core/src/utils/outline-paths.ts:120,,

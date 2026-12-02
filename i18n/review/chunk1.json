@@ -1,0 +1,1752 @@
+[
+{
+"id": "1",
+"kind": "템플릿",
+"loc": "packages/cli/src/commands/agent.ts:23",
+"zh": "⟦1⟧⟦2⟧⟦3⟧补充信息：⟦4⟧",
+"ko": "⟦1⟧⟦2⟧⟦3⟧ 추가 정보: ⟦4⟧"
+},
+{
+"id": "3",
+"kind": "문자열",
+"loc": "packages/cli/src/commands/forecast.ts:23",
+"zh": "Divergence point to branch on, e.g. ⟦1⟧主角是否接受对手的合作提议⟦2⟧",
+"ko": "분기점 (예: ⟦1⟧주인공이 상대방의 협력 제안을 수락하는가?⟦2⟧)"
+},
+{
+"id": "4",
+"kind": "템플릿",
+"loc": "packages/cli/src/commands/import.ts:100",
+"zh": "正在读取「⟦1⟧」，准备导入到「⟦2⟧」。",
+"ko": "\"⟦1⟧\"을 읽고 \"⟦2⟧\"으로 가져오기를 준비합니다."
+},
+{
+"id": "5",
+"kind": "문자열",
+"loc": "packages/cli/src/commands/init.ts:27",
+"zh": "  inkos book create --title '我的小说' --genre xuanhuan --platform tomato",
+"ko": "inkos 책 제작 --제목 '내 소설' --장르 현환 --플랫폼 토마토"
+},
+{
+"id": "6",
+"kind": "문자열",
+"loc": "packages/cli/src/commands/short-fiction.ts:55",
+"zh": "Story direction, e.g. ⟦1⟧女频短篇 婚姻背叛 证据反杀⟦2⟧ or ⟦3⟧female-lead short: marriage betrayal, evidence payback⟦4⟧",
+"ko": "스토리 방향 예시: ⟦1⟧여성 주인공 단편 소설: 부부 배신, 증거를 통한 복수⟦2⟧ 또는 ⟦3⟧여성 주인공 단편 소설: 부부 배신, 증거를 통한 복수⟦4⟧"
+},
+{
+"id": "7",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:63",
+"zh": "创建书籍 \"⟦1⟧\"（⟦2⟧ / ⟦3⟧）...",
+"ko": "\"⟦1⟧\" (⟦2⟧ / ⟦3⟧) 책을 만드세요..."
+},
+{
+"id": "8",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:70",
+"zh": "已创建书籍：⟦1⟧",
+"ko": "생성된 책 수: ⟦1⟧"
+},
+{
+"id": "9",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:77",
+"zh": "  位置：works/⟦1⟧/source/",
+"ko": "위치: works/⟦1⟧/source/"
+},
+{
+"id": "10",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:84",
+"zh": "  故事圣经、大纲和书籍规则已生成。",
+"ko": "스토리 바이블, 개요 및 책 규칙이 완성되었습니다."
+},
+{
+"id": "11",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:91",
+"zh": "下一步：inkos write next ⟦1⟧",
+"ko": "다음 단계: inkos가 다음으로 쓰기 ⟦1⟧"
+},
+{
+"id": "12",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:103",
+"zh": "[⟦1⟧/⟦2⟧] 为「⟦3⟧」撰写章节...",
+"ko": "[⟦1⟧/⟦2⟧] \"⟦3⟧\"에 대한 챕터를 작성하세요..."
+},
+{
+"id": "13",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:115",
+"zh": "  第⟦1⟧章：⟦2⟧",
+"ko": "제⟦1⟧장: ⟦2⟧"
+},
+{
+"id": "14",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:119",
+"zh": "  字数：⟦1⟧",
+"ko": "글자 수: ⟦1⟧"
+},
+{
+"id": "15",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:123",
+"zh": "  审查观察：⟦1⟧",
+"ko": "검토 및 관찰: ⟦1⟧"
+},
+{
+"id": "16",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:130",
+"zh": "  问题：",
+"ko": "질문:"
+},
+{
+"id": "17",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:143",
+"zh": "完成。",
+"ko": "마치다."
+},
+{
+"id": "18",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:155",
+"zh": "自动写作「⟦1⟧」：从第⟦2⟧章连续写到第⟦3⟧章...",
+"ko": "자동 쓰기 \"⟦1⟧\": ⟦2⟧ 장에서 ⟦3⟧ 장으로 연속해서 쓰기..."
+},
+{
+"id": "19",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:167",
+"zh": "「⟦1⟧」已写到第⟦2⟧章（目标第⟦3⟧章），无需继续。",
+"ko": "\"⟦1⟧\"은 ⟦2⟧장까지 작성되었습니다(목표는 ⟦3⟧장입니다). 더 이상 진행할 필요가 없습니다."
+},
+{
+"id": "20",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:175",
+"zh": "写作",
+"ko": "글쓰기"
+},
+{
+"id": "21",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:176",
+"zh": "重写",
+"ko": "고쳐 쓰기"
+},
+{
+"id": "22",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:177",
+"zh": "修订",
+"ko": "개정"
+},
+{
+"id": "23",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:178",
+"zh": "审计",
+"ko": "심사"
+},
+{
+"id": "24",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:179",
+"zh": "自动连写",
+"ko": "자동 연속 쓰기"
+},
+{
+"id": "25",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:193",
+"zh": "✅ ⟦1⟧完成⟦2⟧",
+"ko": "✅ ⟦1⟧ 완료 ⟦2⟧"
+},
+{
+"id": "26",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:194",
+"zh": "❌ ⟦1⟧失败⟦2⟧",
+"ko": "❌ ⟦1⟧실패⟦2⟧"
+},
+{
+"id": "27",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:210",
+"zh": "本次完成 ⟦1⟧ 章（第⟦2⟧章到第⟦3⟧章）",
+"ko": "이번에 ⟦1⟧개 장 완료 (제⟦2⟧장 ~ 제⟦3⟧장)"
+},
+{
+"id": "28",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:216",
+"zh": "第⟦1⟧章 ⟦2⟧ | ⟦3⟧ | ⟦4⟧ 条观察",
+"ko": "제⟦1⟧장 ⟦2⟧ | ⟦3⟧ | 관찰 ⟦4⟧건"
+},
+{
+"id": "29",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:233",
+"zh": "第⟦1⟧章审查完成（⟦2⟧ 条观察）",
+"ko": "제⟦1⟧장 검토 완료 (관찰 ⟦2⟧건)"
+},
+{
+"id": "30",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:250",
+"zh": "第⟦1⟧章没有可执行修改",
+"ko": "제⟦1⟧장에 적용할 수정이 없다"
+},
+{
+"id": "31",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:256",
+"zh": "第⟦1⟧章已修订 | ⟦2⟧ | 复审观察 ⟦3⟧ 条",
+"ko": "제⟦1⟧장 수정 완료 | ⟦2⟧ | 재검토 관찰 ⟦3⟧건"
+},
+{
+"id": "32",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:264",
+"zh": "错误：⟦1⟧",
+"ko": "오류: ⟦1⟧"
+},
+{
+"id": "33",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:275",
+"zh": "发现 ⟦1⟧ 章，准备导入到「⟦2⟧」。",
+"ko": "⟦1⟧ 챕터를 찾았으며 \"⟦2⟧\"로 가져올 준비가 되었습니다."
+},
+{
+"id": "34",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:285",
+"zh": "从第 ⟦1⟧ 章继续导入。",
+"ko": "제⟦1⟧장부터 가져오기를 이어 간다."
+},
+{
+"id": "35",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:297",
+"zh": "导入完成：",
+"ko": "가져오기 완료:"
+},
+{
+"id": "36",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:301",
+"zh": "  已导入章节：⟦1⟧",
+"ko": "가져온 챕터: ⟦1⟧"
+},
+{
+"id": "37",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:305",
+"zh": "  总长度：⟦1⟧",
+"ko": "총 길이: ⟦1⟧"
+},
+{
+"id": "38",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:309",
+"zh": "  下一章编号：⟦1⟧",
+"ko": "다음 장 번호: ⟦1⟧"
+},
+{
+"id": "39",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:314",
+"zh": "运行 \"inkos write next ⟦1⟧\" 继续写作。",
+"ko": "계속 쓰려면 \"inkos write next ⟦1⟧\"를 실행하세요."
+},
+{
+"id": "40",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:326",
+"zh": "把 \"⟦1⟧\" 的正典导入到 \"⟦2⟧\"...",
+"ko": "\"⟦1⟧\"의 정규 버전을 \"⟦2⟧\"로 가져오기..."
+},
+{
+"id": "41",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:334",
+"zh": "正典已导入：story/parent_canon.md",
+"ko": "원작 파일이 불러와졌습니다: story/parent_canon.md"
+},
+{
+"id": "42",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:338",
+"zh": "Writer 和 auditor 会在番外模式下自动识别这个文件。",
+"ko": "Writer와 Auditor는 보너스 모드에서 이 파일을 자동으로 인식합니다."
+},
+{
+"id": "43",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:346",
+"zh": "⟦1⟧ 没有可用模型（可能需要 --api-key 和 --base-url）",
+"ko": "⟦1⟧ 사용 가능한 모델이 없습니다(--api-key 및 --base-url 옵션이 필요할 수 있습니다)."
+},
+{
+"id": "44",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:357",
+"zh": "⟦1⟧：⟦2⟧ 个模型",
+"ko": "⟦1⟧：⟦2⟧ 모델"
+},
+{
+"id": "45",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:364",
+"zh": "检查 API Key 是否正确、模型是否可用，以及账号余额或配额是否足够。",
+"ko": "API 키가 올바른지, 모델을 사용할 수 있는지, 계정 잔액 또는 할당량이 충분한지 확인하십시오."
+},
+{
+"id": "46",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:371",
+"zh": "当前已自动尝试 chat/responses 与流式开关组合；如果仍失败，问题更可能在模型名、baseUrl 路径或服务商兼容性本身。",
+"ko": "현재 채팅/응답 및 스트리밍 전환을 자동으로 조합하여 시도하고 있습니다. 그래도 문제가 해결되지 않으면 모델 이름, baseUrl 경로 또는 서비스 제공업체 호환성 문제일 가능성이 높습니다."
+},
+{
+"id": "47",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:378",
+"zh": "baseUrl 可能不正确，检查 INKOS_LLM_BASE_URL 是否包含完整路径（如 /v1）",
+"ko": "baseUrl이 올바르지 않을 수 있습니다. INKOS_LLM_BASE_URL에 전체 경로(예: /v1)가 포함되어 있는지 확인하십시오."
+},
+{
+"id": "48",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:385",
+"zh": "检查提供方文档，确认该接口要求 stream=true、stream=false，还是根本不支持 stream",
+"ko": "제공업체의 설명서를 확인하여 인터페이스에서 stream=true, stream=false 설정이 필요한지, 아니면 스트림 기능을 전혀 지원하지 않는지 확인하십시오."
+},
+{
+"id": "49",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:392",
+"zh": "检查模型名称是否正确（INKOS_LLM_MODEL）",
+"ko": "모델명(INKOS_LLM_MODEL)이 올바른지 확인하십시오."
+},
+{
+"id": "50",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:399",
+"zh": "API Key 无效，检查 INKOS_LLM_API_KEY",
+"ko": "API 키가 유효하지 않습니다. INKOS_LLM_API_KEY를 확인하십시오."
+},
+{
+"id": "51",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:407",
+"zh": "No fanfic canon found for this book. Create one with `inkos fanfic init`（该书没有同人正典文件，用 inkos fanfic init 创建同人书）",
+"ko": "이 책에 대한 팬픽 설정 파일이 없습니다. `inkos fanfic init` 명령어를 사용하여 생성하세요. (이 책에는 팬픽 설정 파일이 없습니다. 팬픽 책을 생성하려면 `inkos fanfic init` 명령어를 사용하세요.)"
+},
+{
+"id": "52",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:411",
+"zh": "No .txt or .md files found in ⟦1⟧（目录 ⟦2⟧ 中没有 .txt 或 .md 文件）",
+"ko": "No .txt or .md files found in ⟦1⟧ (폴더 ⟦2⟧에 .txt·.md 파일이 없다)"
+},
+{
+"id": "53",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:416",
+"zh": "已核对 ⟦1⟧ 章，index.json 字数无需修正。",
+"ko": "⟦1⟧개 장을 대조했다. index.json 글자 수는 고칠 필요가 없다."
+},
+{
+"id": "54",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:429",
+"zh": "  第⟦1⟧章 ⟦2⟧：⟦3⟧ → ⟦4⟧",
+"ko": "제⟦1⟧장 ⟦2⟧: ⟦3⟧ → ⟦4⟧"
+},
+{
+"id": "55",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:436",
+"zh": "已核对 ⟦1⟧ 章，修正了 ⟦2⟧ 章的 index.json 字数。",
+"ko": "⟦1⟧개 장을 대조해 ⟦2⟧개 장의 index.json 글자 수를 고쳤다."
+},
+{
+"id": "56",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:443",
+"zh": "警告：index.json 中的第 ⟦1⟧ 章找不到对应的章节文件，已跳过。",
+"ko": "경고: index.json 파일의 ⟦1⟧ 챕터를 찾을 수 없어 건너뛰었습니다."
+},
+{
+"id": "57",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:453",
+"zh": "将删除《⟦1⟧》(⟦2⟧) 的最新章：第⟦3⟧章 ⟦4⟧。",
+"ko": "\"⟦1⟧\"(⟦2⟧)의 최신 챕터인 ⟦3⟧ 챕터와 ⟦4⟧ 챕터가 삭제될 예정입니다."
+},
+{
+"id": "58",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:454",
+"zh": "章节文件会移入 chapters/.trash/，索引和故事状态回滚到第⟦1⟧章。确认删除？(y/N) ",
+"ko": "장 파일은 chapters/.trash/로 옮기고, 색인과 이야기 상태는 제⟦1⟧장으로 되돌린다. 삭제할까? (y/N)"
+},
+{
+"id": "59",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:462",
+"zh": "已取消。",
+"ko": "취소."
+},
+{
+"id": "60",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:473",
+"zh": "（章节文件已不存在，未移动）",
+"ko": "(해당 챕터 파일은 더 이상 존재하지 않으며 이동되지 않았습니다.)"
+},
+{
+"id": "61",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:475",
+"zh": "已删除第⟦1⟧章 ⟦2⟧：章节文件保留在 ⟦3⟧，索引和故事状态已回滚到第⟦4⟧章。",
+"ko": "제⟦1⟧장 ⟦2⟧을(를) 삭제했다: 장 파일은 ⟦3⟧에 남아 있고, 색인과 이야기 상태는 제⟦4⟧장으로 되돌렸다."
+},
+{
+"id": "62",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:482",
+"zh": "已备份 ⟦1⟧ → .inkos/backups/⟦2⟧/⟦3⟧/",
+"ko": "백업 ⟦1⟧ → .inkos/backups/⟦2⟧/⟦3⟧/"
+},
+{
+"id": "63",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:489",
+"zh": "⟦1⟧ 还没有备份。用 inkos book backup ⟦2⟧ 创建一份。",
+"ko": "⟦1⟧ 아직 백업이 없습니다. Inkos Book Backup을 사용하여 백업을 생성하세요. ⟦2⟧"
+},
+{
+"id": "64",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:500",
+"zh": "恢复前的状态已自动备份为 ⟦1⟧。",
+"ko": "복원 전 상태가 ⟦1⟧로 자동 백업되었습니다."
+},
+{
+"id": "65",
+"kind": "문자열",
+"loc": "packages/cli/src/localization.ts:504",
+"zh": "书目录当时不存在，未创建恢复前备份。",
+"ko": "도서 목록은 당시에는 존재하지 않았으며 복원 작업 이전에 만들어지지도 않았습니다."
+},
+{
+"id": "66",
+"kind": "템플릿",
+"loc": "packages/cli/src/localization.ts:508",
+"zh": "已把 ⟦1⟧ 恢复到备份 ⟦2⟧。⟦3⟧",
+"ko": "⟦1⟧이 백업 ⟦2⟧으로 복원되었습니다. ⟦3⟧"
+},
+{
+"id": "67",
+"kind": "문자열",
+"loc": "packages/cli/src/project-bootstrap.ts:92",
+"zh": "# Switch Studio to 'Use Studio config' (使用 Studio 配置) if you want per-project service settings.",
+"ko": "# 프로젝트별 서비스 설정을 사용하려면 Studio 설정을 'Studio 구성 사용'으로 변경하세요."
+},
+{
+"id": "68",
+"kind": "템플릿",
+"loc": "packages/cli/src/tui/agent-input.ts:63",
+"zh": "已切换到 Work「⟦1⟧」（⟦2⟧），Profile：⟦3⟧。",
+"ko": "업무로 전환됨「⟦1⟧」（⟦2⟧）프로필：⟦3⟧."
+},
+{
+"id": "69",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:212",
+"zh": "还没有创作 Work。",
+"ko": "아직 작품이 만들어지지 않았습니다."
+},
+{
+"id": "70",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:214",
+"zh": "创作 Works：",
+"ko": "창작물:"
+},
+{
+"id": "71",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:226",
+"zh": "类型",
+"ko": "유형"
+},
+{
+"id": "72",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:227",
+"zh": "生成物",
+"ko": "제품"
+},
+{
+"id": "73",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:228",
+"zh": "最近执行",
+"ko": "최근 실행됨"
+},
+{
+"id": "74",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:248",
+"zh": "没有待确认的动作。",
+"ko": "확인 대기 중인 조치가 없습니다."
+},
+{
+"id": "75",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:260",
+"zh": "这条待确认动作已失效，请重新提出需求。",
+"ko": "보류 중이던 확인 작업 기한이 만료되었습니다. 요청을 다시 제출해 주세요."
+},
+{
+"id": "76",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:281",
+"zh": "已取消待确认动作。",
+"ko": "보류 중이던 확인 절차가 취소되었습니다."
+},
+{
+"id": "77",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:290",
+"zh": "我想创建一本新书，请先和我确认方向。",
+"ko": "새로운 책을 만들고 싶습니다. 먼저 방향을 저와 상의해 주세요."
+},
+{
+"id": "78",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:297",
+"zh": "我想做 InkOS Short，请先和我确认方向。",
+"ko": "InkOS Short 프로젝트에 참여하고 싶습니다. 먼저 프로젝트 방향에 대해 저와 상의해 주시면 감사하겠습니다."
+},
+{
+"id": "79",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:304",
+"zh": "我想生成或重做封面，请先和我确认目标。",
+"ko": "표지 디자인을 새로 제작하거나 수정하고 싶습니다. 먼저 원하는 디자인을 저와 상의해 주세요."
+},
+{
+"id": "80",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:313",
+"zh": "我想启动互动世界，请先和我确认开局。",
+"ko": "인터랙티브 세계를 시작하고 싶습니다. 시작하기 전에 저에게 먼저 확인해 주시겠습니까?"
+},
+{
+"id": "81",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:320",
+"zh": "写下一章",
+"ko": "새로운 장을 써 내려가세요"
+},
+{
+"id": "82",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:399",
+"zh": "确认执行",
+"ko": "실행 확인"
+},
+{
+"id": "83",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:399",
+"zh": "确认后继续执行。",
+"ko": "확인 후 실행을 계속하십시오."
+},
+{
+"id": "84",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/agent-input.ts:399",
+"zh": "输入 /confirm 继续，或 /cancel 取消。",
+"ko": "계속하려면 /confirm을 입력하고, 취소하려면 /cancel을 입력하세요."
+},
+{
+"id": "85",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:296",
+"zh": " 写作 ",
+"ko": "글쓰기"
+},
+{
+"id": "86",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:297",
+"zh": " 修订 ",
+"ko": "개정"
+},
+{
+"id": "87",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:298",
+"zh": " 重写 ",
+"ko": "고쳐 쓰기"
+},
+{
+"id": "88",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:299",
+"zh": " 焦点 ",
+"ko": "집중하다"
+},
+{
+"id": "89",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:300",
+"zh": " 状态 ",
+"ko": "상태"
+},
+{
+"id": "90",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:301",
+"zh": " 调试 ",
+"ko": "디버그"
+},
+{
+"id": "91",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:302",
+"zh": " 暂停 ",
+"ko": "정지시키다"
+},
+{
+"id": "92",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:303",
+"zh": " 作品 ",
+"ko": "일하다"
+},
+{
+"id": "93",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:304",
+"zh": " 选择 ",
+"ko": "선택하다"
+},
+{
+"id": "94",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:305",
+"zh": " 改名 ",
+"ko": "이름 변경"
+},
+{
+"id": "95",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:306",
+"zh": " 修补 ",
+"ko": "수리하다"
+},
+{
+"id": "96",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:307",
+"zh": " 真相 ",
+"ko": "진실"
+},
+{
+"id": "97",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:420",
+"zh": "完整跑一轮下一章写作",
+"ko": "다음 장을 위한 글쓰기 작업을 한 번 완료하세요."
+},
+{
+"id": "98",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:421",
+"zh": "从头重写第 N 章",
+"ko": "N장을 처음부터 다시 작성하세요."
+},
+{
+"id": "99",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:425",
+"zh": "导航",
+"ko": "항해"
+},
+{
+"id": "100",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:427",
+"zh": "让 agent 列出作品",
+"ko": "에이전트에게 작품 목록을 작성하게 하세요."
+},
+{
+"id": "101",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:428",
+"zh": "查看当前状态",
+"ko": "현재 상태 보기"
+},
+{
+"id": "102",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:432",
+"zh": "控制",
+"ko": "제어"
+},
+{
+"id": "103",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:434",
+"zh": "更新当前焦点",
+"ko": "현재 중점 사항을 업데이트하세요"
+},
+{
+"id": "104",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:438",
+"zh": "会话",
+"ko": "대화"
+},
+{
+"id": "105",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:440",
+"zh": "清空当前屏幕",
+"ko": "현재 화면을 지우기"
+},
+{
+"id": "106",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:441",
+"zh": "显示帮助",
+"ko": "도움말 보기"
+},
+{
+"id": "107",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:442",
+"zh": "退出 InkOS TUI",
+"ko": "InkOS TUI 종료"
+},
+{
+"id": "108",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:457",
+"zh": "执行动作请使用 slash 命令：",
+"ko": "해당 작업을 수행하려면 슬래시(/) 명령어를 사용하십시오."
+},
+{
+"id": "110",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:468",
+"zh": "思考中",
+"ko": "생각"
+},
+{
+"id": "111",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:469",
+"zh": "写作中",
+"ko": "서면으로"
+},
+{
+"id": "112",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:470",
+"zh": "审计中",
+"ko": "감사 중에"
+},
+{
+"id": "113",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:471",
+"zh": "修订中",
+"ko": "수정 중"
+},
+{
+"id": "114",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:472",
+"zh": "规划中",
+"ko": "계획 단계에서"
+},
+{
+"id": "115",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:473",
+"zh": "生成中",
+"ko": "생성 중"
+},
+{
+"id": "116",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/effects.ts:474",
+"zh": "加载中",
+"ko": "로딩 중"
+},
+{
+"id": "117",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:55",
+"zh": "项目",
+"ko": "프로젝트"
+},
+{
+"id": "118",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:56",
+"zh": "作品",
+"ko": "일하다"
+},
+{
+"id": "119",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:57",
+"zh": "深度",
+"ko": "깊이"
+},
+{
+"id": "120",
+"kind": "템플릿",
+"loc": "packages/cli/src/tui/i18n.ts:59",
+"zh": "⟦1⟧ 条消息",
+"ko": "⟦1⟧ 메시지"
+},
+{
+"id": "121",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:60",
+"zh": "阶段",
+"ko": "단계"
+},
+{
+"id": "122",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:61",
+"zh": "模型",
+"ko": "모델"
+},
+{
+"id": "123",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:62",
+"zh": "错误",
+"ko": "실수"
+},
+{
+"id": "124",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:63",
+"zh": "最近",
+"ko": "최근의"
+},
+{
+"id": "125",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:64",
+"zh": "待确认",
+"ko": "확인 대기 중"
+},
+{
+"id": "126",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:65",
+"zh": "草稿",
+"ko": "초안"
+},
+{
+"id": "127",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:66",
+"zh": "就绪",
+"ko": "준비가 된"
+},
+{
+"id": "128",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:67",
+"zh": "无",
+"ko": "없음"
+},
+{
+"id": "129",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:68",
+"zh": "未配置",
+"ko": "구성되지 않음"
+},
+{
+"id": "130",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:69",
+"zh": "未知",
+"ko": "알려지지 않은"
+},
+{
+"id": "131",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:72",
+"zh": "告诉 InkOS 要写什么、修改什么，或解释什么…",
+"ko": "InkOS에게 무엇을 써야 할지, 무엇을 수정해야 할지, 또는 무엇을 설명해야 할지 알려주세요..."
+},
+{
+"id": "132",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:73",
+"zh": "先告诉 InkOS 你要做什么。",
+"ko": "먼저 InkOS에 원하는 작업을 알려주세요."
+},
+{
+"id": "133",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:74",
+"zh": "回车发送 • /new • /short • /play • /cover • /write • /confirm • /model • /depth • /help",
+"ko": "입력하여 보내기 • /새로 만들기 • /짧게 만들기 • /재생하기 • /표지 • /쓰기 • /확인하기 • /모델링하기 • /심층 분석하기 • /도움말"
+},
+{
+"id": "134",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:75",
+"zh": "处理中…",
+"ko": "처리 중..."
+},
+{
+"id": "135",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:76",
+"zh": "上次请求失败",
+"ko": "마지막 요청이 실패했습니다."
+},
+{
+"id": "136",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:80",
+"zh": "可用命令：/new（建书）、/short（短篇）、/play（互动世界）、/cover（封面）、/write（写下一章）、/confirm、/cancel、/model [模型名]、/status、/clear、/depth、/quit。其他讨论和创作要求直接使用自然语言。",
+"ko": "사용 가능한 명령어: /new (책 생성), /short (단편 소설), /play (인터랙티브 월드), /cover (표지), /write (다음 장 작성), /confirm, /cancel, /model [모델 이름], /status, /clear, /depth, /quit. 기타 논의 및 제작 요구 사항은 자연어를 직접 사용하여 작성해 주십시오."
+},
+{
+"id": "137",
+"kind": "템플릿",
+"loc": "packages/cli/src/tui/i18n.ts:81",
+"zh": "当前状态：⟦1⟧。",
+"ko": "현재 상태: ⟦1⟧."
+},
+{
+"id": "138",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:82",
+"zh": "当前 Ink 仪表盘里还不支持交互式 /config。请使用 inkos config set-global。",
+"ko": "Ink 대시보드에서는 현재 대화형 /config 기능이 지원되지 않습니다. `inkos config set-global` 명령어를 사용해 주세요."
+},
+{
+"id": "139",
+"kind": "템플릿",
+"loc": "packages/cli/src/tui/i18n.ts:83",
+"zh": "思考深度已切换为 ⟦1⟧。",
+"ko": "사고의 깊이가 ⟦1⟧로 변경되었습니다."
+},
+{
+"id": "140",
+"kind": "템플릿",
+"loc": "packages/cli/src/tui/i18n.ts:84",
+"zh": "当前模型：⟦1⟧。",
+"ko": "현재 모델: ⟦1⟧."
+},
+{
+"id": "141",
+"kind": "템플릿",
+"loc": "packages/cli/src/tui/i18n.ts:85",
+"zh": "当前 TUI 会话模型已切换为 ⟦1⟧。",
+"ko": "현재 TUI 세션 모델이 ⟦1⟧로 변경되었습니다."
+},
+{
+"id": "142",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:86",
+"zh": "开始构思新书。直接描述你的想法——题材、世界观、主角、核心冲突都可以。AI 会逐步引导，信息足够时会直接调用建书能力。",
+"ko": "새 책에 대한 아이디어를 구상해 보세요. 주제, 세계관, 주인공, 핵심 갈등 등 아이디어를 간단히 설명해 주시면 됩니다. AI가 단계별로 안내해 드리고, 충분한 정보가 입력되면 책 제작 기능을 자동으로 실행해 드립니다."
+},
+{
+"id": "143",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:87",
+"zh": "未发现 LLM 配置。",
+"ko": "LLM 구성이 발견되지 않았습니다."
+},
+{
+"id": "144",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:88",
+"zh": "先配置 API 提供方。",
+"ko": "먼저 API 제공업체를 구성합니다."
+},
+{
+"id": "145",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:91",
+"zh": "你",
+"ko": "너"
+},
+{
+"id": "146",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:93",
+"zh": "系统",
+"ko": "체계"
+},
+{
+"id": "147",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:97",
+"zh": "检查中",
+"ko": "검사 중에"
+},
+{
+"id": "148",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:99",
+"zh": "审阅中",
+"ko": "검토 중"
+},
+{
+"id": "149",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/i18n.ts:100",
+"zh": "更新中",
+"ko": "업데이트 중"
+},
+{
+"id": "157",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:110",
+"zh": "模型配置",
+"ko": "모델 구성"
+},
+{
+"id": "158",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:111",
+"zh": "配置模型服务后即可开始使用。",
+"ko": "모델 서비스 구성이 완료되면 즉시 사용할 수 있습니다."
+},
+{
+"id": "159",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:113",
+"zh": "服务提供方",
+"ko": "서비스 제공업체"
+},
+{
+"id": "160",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:114",
+"zh": "接口地址",
+"ko": "인터페이스 주소"
+},
+{
+"id": "161",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:115",
+"zh": "API 密钥",
+"ko": "API 키"
+},
+{
+"id": "162",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:117",
+"zh": "保存范围",
+"ko": "저장 범위"
+},
+{
+"id": "163",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:120",
+"zh": "openai / anthropic / kkaiapi / custom（兼容 OpenAI 的代理）",
+"ko": "openai / anthropic / kkaiapi / custom (OpenAI 호환 프록시)"
+},
+{
+"id": "164",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:121",
+"zh": "你的 API 入口地址",
+"ko": "API 진입점"
+},
+{
+"id": "165",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:122",
+"zh": "粘贴所选服务商的 API Key",
+"ko": "선택한 서비스 제공업체의 API 키를 붙여넣으세요"
+},
+{
+"id": "166",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:123",
+"zh": "例如 gpt-5.4、claude-sonnet-4-20250514、deepseek-chat",
+"ko": "예를 들어 gpt-5.4, claude-sonnet-4-20250514, deepseek-chat"
+},
+{
+"id": "167",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:124",
+"zh": "global = 所有项目，project = 仅当前目录",
+"ko": "global은 모든 프로젝트를 의미하고, project는 현재 디렉터리만 의미합니다."
+},
+{
+"id": "168",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:128",
+"zh": "（默认）",
+"ko": "(기본)"
+},
+{
+"id": "169",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:132",
+"zh": "所有项目",
+"ko": "모든 프로젝트"
+},
+{
+"id": "170",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:133",
+"zh": "当前目录",
+"ko": "현재 디렉토리"
+},
+{
+"id": "171",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:135",
+"zh": "已保存到",
+"ko": "저장됨"
+},
+{
+"id": "172",
+"kind": "템플릿",
+"loc": "packages/cli/src/tui/setup.ts:153",
+"zh": "正在初始化项目：⟦1⟧/ ...",
+"ko": "프로젝트 초기화 중: ⟦1⟧/ ..."
+},
+{
+"id": "173",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:154",
+"zh": "项目已初始化",
+"ko": "프로젝트가 초기화되었습니다."
+},
+{
+"id": "174",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/setup.ts:155",
+"zh": "# LLM 配置 —— 运行 inkos tui 进行交互式配置",
+"ko": "# LLM 구성 — 대화형 구성을 위해 inkos tui를 실행하세요"
+},
+{
+"id": "175",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/slash-autocomplete.ts:4",
+"zh": "/new 输入你的想法",
+"ko": "/새로운 아이디어를 입력하세요"
+},
+{
+"id": "176",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/slash-autocomplete.ts:5",
+"zh": "/short 输入短篇方向",
+"ko": "/짧은 단편 소설 방향을 입력하세요"
+},
+{
+"id": "177",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/slash-autocomplete.ts:6",
+"zh": "/play [open|guided] 输入互动世界开局",
+"ko": "/play [open|guided] 인터랙티브 세계 시작"
+},
+{
+"id": "178",
+"kind": "문자열",
+"loc": "packages/cli/src/tui/slash-autocomplete.ts:7",
+"zh": "/cover 输入封面方向",
+"ko": "/cover 표지 방향을 입력하세요"
+},
+{
+"id": "179",
+"kind": "md",
+"loc": "packages/core/skills/inkos-continuation-writing/SKILL.md:3",
+"zh": "description: 从导入正文重建正典与运行时状态，并在原续写或系列新作边界内继续创作。",
+"ko": "description: 가져온 텍스트에서 정식 설정 및 실행 상태를 재구성하고, 기존 속편 또는 새로운 시리즈의 범위 내에서 제작을 계속합니다."
+},
+{
+"id": "180",
+"kind": "md",
+"loc": "packages/core/skills/inkos-fanfic-writing/SKILL.md:3",
+"zh": "description: 基于外部正典创作同人作品，管理正典边界、角色声音与允许偏离。",
+"ko": "description: 외부 설정을 기반으로 팬픽을 제작하고, 설정 범위, 캐릭터 목소리 등을 관리하며, 설정 변경을 허용합니다."
+},
+{
+"id": "181",
+"kind": "md",
+"loc": "packages/core/skills/inkos-imitation-writing/SKILL.md:3",
+"zh": "description: 从参考文本提取可迁移的文体方法，为全新故事建立可执行风格指纹。",
+"ko": "description: 참조 텍스트에서 전이 가능한 스타일 기법을 추출하여 완전히 새로운 스토리에 적용할 수 있는 실행 가능한 스타일 특징을 생성합니다."
+},
+{
+"id": "182",
+"kind": "md",
+"loc": "packages/core/skills/inkos-interactive-film/SKILL.md:3",
+"zh": "description: 互动影游的剧情树、变量旗标、可拍节点、多结局与资产连续性方法。Used for creation and authoring of interactive-film projects.",
+"ko": "description: 스토리 트리, 변수 플래그, 촬영 가능한 노드, 다양한 엔딩, 에셋 연속성 등을 포함하는 인터랙티브 영화 프로젝트를 생성하고 제작하는 방법입니다."
+},
+{
+"id": "183",
+"kind": "md",
+"loc": "packages/core/skills/inkos-long-market-research/SKILL.md:3",
+"zh": "description: 长篇网文市场、榜单、平台趋势与对标研究。Use for evidence-based long-form fiction market research, not for ordinary drafting.",
+"ko": "description: 장편 온라인 문학 시장, 순위, 플랫폼 트렌드 및 벤치마킹에 대한 연구입니다. 일반적인 원고 작성 용도가 아닌, 증거 기반의 장편 소설 시장 조사에 사용됩니다."
+},
+{
+"id": "184",
+"kind": "md",
+"loc": "packages/core/skills/inkos-long-story-analysis/SKILL.md:3",
+"zh": "description: 长篇小说拆稿、文风分析与可迁移机制提炼。Use when analyzing a full novel or long sample without copying its expression.",
+"ko": "description: 이 방법은 장편 소설이나 긴 샘플 원고를 분석하고, 문체를 파악하여 활용 가능한 기법을 추출하는 것입니다. 표현을 그대로 베끼지 않고 장편 소설이나 긴 샘플을 분석할 때 유용합니다."
+},
+{
+"id": "185",
+"kind": "md",
+"loc": "packages/core/skills/inkos-long-writing/SKILL.md:3",
+"zh": "description: 长篇小说的场景构造、人物因果、信息释放与连载节奏。Used by InkOS long-form workers as their shared craft method.",
+"ko": "description: 장편 소설의 장면 구성, 인물 간의 인과 관계, 정보 공개 방식, 연재 속도 조절 등을 다룹니다. InkOS 장편 소설 작가들이 공통적으로 사용하는 기법입니다."
+},
+{
+"id": "186",
+"kind": "md",
+"loc": "packages/core/skills/inkos-play-illustration/SKILL.md:3",
+"zh": "description: 互动世界场景和实体的插画方法，保持画面与当前事实一致，避免把游戏规则画成虚构界面。",
+"ko": "description: 상호작용 가능한 세계 장면 및 개체를 표현하는 일러스트레이션 기법으로, 시각적 요소가 현재 현실과 일관성을 유지하면서 게임 규칙을 허구적인 인터페이스로 묘사하지 않는 것을 목표로 합니다."
+},
+{
+"id": "187",
+"kind": "md",
+"loc": "packages/core/skills/inkos-play-world/SKILL.md:3",
+"zh": "description: 品类中立的开放世界与分支互动推进方法。Used by InkOS Play workers for coherent action, state, time, and scene progression.",
+"ko": "description: 카테고리에 구애받지 않는 오픈 월드 방식으로, 분기형 상호작용을 통해 게임 진행을 구현합니다. InkOS Play 워커에서 일관된 액션, 상태, 시간 및 장면 진행을 위해 사용됩니다."
+},
+{
+"id": "188",
+"kind": "md",
+"loc": "packages/core/skills/inkos-sales-package-review/SKILL.md:3",
+"zh": "description: 核对短篇简介、卖点和封面说明能否交付同一本成稿。Use for factual and visual review of a finished sales package.",
+"ko": "description: 간략한 줄거리, 주요 판매 포인트, 표지 설명이 최종본에 모두 포함될 수 있는지 확인합니다. 완성된 판매 패키지의 사실적 및 시각적 검토에 사용됩니다."
+},
+{
+"id": "189",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/SKILL.md:3",
+"zh": "description: 小说、创意与大纲到可演剧本的改编方法。Used for script and short-drama production.",
+"ko": "description: 소설, 아이디어, 개요를 무대 공연용 대본으로 각색하는 방법. 대본 및 단막극 제작에 사용됩니다."
+},
+{
+"id": "190",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:1",
+"zh": "⟦1⟧短剧生产提示词",
+"ko": "⟦1⟧ 단편 드라마 제작 아이디어"
+},
+{
+"id": "191",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:3",
+"zh": "这份文档放可直接给模型执行的提示词。原则是少结构、强判断、重场面，不把短剧写成小说摘要，也不把模型困在表格里。",
+"ko": "이 문서에는 모델이 실행할 때 직접 입력할 수 있는 프롬프트가 포함되어 있습니다. 핵심 원칙은 최소한의 구조, 뛰어난 판단력, 그리고 장면 묘사에 중점을 두는 것입니다. 소설 요약처럼 짧은 드라마를 작성하거나 모델을 표에만 국한시키는 것은 피해야 합니다."
+},
+{
+"id": "192",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:5",
+"zh": "默认分工：",
+"ko": "기본 업무 분담:"
+},
+{
+"id": "193",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:7",
+"zh": "⟦1⟧⟦2⟧：原素材理解、60 集方案、审稿、重写诊断。",
+"ko": "⟦1⟧⟦2⟧: 원작을 이해하고, 60회 분량의 에피소드 계획을 수립하고, 원고를 검토하고, 진단을 다시 작성합니다."
+},
+{
+"id": "194",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:8",
+"zh": "⟦1⟧⟦2⟧：前 10 集正文、按明确方向重写。",
+"ko": "⟦1⟧⟦2⟧: 명확한 방향에 따라 재작성된 본편의 첫 10화."
+},
+{
+"id": "195",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:10",
+"zh": "变量：",
+"ko": "변하기 쉬운:"
+},
+{
+"id": "196",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:13",
+"zh": "【原素材】= 小说、剧本、大纲或抽取文本",
+"ko": "[원본 자료] = 소설, 시나리오, 개요 또는 발췌 텍스트"
+},
+{
+"id": "197",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:14",
+"zh": "【目标集数】= 例如 60 集",
+"ko": "[목표 에피소드 수] = 예: 60개 에피소드"
+},
+{
+"id": "198",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:15",
+"zh": "【单集时长】= 例如 2-3 分钟",
+"ko": "[에피소드 길이] = 예: 2~3분"
+},
+{
+"id": "199",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:16",
+"zh": "【甲方要求】= 可选，例如“战斗场面宏大一些”“不能乱扩”“符合原主线”“更偏短剧节奏”",
+"ko": "【의뢰인 요구사항】= 선택 사항, 예: \"더욱 웅장한 전투 장면\", \"임의로 확장할 수 없음\", \"원작 메인 스토리라인에 부합해야 함\", \"단편 드라마처럼 빠른 전개\"."
+},
+{
+"id": "200",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:17",
+"zh": "【参考机制】= 从 benchmark 里挑出的 3-5 条可借机制",
+"ko": "[참조 메커니즘] = 벤치마크에서 선택된 3~5개의 차용 가능한 메커니즘."
+},
+{
+"id": "201",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:20",
+"zh": "⟦1⟧1. 原素材理解",
+"ko": "⟦1⟧1. 원작 이해하기"
+},
+{
+"id": "202",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:22",
+"zh": "用途：让模型先读懂素材，不直接写集纲。",
+"ko": "목적: 모델이 개요를 직접 작성하기 전에 먼저 원자료를 이해할 수 있도록 하기 위함입니다."
+},
+{
+"id": "203",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:25",
+"zh": "你是短剧改编编剧。请阅读下面的原素材，把它理解成可以改编为竖屏短剧的故事底盘。",
+"ko": "당신은 단편 드라마를 각색하는 시나리오 작가입니다. 아래 원작을 읽고, 이를 세로형 화면 단편 드라마로 각색할 수 있는 스토리 구조로 이해해 주세요."
+},
+{
+"id": "204",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:27",
+"zh": "目标：",
+"ko": "목표:"
+},
+{
+"id": "205",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:28",
+"zh": "⟦1⟧先读懂主线，不要急着写集数。",
+"ko": "⟦1⟧ 먼저, 주요 줄거리를 파악하세요. 에피소드 번호를 서둘러 적지 마세요."
+},
+{
+"id": "206",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:29",
+"zh": "⟦1⟧判断这部作品最能留人的情绪发动机。",
+"ko": "⟦1⟧ 이 작품을 가장 기억에 남게 만드는 감정적 동력을 파악하십시오."
+},
+{
+"id": "207",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:30",
+"zh": "⟦1⟧找出必须保留的主线、人物关系和关键事件。",
+"ko": "⟦1⟧ 유지해야 할 주요 줄거리, 등장인물 간의 관계 및 핵심 사건을 파악하십시오."
+},
+{
+"id": "208",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:31",
+"zh": "⟦1⟧找出可以扩成短剧情节的空白。",
+"ko": "⟦1⟧짧은 이야기로 확장할 수 있는 빈칸을 찾아보세요."
+},
+{
+"id": "209",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:32",
+"zh": "⟦1⟧找出不能乱扩的地方，避免破坏原故事。",
+"ko": "⟦1⟧ 기존 스토리를 방해하지 않도록 확장이 허용되지 않는 영역을 파악합니다."
+},
+{
+"id": "210",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:34",
+"zh": "请用中文输出：",
+"ko": "중국어로 출력해 주세요:"
+},
+{
+"id": "211",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:36",
+"zh": "⟦1⟧一句话主线",
+"ko": "⟦1⟧ 한 문장으로 된 주요 줄거리"
+},
+{
+"id": "212",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:37",
+"zh": "⟦1⟧主角真正想要什么",
+"ko": "⟦1⟧주인공이 진정으로 원하는 것은 무엇인가?"
+},
+{
+"id": "213",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:38",
+"zh": "⟦1⟧核心情绪发动机",
+"ko": "⟦1⟧ 핵심 감정 엔진"
+},
+{
+"id": "214",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:39",
+"zh": "⟦1⟧主要人物关系",
+"ko": "⟦1⟧ 주요 등장인물 간의 관계"
+},
+{
+"id": "215",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:40",
+"zh": "⟦1⟧必须保留的关键事件",
+"ko": "⟦1⟧보관해야 할 주요 이벤트"
+},
+{
+"id": "216",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:41",
+"zh": "⟦1⟧可以扩写的剧情空白",
+"ko": "⟦1⟧ 플롯 확장을 위한 빈 공간"
+},
+{
+"id": "217",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:42",
+"zh": "⟦1⟧不应该乱改的风险点",
+"ko": "⟦1⟧ 임의로 변경해서는 안 되는 위험 요소"
+},
+{
+"id": "218",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:43",
+"zh": "⟦1⟧最适合短剧化的可拍场面",
+"ko": "⟦1⟧단편 드라마에 가장 적합한 장면들"
+},
+{
+"id": "219",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:44",
+"zh": "⟦1⟧这部短剧最该靠什么让观众继续看",
+"ko": "⟦1⟧ 시청자들이 계속 시청하도록 하려면 이 단편 드라마는 무엇에 의존해야 할까요?"
+},
+{
+"id": "220",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:46",
+"zh": "不要写成标签表。每一点都要说清楚原因。",
+"ko": "목록 형식으로 작성하지 마십시오. 각 항목에 대한 이유를 명확하게 설명하십시오."
+},
+{
+"id": "221",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:48",
+"zh": "【目标集数】",
+"ko": "[목표 에피소드 수]"
+},
+{
+"id": "222",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:49",
+"zh": "{{目标集数}}",
+"ko": "{{목표 에피소드 수}}"
+},
+{
+"id": "223",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:51",
+"zh": "【单集时长】",
+"ko": "에피소드 길이"
+},
+{
+"id": "224",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:52",
+"zh": "{{单集时长}}",
+"ko": "{{에피소드 길이}}"
+},
+{
+"id": "225",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:54",
+"zh": "【甲方要求】",
+"ko": "[A측 요구사항]"
+},
+{
+"id": "226",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:55",
+"zh": "{{甲方要求}}",
+"ko": "{{A측 요구사항}}"
+},
+{
+"id": "227",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:57",
+"zh": "【原素材】",
+"ko": "【원본 자료】"
+},
+{
+"id": "228",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:58",
+"zh": "{{原素材}}",
+"ko": "{{원본 자료}}"
+},
+{
+"id": "229",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:61",
+"zh": "⟦1⟧2. Benchmark 机制匹配",
+"ko": "⟦1⟧2. 벤치마크 메커니즘 매칭"
+},
+{
+"id": "230",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:63",
+"zh": "用途：不是抄样本，而是给模型商业短剧参照。",
+"ko": "목적: 샘플을 복제하려는 것이 아니라, 상업용 단편 드라마 제작에 참고 자료를 제공하기 위함입니다."
+},
+{
+"id": "231",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:66",
+"zh": "你是短剧策划。请根据原素材理解结果，为这部短剧选择 3-5 个可借鉴的商业机制。",
+"ko": "당신은 단편 드라마 기획자입니다. 원작을 바탕으로 결과를 분석하고, 이 단편 드라마에 적합한 3~5개의 실행 가능한 비즈니스 모델을 선정해 주세요."
+},
+{
+"id": "232",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:68",
+"zh": "注意：",
+"ko": "알아채다:"
+},
+{
+"id": "233",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:69",
+"zh": "⟦1⟧只能借机制，不能照搬样本的人名、地点、道具和具体桥段顺序。",
+"ko": "⟦1⟧ 우리는 메커니즘만 빌릴 수 있을 뿐, 샘플의 이름, 위치, 소품, 그리고 특정 플롯 순서를 복사할 수는 없습니다."
+},
+{
+"id": "234",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:70",
+"zh": "⟦1⟧重点看开局压迫、前 10 集留存、身份/证据/误会/规则的延迟揭露、集尾钩子。",
+"ko": "⟦1⟧초기 억압, 첫 10화의 내용 유지, 정체/증거/오해/규칙의 지연된 폭로, 그리고 각 화의 마지막에 나오는 반전 요소에 집중하세요."
+},
+{
+"id": "235",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:71",
+"zh": "⟦1⟧如果原素材是玄幻、民俗、悬疑、喜剧或高概念，不要强行套赘婿打脸。",
+"ko": "⟦1⟧ 원작이 판타지, 민속, 서스펜스, 코미디 또는 고도의 컨셉을 가진 작품이라면, \"사위\" 장르에 억지로 끼워 맞추지 마세요."
+},
+{
+"id": "236",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:73",
+"zh": "请输出：",
+"ko": "출력해 주세요:"
+},
+{
+"id": "237",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:75",
+"zh": "⟦1⟧这部作品的短剧发动机判断",
+"ko": "⟦1⟧ 본 작품의 단편극 엔진에 대한 평가"
+},
+{
+"id": "238",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:76",
+"zh": "⟦1⟧可借机制 3-5 条",
+"ko": "⟦1⟧ 대출 메커니즘 (3-5가지 규칙)"
+},
+{
+"id": "239",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:77",
+"zh": "⟦1⟧每条机制应该怎样用于本故事",
+"ko": "⟦1⟧ 이 이야기에서 각 메커니즘은 어떻게 사용되어야 할까요?"
+},
+{
+"id": "240",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:78",
+"zh": "⟦1⟧明确不能借什么",
+"ko": "⟦1⟧ 빌릴 수 없는 것을 명확하게 정의하세요"
+},
+{
+"id": "241",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:80",
+"zh": "【原素材理解结果】",
+"ko": "[원본 자료 이해 결과]"
+},
+{
+"id": "242",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:81",
+"zh": "{{原素材理解结果}}",
+"ko": "{{원본 자료 이해 결과}}"
+},
+{
+"id": "243",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:83",
+"zh": "【可参考的 benchmark 摘要】",
+"ko": "[참고용 벤치마크 요약]"
+},
+{
+"id": "244",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:84",
+"zh": "{{benchmark摘要}}",
+"ko": "{{벤치마크 요약}}"
+},
+{
+"id": "245",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:87",
+"zh": "⟦1⟧3. 60 集总方案",
+"ko": "⟦1⟧3. 60 중앙 집중식 계획"
+},
+{
+"id": "246",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:89",
+"zh": "用途：先搭完整 60 集骨架，避免前 10 集写完后后面散掉。",
+"ko": "목적: 전체 60개 에피소드에 대한 완벽한 틀을 먼저 구축하여, 처음 10개 에피소드가 작성된 후 이후 에피소드들이 무너지지 않도록 하는 것입니다."
+},
+{
+"id": "247",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:92",
+"zh": "你是竖屏短剧主编。请把下面的故事扩展成 {{目标集数}} 集短剧总方案。",
+"ko": "당신은 세로형 화면 단편 드라마 시리즈의 총괄 편집자입니다. 다음 이야기를 목표 에피소드 수에 맞춰 단편 드라마 시리즈로 각색해 주세요."
+},
+{
+"id": "248",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:94",
+"zh": "要求：",
+"ko": "필요하다:"
+},
+{
+"id": "249",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:95",
+"zh": "⟦1⟧必须保留原素材主线和人物弧光。",
+"ko": "⟦1⟧ 원작의 주요 스토리라인과 캐릭터의 변화 과정은 반드시 보존되어야 합니다."
+},
+{
+"id": "250",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:96",
+"zh": "⟦1⟧可以扩充事件，但不能乱加无关支线。",
+"ko": "⟦1⟧ 이벤트는 확장할 수 있지만, 관련 없는 부가 스토리를 임의로 추가할 수는 없습니다."
+},
+{
+"id": "251",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:97",
+"zh": "⟦1⟧每一集都要有明确事件功能，不能只写“关系升温”“危机加深”这种空话。",
+"ko": "⟦1⟧ 각 에피소드는 명확한 사건 기능을 가져야 하며, \"관계가 돈독해진다\" 또는 \"위기가 심화된다\"와 같은 의미 없는 표현만으로는 충분하지 않습니다."
+},
+{
+"id": "252",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:98",
+"zh": "⟦1⟧每一段都要有观众最想看的东西。",
+"ko": "⟦1⟧ 모든 부분에는 시청자가 가장 보고 싶어하는 내용이 포함되어야 합니다."
+},
+{
+"id": "253",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:99",
+"zh": "⟦1⟧第 1-10 集要特别密，不能写成背景介绍。",
+"ko": "⟦1⟧ 1화부터 10화까지는 내용이 매우 알차야 하며, 단순히 배경 설명이나 도입부로 작성되어서는 안 됩니다."
+},
+{
+"id": "254",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:100",
+"zh": "⟦1⟧如果有甲方要求，必须自然融入剧情。",
+"ko": "⟦1⟧클라이언트의 요청이 있는 경우, 스토리라인에 자연스럽게 통합되어야 합니다."
+},
+{
+"id": "255",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:102",
+"zh": "请先按阶段写：",
+"ko": "먼저 단계별로 작성해 주세요."
+},
+{
+"id": "256",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:104",
+"zh": "⟦1⟧第 1-10 集：开局强冲突和第一轮卡点",
+"ko": "⟦1⟧ 1~10화: 강렬한 초반 갈등과 주요 쟁점의 첫 번째 라운드"
+},
+{
+"id": "257",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:105",
+"zh": "⟦1⟧第 11-25 集：入局、盟友、次级反派和第一次大反击",
+"ko": "⟦1⟧ 11화~25화: 게임 시작, 동맹, 조연 악당, 그리고 첫 번째 대규모 반격"
+},
+{
+"id": "258",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:106",
+"zh": "⟦1⟧第 26-45 集：核心秘密、旧仇、身份或规则真相浮出水面",
+"ko": "⟦1⟧ 26화~45화: 핵심 비밀, 묵은 원한, 그리고 정체성이나 규칙에 대한 진실이 드러납니다."
+},
+{
+"id": "259",
+"kind": "md",
+"loc": "packages/core/skills/inkos-script-writing/references/hongguo-episode-prompts.md:107",
+"zh": "⟦1⟧第 46-60 集：最终对撞、伏笔回收、情绪回报",
+"ko": "⟦1⟧ 46~60화: 최후의 충돌, 복선과 결말, 감정적 보상"
+}
+]

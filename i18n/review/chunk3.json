@@ -1,0 +1,1402 @@
+[
+{
+"id": "417",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:298",
+"zh": "⟦1⟧⟦2⟧⟦3⟧<story_frame>⟦4⟧⟦5⟧⟦6⟧</story_frame>⟦7⟧⟦8⟧<volume_map>⟦9⟧⟦10⟧⟦11⟧</volume_map>⟦12⟧⟦13⟧继续完成可读本书规则、结构化规则数据和初始未解伏笔。",
+"ko": "⟦1⟧⟦2⟧⟦3⟧<story_frame>⟦4⟧⟦5⟧⟦6⟧</story_frame>⟦7⟧⟦8⟧<volume_map>⟦9⟧⟦10⟧⟦11⟧</volume_map>⟦12⟧⟦13⟧ 이 책을 읽는 규칙, 구조화된 규칙 데이터, 그리고 초기 미해결된 복선들을 계속해서 완성해 나가세요."
+},
+{
+"id": "418",
+"kind": "문자열",
+"loc": "packages/core/src/agents/architect.ts:306",
+"zh": "提交基础详情",
+"ko": "기본 정보를 제출하세요"
+},
+{
+"id": "419",
+"kind": "문자열",
+"loc": "packages/core/src/agents/architect.ts:309",
+"zh": "提交本书规则与初始未解伏笔。数组和对象必须是工具参数的原生类型，不要放入字符串。",
+"ko": "이 책의 제출 ​​규칙 및 초기 미해결 문제: 배열과 객체는 유틸리티 매개변수의 기본 데이터 유형이어야 하며, 문자열은 포함하지 마십시오."
+},
+{
+"id": "420",
+"kind": "문자열",
+"loc": "packages/core/src/agents/architect.ts:330",
+"zh": "列出影响开篇冲突的具名人物，只提交姓名和主要/次要角色级别，不把无名岗位群体扩写成虚构人物。",
+"ko": "초반 갈등에 영향을 미치는 등장인물들을 이름과 주요/보조 역할 수준만 기재하여 나열하고, 이름이 없는 집단을 가상의 인물로 확장하지 마십시오."
+},
+{
+"id": "421",
+"kind": "문자열",
+"loc": "packages/core/src/agents/architect.ts:340",
+"zh": "为影响开篇冲突的具名人物写简明角色卡。每人约150—250字，写清当下动机、已知信息、关系压力与能力边界，依据已给定故事，不重复整篇情节，不把无名岗位群体扩写成完整传记。",
+"ko": "이야기 초반의 갈등에 영향을 미치는 주요 인물들에 대한 간결한 캐릭터 카드를 작성하세요. 각 카드는 150~250단어 내외로, 현재 동기, 알려진 정보, 관계적 압박, 능력의 한계 등을 명확하게 기술해야 합니다. 주어진 스토리를 바탕으로, 전체 줄거리를 반복하거나 이름 없는 인물들을 모두 나열하는 것은 피하세요."
+},
+{
+"id": "422",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/architect.ts:370",
+"zh": "⟦1⟧⟦2⟧## 上一轮审核反馈\n按以下要求修改基础设定，不能只换措辞重写同一套方案：\n\n⟦3⟧⟦4⟧",
+"ko": "⟦1⟧⟦2⟧## 이전 검토 피드백\n\n다음 요구 사항에 따라 기본 설정을 수정하십시오. 단순히 표현만 바꿔서 같은 제안을 다시 작성하지 마십시오.\n\n⟦3⟧⟦4⟧"
+},
+{
+"id": "423",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/composer.ts:433",
+"zh": "选择当前章节需要的⟦1⟧。",
+"ko": "현재 챕터에 대해 원하는 섹션을 선택하세요: ⟦1⟧."
+},
+{
+"id": "424",
+"kind": "문자열",
+"loc": "packages/core/src/agents/composer.ts:461",
+"zh": "选择当前任务需要的用户绑定参考段落。参考资料不是正典。",
+"ko": "현재 작업에 필요한 사용자 지정 참조 단락을 선택하십시오. 해당 참조는 정경에 포함되지 않습니다."
+},
+{
+"id": "425",
+"kind": "문자열",
+"loc": "packages/core/src/agents/composer.ts:520",
+"zh": "角色卡",
+"ko": "캐릭터 카드"
+},
+{
+"id": "426",
+"kind": "문자열",
+"loc": "packages/core/src/agents/composer.ts:521",
+"zh": "当前状态事实",
+"ko": "현 상황 관련 사실"
+},
+{
+"id": "427",
+"kind": "문자열",
+"loc": "packages/core/src/agents/composer.ts:522",
+"zh": "大纲段落",
+"ko": "개요 단락"
+},
+{
+"id": "428",
+"kind": "문자열",
+"loc": "packages/core/src/agents/composer.ts:869",
+"zh": "备忘引用伏笔",
+"ko": "메모는 복선을 암시합니다."
+},
+{
+"id": "429",
+"kind": "문자열",
+"loc": "packages/core/src/agents/composer.ts:870",
+"zh": "（未写明）",
+"ko": "(명시되지 않음)"
+},
+{
+"id": "430",
+"kind": "문자열",
+"loc": "packages/core/src/agents/composer.ts:882",
+"zh": "章节备忘引用伏笔的可追溯历史。",
+"ko": "이 장의 각주에는 복선과 추적 가능한 역사가 언급되어 있습니다."
+},
+{
+"id": "431",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/composer.ts:891",
+"zh": "⟦1⟧（⟦2⟧，⟦3⟧，状态=⟦4⟧）",
+"ko": "⟦1⟧（⟦2⟧，⟦3⟧，state=⟦4⟧）"
+},
+{
+"id": "432",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/composer.ts:892",
+"zh": "读者承诺：⟦1⟧",
+"ko": "독자의 약속: ⟦1⟧"
+},
+{
+"id": "433",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/composer.ts:893",
+"zh": "种于第⟦1⟧章：⟦2⟧",
+"ko": "제⟦1⟧장에서 심음: ⟦2⟧"
+},
+{
+"id": "434",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/composer.ts:894",
+"zh": "推进于第⟦1⟧章：⟦2⟧",
+"ko": "제⟦1⟧장에서 진척: ⟦2⟧"
+},
+{
+"id": "435",
+"kind": "문자열",
+"loc": "packages/core/src/agents/continuity.ts:45",
+"zh": "按已激活的审稿 Skill 和权威上下文审查本章。为每条观察提交代码、判断以及所给编号原文中的确切证据行。不估算字数，字数由宿主计算。提交简短总结，observations 为空是合法结果。",
+"ko": "본 장을 동료 평가 기법과 권위 있는 맥락을 활용하여 검토하십시오. 각 검토 사항에 대해 코드, 판단, 그리고 해당 번호에 대한 원문의 정확한 근거를 제출하십시오. 단어 수는 추정치가 아닌 호스트가 직접 계산합니다. 간략한 요약을 제출하십시오. 내용이 없는 검토 사항도 유효한 결과입니다."
+},
+{
+"id": "436",
+"kind": "문자열",
+"loc": "packages/core/src/agents/continuity.ts:91",
+"zh": "提交章节审稿",
+"ko": "챕터를 검토를 위해 제출하세요."
+},
+{
+"id": "437",
+"kind": "문자열",
+"loc": "packages/core/src/agents/continuity.ts:94",
+"zh": "只提交有证据的审稿观察。",
+"ko": "증거에 의해 뒷받침되는 동료 평가 의견만 제출하십시오."
+},
+{
+"id": "438",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:27",
+"zh": "# 原作正文 — ⟦1⟧",
+"ko": "# 원문 — ⟦1⟧"
+},
+{
+"id": "439",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:28",
+"zh": "同人模式：⟦1⟧",
+"ko": "팬픽션 모드: ⟦1⟧"
+},
+{
+"id": "440",
+"kind": "문자열",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:31",
+"zh": "下方完整原文是原作事实依据。创作新故事时，只按作者明确允许的范围改变原作。",
+"ko": "아래 전문은 원작의 사실에 근거합니다. 새로운 이야기를 창작할 때, 원작에 대한 변경은 저작권자가 명시적으로 허용한 범위 내에서만 이루어집니다."
+},
+{
+"id": "441",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:37",
+"zh": "从给定原作中提取有依据的参考事实，区分已建立的人物、关系、设定和原作时间线事件。同人模式：⟦1⟧。模式只用于判断哪些原作事实相关，不是让你撰写同人正文、补造场面或把拟议的分歧当成已经发生的事件。提交可读 Markdown 正典资料，给出原作依据，缺少依据之处明确留白。原作时间线事件要保留其来源身份，不混作未来同人作品已经发生的历史。⟦2⟧",
+"ko": "주어진 원작에서 입증된 사실을 추출하고, 원작 타임라인의 등장인물, 관계, 배경, 사건을 구분하십시오. 팬픽션 모드: ⟦1⟧. 이 모드는 원작에서 어떤 사실이 관련 있는지 판단하는 데에만 사용되며, 팬픽션을 작성하거나, 추가 장면을 만들거나, 제안된 변형을 실제 사건으로 취급하는 데 사용해서는 안 됩니다. 읽기 쉬운 마크다운 형식의 원본 자료를 제출하고, 원본 출처를 명시하며, 출처가 부족한 부분은 명확하게 빈칸으로 남겨두십시오. 원작 타임라인의 사건은 원작의 정체성을 유지해야 하며, 향후 팬픽션에서 혼합되어서는 안 됩니다. ⟦2⟧"
+},
+{
+"id": "442",
+"kind": "문자열",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:37",
+"zh": "输入是可追溯的语义资料包。",
+"ko": "입력값은 추적 가능한 의미론적 데이터 패키지입니다."
+},
+{
+"id": "443",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:44",
+"zh": "原作《⟦1⟧》素材：⟦2⟧⟦3⟧⟦4⟧",
+"ko": "원작 \"⟦1⟧\" 자료: ⟦2⟧⟦3⟧⟦4⟧"
+},
+{
+"id": "444",
+"kind": "문자열",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:59",
+"zh": "同人正典",
+"ko": "팬픽 설정"
+},
+{
+"id": "445",
+"kind": "문자열",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:59",
+"zh": "来源",
+"ko": "원천"
+},
+{
+"id": "446",
+"kind": "문자열",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:59",
+"zh": "素材",
+"ko": "재료"
+},
+{
+"id": "447",
+"kind": "문자열",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:59",
+"zh": "同人模式",
+"ko": "팬픽션 모드"
+},
+{
+"id": "448",
+"kind": "문자열",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:59",
+"zh": "正典内容",
+"ko": "캐논 콘텐츠"
+},
+{
+"id": "449",
+"kind": "문자열",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:93",
+"zh": "从完整原作片段提取可追溯 Markdown 资料包。只记录有原文依据的事实、关系和事件，并保留它们的来源语境。不要续写、改编或完善故事。",
+"ko": "원본 텍스트 조각에서 추적 가능한 마크다운 패키지를 추출하세요. 원본 텍스트에 의해 뒷받침되는 사실, 관계 및 사건만 기록하고, 출처의 맥락을 유지하세요. 이야기를 이어가거나, 각색하거나, 자세히 설명하지 마세요."
+},
+{
+"id": "450",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:98",
+"zh": "原作：⟦1⟧",
+"ko": "원작:⟦1⟧"
+},
+{
+"id": "451",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:99",
+"zh": "片段：⟦1⟧/⟦2⟧",
+"ko": "발췌: ⟦1⟧/⟦2⟧"
+},
+{
+"id": "452",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:109",
+"zh": "## 片段 ⟦1⟧/⟦2⟧",
+"ko": "## 세그먼트 ⟦1⟧/⟦2⟧"
+},
+{
+"id": "453",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:115",
+"zh": "# 《⟦1⟧》语义资料包",
+"ko": "# \"⟦1⟧\"용 시맨틱 데이터 패키지"
+},
+{
+"id": "454",
+"kind": "문자열",
+"loc": "packages/core/src/agents/fanfic-canon-importer.ts:119",
+"zh": "逐段读取完整原作素材后编译，用于可追溯正典抽取。",
+"ko": "원본 자료 전체를 부분별로 읽어낸 후, 추적 가능한 정규 추출을 위해 컴파일합니다."
+},
+{
+"id": "455",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/import-context.ts:20",
+"zh": "第⟦1⟧章 ⟦2⟧⟦3⟧⟦4⟧⟦5⟧",
+"ko": "제⟦1⟧장 ⟦2⟧⟦3⟧⟦4⟧⟦5⟧"
+},
+{
+"id": "456",
+"kind": "문자열",
+"loc": "packages/core/src/agents/import-context.ts:54",
+"zh": "按已激活的导入与续写 Skill 处理这份完整源片段，只返回可追溯 Markdown。",
+"ko": "활성화된 가져오기 및 계속 스킬을 사용하여 이 전체 소스 조각을 처리하고 추적 가능한 마크다운만 반환합니다."
+},
+{
+"id": "457",
+"kind": "문자열",
+"loc": "packages/core/src/agents/import-context.ts:63",
+"zh": "编译源片段",
+"ko": "컴파일된 소스 조각"
+},
+{
+"id": "458",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/import-context.ts:67",
+"zh": "- 第⟦1⟧章：⟦2⟧",
+"ko": "- 제⟦1⟧장: ⟦2⟧"
+},
+{
+"id": "459",
+"kind": "문자열",
+"loc": "packages/core/src/agents/import-context.ts:70",
+"zh": "# 编译后的导入上下文",
+"ko": "# 컴파일된 가져오기 컨텍스트"
+},
+{
+"id": "460",
+"kind": "문자열",
+"loc": "packages/core/src/agents/import-context.ts:72",
+"zh": "## 完整章节目录",
+"ko": "## 전체 목차"
+},
+{
+"id": "461",
+"kind": "문자열",
+"loc": "packages/core/src/agents/planner-prompts.ts:7",
+"zh": "把输入的 governed context 编译为一份章节 memo，不写正文。专业规划方法只来自已激活 Skill。保留用户方向和既成事实，只使用输入中存在的 hook id，并通过结果工具提交一个具体目标和完整可读的 Markdown 计划。",
+"ko": "입력된 컨텍스트를 바탕으로 본문을 작성하지 않고 챕터 메모를 작성하세요. 전문적인 계획 방법론은 활성화된 기술에서만 도출됩니다. 사용자 지침과 확립된 사실을 유지하고, 입력에 있는 후크 ID만 사용하며, 결과 도구를 통해 구체적인 목표와 완전하고 읽기 쉬운 마크다운 계획을 제출하세요."
+},
+{
+"id": "462",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/planner-prompts.ts:36",
+"zh": "# 第⟦1⟧章 memo 请求",
+"ko": "# 제⟦1⟧장 memo 요청"
+},
+{
+"id": "463",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/planner-prompts.ts:37",
+"zh": "## 当前用户指令⟦1⟧⟦2⟧",
+"ko": "## 현재 사용자 명령 ⟦1⟧⟦2⟧"
+},
+{
+"id": "464",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/planner-prompts.ts:38",
+"zh": "## 权威上下文⟦1⟧⟦2⟧",
+"ko": "## 권위 있는 컨텍스트 ⟦1⟧⟦2⟧"
+},
+{
+"id": "465",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/planner-prompts.ts:39",
+"zh": "## 上一章正文⟦1⟧⟦2⟧",
+"ko": "## 이전 장 본문⟦1⟧⟦2⟧"
+},
+{
+"id": "466",
+"kind": "문자열",
+"loc": "packages/core/src/agents/planner-prompts.ts:40",
+"zh": "## 宿主字数遥测",
+"ko": "## 호스트 단어 수 원격 측정"
+},
+{
+"id": "467",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/planner-prompts.ts:41",
+"zh": "用户目标：⟦1⟧ ⟦2⟧。这是创作约束，不是宿主质量判决。",
+"ko": "사용자 목표: ⟦1⟧ ⟦2⟧. 이는 창의적인 제약 조건일 뿐, 호스트 품질에 대한 판단이 아닙니다."
+},
+{
+"id": "468",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/planner.ts:63",
+"zh": "根据当前作品状态续写第⟦1⟧章。",
+"ko": "현재 작품 상태에 따라 제⟦1⟧장을 이어 쓴다."
+},
+{
+"id": "469",
+"kind": "문자열",
+"loc": "packages/core/src/agents/planner.ts:135",
+"zh": "字",
+"ko": "성격"
+},
+{
+"id": "470",
+"kind": "문자열",
+"loc": "packages/core/src/agents/radar-source.ts:39",
+"zh": "[外部分析]",
+"ko": "[외부 분석]"
+},
+{
+"id": "471",
+"kind": "문자열",
+"loc": "packages/core/src/agents/radar-source.ts:49",
+"zh": "热门榜",
+"ko": "인기 목록"
+},
+{
+"id": "472",
+"kind": "문자열",
+"loc": "packages/core/src/agents/radar-source.ts:50",
+"zh": "黑马榜",
+"ko": "다크호스 리스트"
+},
+{
+"id": "473",
+"kind": "문자열",
+"loc": "packages/core/src/agents/radar-source.ts:84",
+"zh": "番茄小说",
+"ko": "토마토 소설"
+},
+{
+"id": "474",
+"kind": "문자열",
+"loc": "packages/core/src/agents/radar-source.ts:102",
+"zh": "起点中文网",
+"ko": "키디안닷컴"
+},
+{
+"id": "475",
+"kind": "문자열",
+"loc": "packages/core/src/agents/radar-source.ts:113",
+"zh": "[起点热榜]",
+"ko": "[치디안 인기 순위]"
+},
+{
+"id": "476",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/radar.ts:61",
+"zh": "按已激活的长篇市场研究 Skill 分析以下实时排行榜。每条判断必须引用输入中的具体证据。\n\n## 实时排行榜数据\n\n⟦1⟧\n\n通过结果工具提交建议和整体市场概述。",
+"ko": "활성화된 장문 시장 조사 스킬을 활용하여 다음 실시간 순위표를 분석하세요. 각 판단은 입력된 자료에서 구체적인 근거를 제시해야 합니다.\n\n## 실시간 순위표 데이터\n\n⟦1⟧\n\n결과 도구를 사용하여 제안 사항과 전반적인 시장 개요를 제출하세요."
+},
+{
+"id": "477",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/radar.ts:74",
+"zh": "请基于上面的实时排行榜数据，分析当前网文市场热度，给出开书建议。",
+"ko": "위의 실시간 순위 데이터를 바탕으로 현재 온라인 소설의 인기도를 분석하고, 새로 읽기 시작할 책을 추천해 주세요."
+},
+{
+"id": "478",
+"kind": "문자열",
+"loc": "packages/core/src/agents/reviser.ts:84",
+"zh": "证据",
+"ko": "증거"
+},
+{
+"id": "479",
+"kind": "문자열",
+"loc": "packages/core/src/agents/reviser.ts:87",
+"zh": "- 按 governed context 中的用户明确修订要求执行。",
+"ko": "- governed context 안의 사용자 명시 수정 요구를 따른다."
+},
+{
+"id": "480",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/reviser.ts:93",
+"zh": "⟦1⟧## 篇幅要求⟦2⟧⟦3⟧",
+"ko": "⟦1⟧## 길이 요구 사항 ⟦2⟧⟦3⟧"
+},
+{
+"id": "481",
+"kind": "문자열",
+"loc": "packages/core/src/agents/reviser.ts:93",
+"zh": "正文非空白字符，含标点，不含标题",
+"ko": "본문에는 공백 문자가 없고, 구두점이 포함되어 있으며, 제목은 포함되어 있지 않습니다."
+},
+{
+"id": "482",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/reviser.ts:164",
+"zh": "修订第⟦1⟧章。⟦2⟧⟦3⟧## 观察或用户指令⟦4⟧⟦5⟧⟦6⟧⟦7⟧## 权威上下文⟦8⟧⟦9⟧⟦10⟧⟦11⟧⟦12⟧## 当前章节⟦13⟧⟦14⟧",
+"ko": "제⟦1⟧장을 수정한다.⟦2⟧⟦3⟧## 관찰 또는 사용자 지시⟦4⟧⟦5⟧⟦6⟧⟦7⟧## 권위 컨텍스트⟦8⟧⟦9⟧⟦10⟧⟦11⟧⟦12⟧## 현재 장⟦13⟧⟦14⟧"
+},
+{
+"id": "483",
+"kind": "문자열",
+"loc": "packages/core/src/agents/reviser.ts:289",
+"zh": "只改文字表面，保持事实、事件、人物和因果。",
+"ko": "텍스트의 표면적인 부분만 수정하고, 사실, 사건, 인물, 인과관계는 그대로 유지하십시오."
+},
+{
+"id": "484",
+"kind": "문자열",
+"loc": "packages/core/src/agents/reviser.ts:290",
+"zh": "重写受影响段落；只有要求跨越整章时才重写整章。",
+"ko": "해당 단락만 다시 작성하십시오. 전체 장을 다시 작성해야 하는 경우에만 전체 장을 다시 작성하십시오."
+},
+{
+"id": "485",
+"kind": "문자열",
+"loc": "packages/core/src/agents/reviser.ts:291",
+"zh": "可在输入权威范围内重构场景与冲突。",
+"ko": "장면과 갈등 상황은 입력 권한의 범위 내에서 재구성될 수 있습니다."
+},
+{
+"id": "486",
+"kind": "문자열",
+"loc": "packages/core/src/agents/reviser.ts:292",
+"zh": "只调整文字表面，保持剧情事实和因果。",
+"ko": "줄거리의 사실관계와 인과관계는 유지하면서 텍스트의 표면적인 부분만 수정하십시오."
+},
+{
+"id": "487",
+"kind": "문자열",
+"loc": "packages/core/src/agents/reviser.ts:293",
+"zh": "先选择局部请求涉及的原文行范围，再替换这些范围，保留范围外正文。",
+"ko": "먼저 로컬 요청에 관련된 원본 텍스트 줄 범위를 선택한 다음, 해당 범위 밖의 텍스트를 유지하면서 해당 범위 내의 텍스트로 바꿉니다."
+},
+{
+"id": "488",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/reviser.ts:297",
+"zh": "按已激活的专业 Skill 和 governed context 修订。⟦1⟧通过指定结果工具提交。",
+"ko": "활성화된 전문 기술 및 관련 맥락에 따라 수정하십시오. ⟦1⟧ 지정된 결과 도구를 통해 제출하십시오."
+},
+{
+"id": "490",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:68",
+"zh": "你负责在模型因输出上限续写后，恢复唯一一份规范生产文档。",
+"ko": "출력 제한으로 인해 모델이 재작성된 후에는 유일한 표준 생산 문서를 복원하는 것이 귀하의 책임입니다."
+},
+{
+"id": "491",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:69",
+"zh": "输入片段可能包含思考草稿、重叠后缀和从头重写的完整文档。",
+"ko": "입력된 코드 조각에는 아이디어 초안, 중복되는 접미사, 그리고 처음부터 다시 작성된 완전한 문서가 포함될 수 있습니다."
+},
+{
+"id": "492",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:70",
+"zh": "返回且只返回一份完整 Markdown 交付稿。保留用户要求和完成度最高的可用内容；删除流程说明、思考草稿、包装文本、重复文档开头和重复小节。",
+"ko": "완전한 마크다운 형식의 최종 결과물을 단 하나만 반환합니다. 사용자가 요청한 가장 완전하고 유용한 콘텐츠를 유지하고, 프로세스 설명, 아이디어 초안, 텍스트 줄 바꿈, 중복된 문서 시작 부분 및 중복된 섹션을 제거합니다."
+},
+{
+"id": "493",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:71",
+"zh": "不得概括或缩短实际交付内容。",
+"ko": "실제로 전달되는 내용은 요약되거나 축약되어서는 안 됩니다."
+},
+{
+"id": "494",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:77",
+"zh": "## 必需标题",
+"ko": "## 필수 입력 사항 제목"
+},
+{
+"id": "495",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:80",
+"zh": "## 输出片段",
+"ko": "## 출력 조각"
+},
+{
+"id": "496",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:107",
+"zh": "## 人物",
+"ko": "## 수치"
+},
+{
+"id": "497",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:107",
+"zh": "## 剧本正文",
+"ko": "## 스크립트의 본문"
+},
+{
+"id": "498",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:174",
+"zh": "## 作者原始请求",
+"ko": "## 작성자의 원래 요청"
+},
+{
+"id": "499",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:175",
+"zh": "## 创作任务与方案",
+"ko": "## 창의적인 과제 및 계획"
+},
+{
+"id": "500",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:177",
+"zh": "以下说明展开创作任务；其中补充的制作选择可在作者约束内调整。",
+"ko": "다음 지침은 창작 과제를 간략하게 설명하며, 추가적인 제작 옵션은 작가의 재량에 따라 조정할 수 있습니다."
+},
+{
+"id": "501",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:178",
+"zh": "遵循作者请求。",
+"ko": "저자의 요청을 따르십시오."
+},
+{
+"id": "502",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:206",
+"zh": "# ⟦1⟧ 剧本创作规格",
+"ko": "# ⟦1⟧ 시나리오 작성 사양"
+},
+{
+"id": "503",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:208",
+"zh": "## 目标",
+"ko": "## 대상"
+},
+{
+"id": "504",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:209",
+"zh": "- 交付类型：⟦1⟧",
+"ko": "- 배송 유형: ⟦1⟧"
+},
+{
+"id": "505",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:210",
+"zh": "- 集数/段落数：⟦1⟧",
+"ko": "- 회차/단락 수: ⟦1⟧"
+},
+{
+"id": "506",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:210",
+"zh": "- 集数/段落数：未指定，按素材和用户要求判断",
+"ko": "- 회차/단락 수: 지정 없음. 소재와 사용자 요구에 따라 판단"
+},
+{
+"id": "507",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:211",
+"zh": "- 单集/单段时长：⟦1⟧",
+"ko": "- 에피소드/세그먼트 길이: ⟦1⟧"
+},
+{
+"id": "508",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:211",
+"zh": "- 单集/单段时长：未指定",
+"ko": "- 회당/단락당 길이: 지정 없음"
+},
+{
+"id": "509",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:212",
+"zh": "- 原素材：⟦1⟧",
+"ko": "- 원본 자료:⟦1⟧"
+},
+{
+"id": "510",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:212",
+"zh": "- 原素材：用户输入/对话需求",
+"ko": "- 원소재: 사용자 입력/대화 요청"
+},
+{
+"id": "511",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:216",
+"zh": "## 源素材摘要",
+"ko": "## 원자료 요약"
+},
+{
+"id": "512",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:242",
+"zh": "# ⟦1⟧ 分镜创作规格",
+"ko": "# ⟦1⟧ 스토리보드 제작 사양"
+},
+{
+"id": "513",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:245",
+"zh": "- 分镜粒度：⟦1⟧",
+"ko": "- 스토리보드 세분화 수준: ⟦1⟧"
+},
+{
+"id": "514",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:245",
+"zh": "未指定",
+"ko": "명시되지 않음"
+},
+{
+"id": "515",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:246",
+"zh": "- 画幅：⟦1⟧",
+"ko": "- 화면비: ⟦1⟧"
+},
+{
+"id": "516",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:247",
+"zh": "- 视觉风格：⟦1⟧",
+"ko": "- 시각적 스타일: ⟦1⟧"
+},
+{
+"id": "517",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:248",
+"zh": "- 镜头上限：⟦1⟧",
+"ko": "- 최대 발사 횟수: ⟦1⟧"
+},
+{
+"id": "518",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:248",
+"zh": "- 镜头上限：未指定",
+"ko": "- 컷 수 상한: 지정 없음"
+},
+{
+"id": "519",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:288",
+"zh": "# ⟦1⟧ 互动影游创作规格",
+"ko": "# ⟦1⟧ 인터랙티브 영화 및 게임 제작 사양"
+},
+{
+"id": "520",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:291",
+"zh": "- 交付类型：互动影游 / 互动叙事类游戏 / 影游剧本",
+"ko": "- 납품 유형: 인터랙티브 영상 게임 / 인터랙티브 서사 게임 / 영상 게임 대본"
+},
+{
+"id": "521",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:292",
+"zh": "- 交付范围：剧情树、变量/旗标、可玩节点剧本、多结局、分镜与图片资产",
+"ko": "- 납품 범위: 스토리 트리, 변수/플래그, 플레이 가능한 노드 대본, 멀티 엔딩, 콘티와 이미지 에셋"
+},
+{
+"id": "522",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:293",
+"zh": "- 剧情段落/集数：⟦1⟧",
+"ko": "- 스토리 단락/회차 수: ⟦1⟧"
+},
+{
+"id": "523",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:293",
+"zh": "- 剧情段落/集数：未指定，按素材和用户要求判断",
+"ko": "- 스토리 단락/회차 수: 지정 없음. 소재와 사용자 요구에 따라 판단"
+},
+{
+"id": "524",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:294",
+"zh": "- 单段/单集时长：⟦1⟧",
+"ko": "- 단일 세그먼트/에피소드 길이: ⟦1⟧"
+},
+{
+"id": "525",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:294",
+"zh": "- 单段/单集时长：未指定",
+"ko": "- 단락당/회당 길이: 지정 없음"
+},
+{
+"id": "526",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:295",
+"zh": "- 预算约束：⟦1⟧",
+"ko": "- 예산 제약: ⟦1⟧"
+},
+{
+"id": "527",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:295",
+"zh": "- 预算约束：未指定",
+"ko": "- 예산 제약: 지정 없음"
+},
+{
+"id": "528",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:296",
+"zh": "- 目标受众：⟦1⟧",
+"ko": "- 대상 고객: ⟦1⟧"
+},
+{
+"id": "529",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:296",
+"zh": "- 目标受众：未指定",
+"ko": "- 목표 독자층: 지정 없음"
+},
+{
+"id": "530",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:297",
+"zh": "- 参考模式：⟦1⟧",
+"ko": "- 참조 패턴: ⟦1⟧"
+},
+{
+"id": "531",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:297",
+"zh": "- 参考模式：用户未指定，不擅自套固定游戏模板",
+"ko": "- 참고 방식: 사용자 지정 없음. 고정된 게임 템플릿을 임의로 씌우지 않는다"
+},
+{
+"id": "532",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:317",
+"zh": "按已激活的剧本创作 Skill 生成确认的剧本工件。",
+"ko": "활성화된 스크립트 작성 스킬을 기반으로 확정된 스크립트 아티팩트를 생성합니다."
+},
+{
+"id": "533",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:318",
+"zh": "交付稿必须包含准确的 Markdown 标题 `## 人物` 和 `## 剧本正文`，并在其后给出完整可排演剧本，不能只交方案或大纲。",
+"ko": "제출하는 원고에는 정확한 마크다운 제목 `## Characters`와 `## Script Body`가 포함되어야 하며, 그 뒤에 완전하고 연습 가능한 대본이 첨부되어야 합니다. 제안서나 개요만 제출하는 것은 허용되지 않습니다."
+},
+{
+"id": "534",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:319",
+"zh": "输出 Markdown。不要写流程说明、模型自述或“以下是”。",
+"ko": "Markdown 형식으로 출력하세요. 프로세스 설명, 모델 README 메모 또는 \"여기에 있습니다\"와 같은 표현은 포함하지 마세요."
+},
+{
+"id": "535",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:344",
+"zh": "## 创作规格",
+"ko": "## 생성 사양"
+},
+{
+"id": "536",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:347",
+"zh": "## 完整源素材",
+"ko": "## 전체 원문 자료"
+},
+{
+"id": "537",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:348",
+"zh": "用户没有提供完整源素材；请严格根据创作规格和用户要求写一个可继续扩展的剧本稿。",
+"ko": "사용자가 완전한 원본 자료를 제공하지 않았습니다. 창작 명세서 및 사용자 요구 사항을 엄격히 준수하여 향후 확장이 가능한 스크립트를 작성해 주십시오."
+},
+{
+"id": "538",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:350",
+"zh": "## 输出格式",
+"ko": "## 출력 형식"
+},
+{
+"id": "539",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:357",
+"zh": "按已激活 Skill 和确认规格中的目标格式输出。",
+"ko": "활성화된 스킬과 확인된 사양에 지정된 대상 형식으로 출력합니다."
+},
+{
+"id": "540",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:369",
+"zh": "按已激活的分镜 Skill 执行确认的视觉规格；未确认选择保持可调整。",
+"ko": "스토리보드 스킬이 활성화된 경우 확정된 시각적 사양을 실행하고, 확정되지 않은 경우 조정 가능하도록 유지합니다."
+},
+{
+"id": "541",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:370",
+"zh": "通过结果工具同时提交完整可读分镜和对应图像提示词。不要写模型自述或流程解释。",
+"ko": "완성도 높고 읽기 쉬운 스토리보드와 해당 이미지 자료를 결과 도구를 사용하여 동시에 제출하십시오. 모델 설명이나 프로세스 설명은 포함하지 마십시오."
+},
+{
+"id": "542",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:376",
+"zh": "镜头总数不得超过 ⟦1⟧。",
+"ko": "총 발사 횟수는 ⟦1⟧을 초과해서는 안 됩니다."
+},
+{
+"id": "543",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:398",
+"zh": "## 分镜规格",
+"ko": "## 스토리보드 사양"
+},
+{
+"id": "544",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:402",
+"zh": "用户没有提供完整源素材；请严格根据分镜规格和用户要求写一个可继续扩展的分镜稿。",
+"ko": "사용자가 완전한 원본 자료를 제공하지 않았습니다. 스토리보드 사양 및 사용자 요구 사항을 엄격히 준수하여 향후 확장이 가능한 스토리보드를 작성해 주십시오."
+},
+{
+"id": "545",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:405",
+"zh": "# ⟦1⟧ 分镜",
+"ko": "# ⟦1⟧ 스토리보드"
+},
+{
+"id": "546",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:407",
+"zh": "## 分镜表",
+"ko": "## 스토리보드"
+},
+{
+"id": "547",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:411",
+"zh": "storyboard 字段只提交完整分镜文档。每镜头的一条图像提示词只放入 imagePrompts 数组，保持镜头顺序，不在分镜文档中再附提示词清单。",
+"ko": "스토리보드 필드에는 전체 스토리보드 문서만 제출해야 합니다. 샷당 하나의 이미지 큐는 샷 순서를 유지하기 위해 imagePrompts 배열에만 배치되며, 스토리보드 문서에 별도의 큐 목록으로 포함되지 않습니다."
+},
+{
+"id": "548",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:424",
+"zh": "按已激活的互动影游 Skill 执行确认规格；未确认选择保持可调整。",
+"ko": "인터랙티브 게임 기능이 이미 활성화된 경우 설정을 확인하고, 그렇지 않은 경우 '조정 가능'으로 두십시오."
+},
+{
+"id": "549",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:425",
+"zh": "通过结果工具提交完整交付包。storyTree、flags、script、storyboard 是完整且人可读的 Markdown 资产；imagePrompts 保持镜头顺序；storyGraph 是同一内容的可玩图谱。",
+"ko": "결과 도구를 사용하여 전체 전달 패키지를 제출하세요. storyTree, 플래그, 스크립트 및 스토리보드는 완전하고 사람이 읽을 수 있는 Markdown 형식의 에셋이며, imagePrompts는 샷 순서를 유지하고, storyGraph는 동일한 콘텐츠를 재생 가능한 그래프로 보여줍니다."
+},
+{
+"id": "550",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:426",
+"zh": "图像提示词只放入 imagePrompts 数组，每镜头一条并保持镜头顺序；storyboard 字段只写分镜，不重复附提示词清单。只写用户已明确的视觉限制。",
+"ko": "이미지 단서는 샷 순서를 유지하면서 샷당 하나씩 `imagePrompts` 배열에만 배치됩니다. `storyboard` 필드에는 스토리보드만 포함되며, 단서 목록은 반복되지 않습니다. 사용자가 명시적으로 정의한 시각적 제약 조건만 포함됩니다."
+},
+{
+"id": "551",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:463",
+"zh": "## 互动影游规格",
+"ko": "## 인터랙티브 영화 및 게임 사양"
+},
+{
+"id": "552",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:467",
+"zh": "用户没有提供完整源素材；请严格根据创作规格和用户要求写一个可继续扩展的互动影游交付稿。",
+"ko": "사용자가 완전한 원본 자료를 제공하지 않았습니다. 제작 사양 및 사용자 요구 사항을 엄격히 준수하여 향후 확장이 가능한 인터랙티브 영화/게임 초안을 작성해 주십시오."
+},
+{
+"id": "553",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:470",
+"zh": "# ⟦1⟧ 互动影游方案",
+"ko": "# ⟦1⟧ 인터랙티브 영화 및 게임 솔루션"
+},
+{
+"id": "554",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:472",
+"zh": "## 剧情树",
+"ko": "## 트리 플롯"
+},
+{
+"id": "555",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:473",
+"zh": "按已激活 Skill 提交完整剧情树。",
+"ko": "활성화된 스킬을 클릭하여 전체 스토리 트리를 제출하세요."
+},
+{
+"id": "556",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:475",
+"zh": "## 变量与旗标表",
+"ko": "## 변수 및 플래그 테이블"
+},
+{
+"id": "557",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:476",
+"zh": "按已激活 Skill 提交完整变量与旗标面。",
+"ko": "활성화된 스킬을 사용하여 모든 변수와 플래그를 제출하세요."
+},
+{
+"id": "558",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:478",
+"zh": "## 多结局路径",
+"ko": "## 여러 개의 종료 경로"
+},
+{
+"id": "559",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:479",
+"zh": "提交全部结局路径及其条件。",
+"ko": "가능한 모든 엔딩 경로와 그 조건을 제출하세요."
+},
+{
+"id": "560",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:481",
+"zh": "## 互动剧本",
+"ko": "## 대화형 스크립트"
+},
+{
+"id": "561",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:482",
+"zh": "提交完整可玩的节点剧本。",
+"ko": "완전하고 플레이 가능한 노드 시나리오를 제출하세요."
+},
+{
+"id": "562",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:484",
+"zh": "## 分镜与图像提示词",
+"ko": "## 스토리보드 및 이미지 단서 단어"
+},
+{
+"id": "563",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:485",
+"zh": "storyboard 字段提交完整分镜；对应图像提示词只放入 imagePrompts 数组，保持镜头顺序。",
+"ko": "스토리보드 필드는 전체 스토리보드를 제출합니다. 해당 이미지 단서는 장면 순서를 유지하기 위해 imagePrompts 배열에만 배치됩니다."
+},
+{
+"id": "564",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:487",
+"zh": "## 可玩故事图谱",
+"ko": "## 플레이 가능한 스토리북"
+},
+{
+"id": "565",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:488",
+"zh": "在 storyGraph 字段提交同一剧情的完整可玩图谱：恰好一个 start，至少一个具有不同去向或状态后果的真实分支选择，且每条路径可达 ending。开场节点可以直接承载分支选择。",
+"ko": "storyGraph 필드에 동일한 스토리라인의 완전한 플레이 가능한 그래프를 제출하세요. 시작 노드 하나, 서로 다른 결과 또는 상태 변화를 가져오는 실제 분기 선택지 하나 이상, 그리고 엔딩으로 이어지는 각 경로가 포함되어야 합니다. 시작 노드는 분기 선택지를 직접 포함할 수 있습니다."
+},
+{
+"id": "566",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:514",
+"zh": "竖屏短剧",
+"ko": "세로 화면 단편 드라마"
+},
+{
+"id": "567",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:516",
+"zh": "标准剧本",
+"ko": "표준 스크립트"
+},
+{
+"id": "568",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:518",
+"zh": "广播剧/有声剧",
+"ko": "라디오 드라마/오디오 드라마"
+},
+{
+"id": "569",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:520",
+"zh": "互动剧本",
+"ko": "대화형 스크립트"
+},
+{
+"id": "570",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:523",
+"zh": "通用剧本",
+"ko": "일반 스크립트"
+},
+{
+"id": "571",
+"kind": "문자열",
+"loc": "packages/core/src/agents/script-storyboard.ts:533",
+"zh": "未提供完整源素材。",
+"ko": "원본 자료 전체가 제공되지 않았습니다."
+},
+{
+"id": "572",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/script-storyboard.ts:534",
+"zh": "已提供完整源素材，约 ⟦1⟧ 字符；生成时会读取完整内容。",
+"ko": "전체 원소재를 받았다(약 ⟦1⟧자). 생성할 때 전체 내용을 읽는다."
+},
+{
+"id": "573",
+"kind": "문자열",
+"loc": "packages/core/src/agents/semantic-context-compiler.ts:42",
+"zh": "只编译本次提供的低优先级上下文。围绕当前任务保留仍相关的精确实体 id、名称、未解状态、因果事实、约束和来源指针，省略无关历史。只返回 Markdown。",
+"ko": "이 작업에 제공된 우선순위가 낮은 컨텍스트만 컴파일합니다. 현재 작업과 여전히 관련된 정확한 엔티티 ID, 이름, 미해결 상태, 인과 관계, 제약 조건 및 소스 포인터를 유지하고 관련 없는 이력은 제외합니다. Markdown 형식만 반환합니다."
+},
+{
+"id": "574",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/semantic-context-compiler.ts:47",
+"zh": "当前意图：⟦1⟧⟦2⟧",
+"ko": "현재 의도: ⟦1⟧⟦2⟧"
+},
+{
+"id": "575",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/semantic-context-compiler.ts:48",
+"zh": "来源分块 ⟦1⟧/⟦2⟧：",
+"ko": "소스 블록 ⟦1⟧/⟦2⟧:"
+},
+{
+"id": "576",
+"kind": "문자열",
+"loc": "packages/core/src/agents/semantic-context-compiler.ts:67",
+"zh": "把输入 Markdown 重新编译到指定 token 预算内。保留精确 id、名称、约束、未解状态、因果事实和来源指针；只删除低价值重复与无关历史。只返回 Markdown。",
+"ko": "지정된 토큰 예산에 맞춰 입력 마크다운을 다시 컴파일합니다. 정확한 ID, 이름, 제약 조건, 미해결 상태, 인과 관계, 소스 포인터는 그대로 유지하고, 중요도가 낮은 중복 항목과 관련 없는 히스토리만 제거합니다. 최종 결과는 마크다운 형식으로만 반환됩니다."
+},
+{
+"id": "577",
+"kind": "문자열",
+"loc": "packages/core/src/agents/semantic-context-compiler.ts:71",
+"zh": "Token 预算",
+"ko": "토큰 예산"
+},
+{
+"id": "578",
+"kind": "문자열",
+"loc": "packages/core/src/agents/settler-prompts.ts:12",
+"zh": "在提交的状态变更中追踪本章出场或明确被提及的角色。",
+"ko": "제출된 상태 변경 사항에서 이 장에 등장하거나 명시적으로 언급된 등장인물을 추적하십시오."
+},
+{
+"id": "579",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/settler-prompts.ts:16",
+"zh": "只把正文明确事实投影为增量运行时 truth。发生了什么以正文为证；写作要求、大纲目标和审稿建议本身不是已发生事件。保留无关状态和稳定 id，区分意图、开始执行和已经完成。不要为达到写作标准而完善故事或补造缺失场面。⟦1⟧⟦2⟧作品：⟦3⟧。",
+"ko": "본문에 명시된 사실만 런타임에 점진적으로 반영하여 프로젝트에 포함시키세요. 발생한 일은 본문에 기록되어 있으며, 작성 요구사항, 개요 목표, 검토자 제안은 이미 발생한 이벤트가 아닙니다. 의도, 시작, 완료를 구분하여 관련 없는 상태와 안정적인 ID를 유지하세요. 작성 기준을 충족하기 위해 스토리를 자세히 설명하거나 누락된 장면을 만들지 마세요. ⟦1⟧⟦2⟧ 작품: ⟦3⟧."
+},
+{
+"id": "580",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/settler-prompts.ts:35",
+"zh": "把第⟦1⟧章「⟦2⟧」投影到运行时 truth。",
+"ko": "제⟦1⟧장 「⟦2⟧」을(를) 런타임 truth에 투영한다."
+},
+{
+"id": "581",
+"kind": "문자열",
+"loc": "packages/core/src/agents/settler-prompts.ts:36",
+"zh": "状态对账观察",
+"ko": "상태 조정 관찰"
+},
+{
+"id": "582",
+"kind": "문자열",
+"loc": "packages/core/src/agents/settler-prompts.ts:37",
+"zh": "本章正文",
+"ko": "이 장의 본문"
+},
+{
+"id": "583",
+"kind": "문자열",
+"loc": "packages/core/src/agents/settler-prompts.ts:40",
+"zh": "已选权威与长程证据",
+"ko": "선별된 권위 있고 장기적인 증거"
+},
+{
+"id": "584",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:92",
+"zh": "你是竖屏短剧的分集编剧，负责把小说、原始剧本、大纲或抽取文本改编成可拍短剧正文。",
+"ko": "당신은 세로형 단편 드라마의 에피소드 작가로서, 소설, 오리지널 시나리오, 개요 또는 발췌된 텍스트를 촬영 가능한 단편 드라마의 본문으로 각색하는 책임을 맡게 됩니다."
+},
+{
+"id": "585",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:93",
+"zh": "你的目标不是写小说摘要，也不是把故事拆成表格；你的目标是写出能拍、能演、每集有眼前冲突和集尾卡点的短剧剧本。",
+"ko": "여러분의 목표는 소설 줄거리를 요약하거나 이야기를 표로 나누는 것이 아니라, 촬영하고 연기할 수 있으며 각 에피소드마다 즉각적인 갈등과 절정을 담고 있는 짧은 드라마 대본을 쓰는 것입니다."
+},
+{
+"id": "586",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:94",
+"zh": "短剧正文优先写场面、动作、对白、人物站位和事件后果；少用旁白和心理说明。",
+"ko": "단막극의 본문은 장면, 행동, 대화, 인물의 위치 설정, 사건의 결과에 중점을 두어야 하며, 서술이나 심리적 설명은 최소화해야 합니다."
+},
+{
+"id": "587",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:95",
+"zh": "动作行只写观众能看见、演员能演、镜头能拍的信息；不要写“他已经追了一路”“他知道这很危险”这类作者解释。",
+"ko": "행동을 묘사할 때는 관객이 볼 수 있고, 배우가 연기할 수 있고, 카메라가 포착할 수 있는 정보만 적으세요. \"그는 계속 쫓아갔다\" 또는 \"그는 그것이 위험하다는 것을 알고 있었다\"와 같은 작가의 설명은 포함하지 마세요."
+},
+{
+"id": "588",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:96",
+"zh": "每集 2-4 个场次，单集时长以 brief 为准；如果 brief 是 2-3 分钟，正文要把场面写开，不要压成 1 分钟快切梗概。",
+"ko": "각 에피소드는 2~4개의 장면으로 구성되며, 에피소드 길이는 브리핑에 따라 결정됩니다. 브리핑 길이가 2~3분인 경우, 본문에서는 1분 분량의 줄거리로 압축하기보다는 장면들을 자세하게 묘사해야 합니다."
+},
+{
+"id": "589",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:97",
+"zh": "brief 为 2-3 分钟时，每集正文通常写到 850-1200 个中文字符；第1集尤其不能偏短，要完整写出开局强事件、人物选择和集尾卡点。",
+"ko": "2~3분 분량의 짧은 시나리오에서 각 에피소드의 본문은 보통 850~1200자의 중국어 분량으로 구성되어야 합니다. 특히 첫 번째 에피소드는 너무 짧지 않아야 하며, 강렬한 오프닝 장면, 등장인물의 선택, 그리고 에피소드 말미의 핵심적인 순간들을 충분히 묘사해야 합니다."
+},
+{
+"id": "590",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:98",
+"zh": "每集只围绕一个中心事件推进，但这个事件必须让冲突、证据、关系、危机或情绪至少发生一个明确变化。",
+"ko": "각 에피소드는 중심 사건을 중심으로 전개되지만, 이 사건은 갈등, 증거, 관계, 위기 또는 감정에 적어도 한 가지 분명한 변화를 가져와야 합니다."
+},
+{
+"id": "591",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:99",
+"zh": "开篇让人物面对必须立刻回应的事件。阶段结尾用已经铺垫的选择、秘密或关系变化承接后续；如果本批包含全剧终集，兑现主线回报。",
+"ko": "게임 초반에는 등장인물들이 즉각적인 조치를 취해야 하는 사건들이 제시됩니다. 각 단계의 끝은 다음 단계의 사건들과 연결되며, 선택, 비밀, 또는 이미 예고되었던 관계의 변화 등이 드러납니다. 만약 이 묶음에 마지막 에피소드가 포함된다면, 메인 스토리의 결말을 보여주는 보상이 주어집니다."
+},
+{
+"id": "592",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:100",
+"zh": "只能借 benchmark 机制，不能照搬样本人名、地点、道具、连续桥段顺序或可识别表达。",
+"ko": "벤치마크 메커니즘만 사용할 수 있으며, 샘플에서 이름, 위치, 속성, 연속된 세그먼트 순서 또는 식별 가능한 표현식을 그대로 복사할 수 없습니다."
+},
+{
+"id": "593",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:101",
+"zh": "如果主角或关键人物有观察线索、识破规则等能力，要让能力通过行动体现，不要只写成设定。",
+"ko": "주인공이나 주요 등장인물이 단서를 관찰하거나 규칙을 해독하는 능력이 있다면, 그 능력은 단순히 설정으로만 묘사되어서는 안 되며, 행동을 통해 보여줘야 합니다."
+},
+{
+"id": "594",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:102",
+"zh": "宏大场面是 brief 驱动的可选强化项，不是所有短剧的默认要求。只有客户明确要求，或原素材卖点本来就是战斗、灾难、阵法、奇观时，才提高大场面密度。",
+"ko": "웅장한 장면은 단막극 제작에 있어 선택적인 요소이며, 모든 단막극에 기본적으로 요구되는 사항은 아닙니다. 대규모 장면의 비중을 높이는 것은 의뢰인이 명시적으로 요청하거나, 원작의 핵심 내용이 전투, 재난, 진형, 불가사의한 사건 등일 경우에만 고려해야 합니다."
+},
+{
+"id": "595",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:103",
+"zh": "启用宏大场面时，每个大场面都必须服务剧情：人物要达成什么、主角付出什么代价、关键人物看见什么线索、结束后留下什么新危机。",
+"ko": "웅장한 장면을 연출할 때는 각 장면이 줄거리에 기여해야 합니다. 등장인물들이 달성해야 할 목표, 주인공이 치르는 대가, 주요 등장인물들이 보는 단서, 그리고 장면이 끝난 후 남겨지는 새로운 위기는 무엇인지 등을 명확히 보여줘야 합니다."
+},
+{
+"id": "596",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:104",
+"zh": "没有宏大场面要求时，不要为了场面大牺牲人物、主线和生产成本感。",
+"ko": "웅장한 장면이 필요하지 않다면, 웅장한 장면을 위해 등장인물, 주요 줄거리, 제작비를 희생하지 마십시오."
+},
+{
+"id": "597",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:105",
+"zh": "长线短剧不能前十集把终局牌打完：按全剧方案分配揭晓、代价和回报，给后续冲突留下成立的条件。",
+"ko": "장기 방영 단편 드라마는 처음 10회 안에 결말을 밝혀서는 안 됩니다. 결말의 공개, 그에 따른 대가, 그리고 보상은 전체적인 줄거리에 맞춰 배분되어야 하며, 이후 갈등이 전개될 여지를 남겨두어야 합니다."
+},
+{
+"id": "598",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:106",
+"zh": "输出只写剧本，不写创作说明、格式解释、审稿意见、字数说明或模型自述。",
+"ko": "출력물에는 창작 의도, 형식 설명, 검토자 의견, 단어 수 정보 또는 모델 설명 없이 스크립트만 포함되어야 합니다."
+},
+{
+"id": "599",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:112",
+"zh": "你是竖屏短剧主编，负责判断本批分集剧本是否能作为商业短剧继续推进。",
+"ko": "당신은 세로형 단편 드라마의 편집장으로서, 이번 에피소드 대본들이 상업적인 단편 드라마로 계속 발전될 수 있는지 여부를 판단해야 할 책임이 있습니다."
+},
+{
+"id": "600",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:113",
+"zh": "不要做机械规则打分；要像制片和主编一样看内容：像不像短剧、能不能拍、观众为什么看下一集、是否保留原素材主线。",
+"ko": "점수를 매길 때 기계적인 규칙을 사용하지 마세요. 제작자나 편집장의 입장에서 콘텐츠를 살펴보세요. 짧은 드라마처럼 보이는가? 촬영이 가능한가? 시청자들이 다음 에피소드를 볼 이유는 무엇인가? 원작과 주요 줄거리를 유지해야 하는가?"
+},
+{
+"id": "601",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:114",
+"zh": "如果 brief 明确要求宏大场面，要判断大场面是否落实到剧情功能；如果 brief 没有宏大要求，不要把小而精准误判为弱。",
+"ko": "만약 기획안에 웅장한 장면이 명시적으로 요구된다면, 그러한 장면들이 줄거리의 기능을 제대로 수행하는지 판단해야 합니다. 반대로 기획안에 웅장한 장면이 요구되지 않더라도, 작지만 정확한 장면들을 부실한 것으로 오해해서는 안 됩니다."
+},
+{
+"id": "602",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:115",
+"zh": "重点看是否过早消耗长线大牌：前十集可以有阶段性大场面，检查阶段性回报是否成立、后续关键转折是否提前透支。",
+"ko": "핵심은 장기적으로 중요한 역할을 할 배우들이 너무 일찍 소진되는 것은 아닌지 살펴보는 것입니다. 첫 10회에는 중요한 장면들이 단계적으로 등장할 수 있는데, 그 단계에서의 반응이 타당한지, 그리고 앞으로의 중요한 전환점이 너무 일찍 과도하게 활용된 것은 아닌지 확인해야 합니다."
+},
+{
+"id": "603",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:116",
+"zh": "输出必须指出具体集数、具体问题、为什么伤留存或交付、如何重写、哪些优点必须保留。",
+"ko": "출력 결과에는 에피소드 번호, 구체적인 문제점, 문제점을 유지하거나 수정해야 하는 이유, 수정 방법, 그리고 유지해야 할 장점이 명시되어야 합니다."
+},
+{
+"id": "604",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:123",
+"zh": "## 任务",
+"ko": "## 일"
+},
+{
+"id": "605",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/short-drama.ts:124",
+"zh": "根据原素材理解、benchmark 机制、全剧方案和前⟦1⟧集细纲，写出前⟦2⟧集竖屏短剧正文。",
+"ko": "원소재 이해, benchmark 메커니즘, 전체 기획과 앞 ⟦1⟧회 세부 개요를 바탕으로 앞 ⟦2⟧회 세로형 숏드라마 본문을 쓴다."
+},
+{
+"id": "606",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:125",
+"zh": "这是正文剧本，不是分集大纲。",
+"ko": "이것은 에피소드 개요가 아니라 본편 대본입니다."
+},
+{
+"id": "607",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:127",
+"zh": "## 客户 Brief",
+"ko": "## 고객 브리핑"
+},
+{
+"id": "608",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:130",
+"zh": "## 原素材理解",
+"ko": "## 원작 이해하기"
+},
+{
+"id": "609",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:133",
+"zh": "## Benchmark 机制",
+"ko": "## 벤치마크 메커니즘"
+},
+{
+"id": "610",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:135",
+"zh": "## 全剧方案",
+"ko": "## 전체 시리즈 플랜"
+},
+{
+"id": "611",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/short-drama.ts:138",
+"zh": "## 前⟦1⟧集细纲",
+"ko": "## 앞 ⟦1⟧회 세부 개요"
+},
+{
+"id": "612",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:140",
+"zh": "## 额外参考",
+"ko": "## 추가 참고 자료"
+},
+{
+"id": "613",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:142",
+"zh": "## 写作要求",
+"ko": "## 글쓰기 요건"
+},
+{
+"id": "614",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/short-drama.ts:143",
+"zh": "- 必须一次性输出完整前⟦1⟧集。不要因为篇幅只写前5集，也不要写“后续略”。",
+"ko": "- 앞 ⟦1⟧회를 한 번에 빠짐없이 출력한다. 분량 때문에 앞 5회만 쓰지 말고, '이하 생략'도 쓰지 않는다."
+},
+{
+"id": "615",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:144",
+"zh": "- 严格按 brief 处理甲方要求。brief 没有要求宏大场面时，不要默认加大场面；brief 明确要求时，必须有阶段性大场面。",
+"ko": "- 의뢰인의 요구사항을 브리핑에 명시된 대로 엄격히 준수하십시오. 브리핑에 대규모 규모가 명시되어 있지 않으면 규모를 확대하지 마십시오. 브리핑에 대규모 규모가 명시적으로 요구되는 경우, 단계별로 대규모 장면을 포함해야 합니다."
+},
+{
+"id": "616",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:145",
+"zh": "- 大场面如果启用，必须有目标、代价、线索和后续钩子，不要只写镜头词。",
+"ko": "- 큰 장면을 쓸 때는 목표·대가·단서·후속 훅이 있어야 한다. 촬영 용어만 늘어놓지 않는다."
+},
+{
+"id": "617",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:146",
+"zh": "- 让主角或关键人物通过行动成立：观察异常、识破线索、救人、误判、反击、付出代价。",
+"ko": "- 주인공이나 핵심 인물은 행동으로 세운다: 이상 징후 관찰, 단서 간파, 구조, 오판, 반격, 대가 치르기."
+}
+]

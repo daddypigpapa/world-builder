@@ -1,0 +1,14 @@
+# 이 PC 의 설정·사용자 데이터·실행 결과 (공개 저장소에 올리지 않는다)
+settings.json
+vault/
+vault-demo/
+works/
+*.env
+key.env
+.env*
+
+# 생성물
+.venv/
+__pycache__/
+.pytest_cache/
+i18n/backup/

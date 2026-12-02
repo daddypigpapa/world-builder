@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<novelWriterXML appVersion="2.5" hexVersion="0x020500f0" fileVersion="1.5" fileRevision="1" timeStamp="2026-07-13 10:00:00">
+  <project id="11111111-2222-3333-4444-555555555555" saveCount="1" autoCount="0" editTime="0">
+    <name>감정평가사</name>
+    <author>테스트 저자</author>
+  </project>
+  <settings>
+    <doBackup>no</doBackup>
+    <language>ko</language>
+    <status>
+      <entry key="s000001" count="1" color="#969896" shape="STAR">신규</entry>
+      <entry key="s000002" count="2" color="yellow" shape="BARS_1">초고</entry>
+    </status>
+    <importance>
+      <entry key="i000001" count="1" color="faded" shape="STAR">없음</entry>
+      <entry key="i000002" count="1" color="purple" shape="BLOCK_4">주요</entry>
+    </importance>
+  </settings>
+  <content items="6" novelWords="120" notesWords="40" novelChars="360" notesChars="120">
+    <item handle="1a00000000001" parent="None" root="1a00000000001" order="0" type="ROOT" class="NOVEL">
+      <meta expanded="yes" />
+      <name status="s000002" import="i000001">소설</name>
+    </item>
+    <item handle="1a00000000002" parent="1a00000000001" root="1a00000000001" order="0" type="FILE" class="NOVEL" layout="DOCUMENT">
+      <meta expanded="yes" heading="H1" charCount="40" wordCount="12" paraCount="1" cursorPos="0" />
+      <name status="s000002" import="i000001" active="yes">1장 · 몰락</name>
+    </item>
+    <item handle="1a00000000003" parent="1a00000000002" root="1a00000000001" order="0" type="FILE" class="NOVEL" layout="DOCUMENT">
+      <meta expanded="no" heading="H3" charCount="220" wordCount="70" paraCount="3" cursorPos="0" />
+      <name status="s000002" import="i000001" active="yes">첫 감정</name>
+    </item>
+    <item handle="1a00000000004" parent="1a00000000002" root="1a00000000001" order="1" type="FILE" class="NOVEL" layout="DOCUMENT">
+      <meta expanded="no" heading="H3" charCount="100" wordCount="38" paraCount="2" cursorPos="0" />
+      <name status="s000001" import="i000001" active="yes">재회</name>
+    </item>
+    <item handle="2b00000000001" parent="None" root="2b00000000001" order="1" type="ROOT" class="CHARACTER">
+      <meta expanded="yes" />
+      <name status="s000001" import="i000001">등장인물</name>
+    </item>
+    <item handle="2b00000000002" parent="2b00000000001" root="2b00000000001" order="0" type="FILE" class="CHARACTER" layout="NOTE">
+      <meta expanded="no" heading="H1" charCount="120" wordCount="40" paraCount="2" cursorPos="0" />
+      <name status="s000001" import="i000002" active="yes">서하진</name>
+    </item>
+  </content>
+</novelWriterXML>

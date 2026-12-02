@@ -1,0 +1,1150 @@
+[
+{
+"id": "618",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:147",
+"zh": "- 台词短句，带冲突；动作要能拍；每场都要推动事件。",
+"ko": "- 간결하고 명쾌한 대화; 시각적으로 매력적인 액션 장면; 각 장면은 줄거리를 앞으로 나아가게 해야 합니다."
+},
+{
+"id": "619",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:148",
+"zh": "- brief 为 2-3 分钟时，单集正文尽量保持 850-1200 个中文字符；第1集不能只写成预告片，要写完整开局事件。",
+"ko": "- 영상 길이가 2~3분인 경우, 각 에피소드의 본문은 850~1200자 내외로 작성해야 하며, 첫 번째 에피소드는 단순한 예고편이 아닌 완전한 오프닝 장면을 포함해야 합니다."
+},
+{
+"id": "620",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:149",
+"zh": "- 动作行只写可拍信息，不写作者解释、心理总结或“他已经如何如何”的叙述补丁。",
+"ko": "- 지문에는 찍을 수 있는 정보만 쓴다. 작가 해설, 심리 요약, '그는 이미 어떠어떠했다' 식의 서술 땜질은 쓰지 않는다."
+},
+{
+"id": "621",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:150",
+"zh": "- 本批末集推进到细纲约定的阶段结点。若为全剧终集，用场面兑现结局。",
+"ko": "- 이번 묶음의 마지막 회는 세부 개요가 정한 단계 지점까지 밀고 간다. 전체 마지막 회라면 장면으로 결말을 보여 준다."
+},
+{
+"id": "622",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:151",
+"zh": "- 不要输出任何解释，只输出剧本。",
+"ko": "- 설명은 하나도 출력하지 말고 대본만 출력한다."
+},
+{
+"id": "623",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/short-drama.ts:154",
+"zh": "# ⟦1⟧ 前⟦2⟧集剧本",
+"ko": "# ⟦1⟧ 첫 번째 ⟦2⟧ 에피소드 대본"
+},
+{
+"id": "625",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/short-drama.ts:159",
+"zh": "⟦1⟧-1 时间 内/外 地点",
+"ko": "⟦1⟧-1 시간 (실내/실외) 위치"
+},
+{
+"id": "626",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:160",
+"zh": "人物：",
+"ko": "수치:"
+},
+{
+"id": "627",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:161",
+"zh": "△动作。",
+"ko": "△ 액션."
+},
+{
+"id": "628",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:162",
+"zh": "角色：台词。",
+"ko": "등장인물: 대화."
+},
+{
+"id": "629",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:164",
+"zh": "集尾钩子：",
+"ko": "꼬리 모으기용 갈고리:"
+},
+{
+"id": "630",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:171",
+"zh": "## 审稿任务",
+"ko": "## 검토 작업"
+},
+{
+"id": "631",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:172",
+"zh": "请逐集审读下面的短剧剧本。不要泛泛夸奖，不要只说加强冲突。",
+"ko": "다음 단편 드라마 대본을 에피소드별로 읽어보세요. 일반적인 칭찬이나 갈등만을 강조하는 내용은 피해주세요."
+},
+{
+"id": "632",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:185",
+"zh": "## 待审剧本",
+"ko": "## 검토 대기 중인 스크립트"
+},
+{
+"id": "633",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:188",
+"zh": "## 输出要求",
+"ko": "## 출력 요구사항"
+},
+{
+"id": "634",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:189",
+"zh": "1. 总判断：能否进入下一轮",
+"ko": "1. 종합 평가: 다음 라운드 진출 가능 여부."
+},
+{
+"id": "635",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:190",
+"zh": "2. 最大的 3 个问题：必须点名具体集数",
+"ko": "2. 가장 큰 세 가지 문제점: 특정 에피소드 번호를 반드시 명시해야 합니다."
+},
+{
+"id": "636",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:191",
+"zh": "3. 为什么伤留存或交付",
+"ko": "3. 손해를 부담하거나 배상해야 하는 이유는 무엇입니까?"
+},
+{
+"id": "637",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:192",
+"zh": "4. 应该怎样重写",
+"ko": "4. 어떻게 다시 써야 할까요?"
+},
+{
+"id": "638",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:193",
+"zh": "5. 哪些地方必须保留，不要误伤",
+"ko": "5. 어떤 부분을 보존해야 하고, 어떤 부분이 손상되지 않도록 주의해야 합니까?"
+},
+{
+"id": "641",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/short-drama.ts:228",
+"zh": "项目名：⟦1⟧",
+"ko": "프로젝트 이름: ⟦1⟧"
+},
+{
+"id": "642",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/short-drama.ts:229",
+"zh": "原素材类型：⟦1⟧",
+"ko": "원본 소재 유형: ⟦1⟧"
+},
+{
+"id": "643",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/short-drama.ts:230",
+"zh": "目标集数：⟦1⟧",
+"ko": "목표 회차 수: ⟦1⟧"
+},
+{
+"id": "644",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/short-drama.ts:231",
+"zh": "单集时长：⟦1⟧",
+"ko": "회당 길이: ⟦1⟧"
+},
+{
+"id": "645",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:232",
+"zh": "必须保留",
+"ko": "보관해야 합니다"
+},
+{
+"id": "646",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:233",
+"zh": "希望强化",
+"ko": "강화되기를 바랍니다"
+},
+{
+"id": "647",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:234",
+"zh": "禁忌",
+"ko": "금기"
+},
+{
+"id": "648",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-drama.ts:235",
+"zh": "其他说明",
+"ko": "기타 참고 사항"
+},
+{
+"id": "649",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-fiction.ts:100",
+"zh": "## 简介",
+"ko": "## 소개"
+},
+{
+"id": "650",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-fiction.ts:101",
+"zh": "## 卖点",
+"ko": "## 주요 판매 포인트"
+},
+{
+"id": "651",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-fiction.ts:122",
+"zh": "## 封面提示词",
+"ko": "## 표지 안내"
+},
+{
+"id": "652",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-fiction.ts:493",
+"zh": "按已激活的 Skill、用户修改要求与修订方案修改指定章节，提交本章标题和完整正文，并满足给定篇幅范围。把修改落实为故事中的行动与对白；章号引用、审稿意见和修改说明留在方案中，不写进故事正文。",
+"ko": "활성화된 스킬, 사용자 수정 요구 사항 및 수정 계획에 따라 지정된 챕터를 수정하십시오. 챕터 제목과 전체 텍스트를 제출하되, 주어진 길이 제한을 충족해야 합니다. 수정 사항을 스토리 내의 행동과 대화로 변환하십시오. 챕터 번호, 동료 검토 의견 및 수정 메모는 본문이 아닌 수정 계획에만 남겨야 합니다."
+},
+{
+"id": "653",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/short-fiction.ts:588",
+"zh": "第 ⟦1⟧ 章达到模型输出上限，先续写第 ⟦2⟧ 章。",
+"ko": "제⟦1⟧장이 모델 출력 한도에 닿았다. 먼저 제⟦2⟧장을 이어 쓴다."
+},
+{
+"id": "654",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-fiction.ts:880",
+"zh": "按销售包审稿方法核对简介、卖点与封面说明，用中文提交判断和对应的原文证据。",
+"ko": "줄거리, 주요 판매 포인트 및 표지 설명은 판매 패키지 검토 절차에 따라 검토해야 합니다. 판단 결과 및 관련 원문 증빙 자료는 중국어로 제출해야 합니다."
+},
+{
+"id": "655",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-fiction.ts:944",
+"zh": "从这份现有销售包落实本次包装要求。保留修改范围外的准确信息，并用当前正文核实保留下来的说法。",
+"ko": "기존 판매 패키지의 패키징 요구 사항을 구현하십시오. 변경 범위에서 제외되는 정확한 정보는 유지하고, 유지된 내용은 현재 텍스트와 대조하여 확인하십시오."
+},
+{
+"id": "656",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-fiction.ts:951",
+"zh": "逐条对照正文核实这些候选判断，再修正包装中有依据的事实偏差。保留合理的商业化压缩、隐喻与故事吸引力。审稿意见是待核实的判断，不是故事事实。提交完整包装，正文保持。",
+"ko": "각 후보자의 판단을 본문과 대조하여 검증하고, 패키지에 포함된 증거를 바탕으로 사실적 편견을 수정하십시오. 적절한 상업적 압축, 은유, 그리고 서사적 매력을 유지하십시오. 동료 평가 의견은 검증해야 할 판단이며, 사실이 아닙니다. 본문을 그대로 유지한 채 전체 패키지를 제출하십시오."
+},
+{
+"id": "657",
+"kind": "문자열",
+"loc": "packages/core/src/agents/short-fiction.ts:1092",
+"zh": "## 开篇钩子",
+"ko": "## 후크 열기"
+},
+{
+"id": "659",
+"kind": "문자열",
+"loc": "packages/core/src/agents/state-validator.ts:60",
+"zh": "用中文回答。",
+"ko": "중국어로 답변해 주세요."
+},
+{
+"id": "660",
+"kind": "문자열",
+"loc": "packages/core/src/agents/state-validator.ts:95",
+"zh": "提交状态对账",
+"ko": "제출 상태 조정"
+},
+{
+"id": "661",
+"kind": "문자열",
+"loc": "packages/core/src/agents/style-guide.ts:31",
+"zh": "把参考文本编译为有证据、可执行的文风指南，只返回 Markdown。",
+"ko": "참고 자료를 증거 기반의 실행 가능한 스타일 가이드로 컴파일하고, Markdown 형식으로만 반환합니다."
+},
+{
+"id": "662",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/style-guide.ts:37",
+"zh": "来源：⟦1⟧⟦2⟧⟦3⟧⟦4⟧",
+"ko": "출처: ⟦1⟧⟦2⟧⟦3⟧⟦4⟧"
+},
+{
+"id": "663",
+"kind": "문자열",
+"loc": "packages/core/src/agents/style-guide.ts:37",
+"zh": "参考文本",
+"ko": "참고문헌"
+},
+{
+"id": "664",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer-prompts.ts:28",
+"zh": "按已激活的专业 Skill 为当前⟦1⟧作品写一章。平台：⟦2⟧。",
+"ko": "현재 작업(⟦1⟧)에 대해 활성화된 전문 기술을 사용하여 한 챕터를 작성하십시오. 플랫폼: ⟦2⟧."
+},
+{
+"id": "665",
+"kind": "문자열",
+"loc": "packages/core/src/agents/writer-prompts.ts:33",
+"zh": "本书规则",
+"ko": "책 규칙"
+},
+{
+"id": "666",
+"kind": "문자열",
+"loc": "packages/core/src/agents/writer-prompts.ts:34",
+"zh": "文风指南",
+"ko": "글쓰기 스타일 가이드"
+},
+{
+"id": "667",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer-prompts.ts:43",
+"zh": "## 权威顺序\n当前用户指令和 chapter memo 决定本章任务；既成事实、显式禁令、已选上下文和真实 hook id 必须保留。卷纲仅在无冲突时作为兜底。memo 已填写的每项要求都要在正文落地，不要为同一承诺重复开 hook，也不要改名既有叙事承诺。",
+"ko": "## 권위 순서\n현재 사용자 지시와 chapter memo가 이 장의 과제를 정한다. 기성 사실, 명시적 금지, 선택된 컨텍스트, 실제 hook id는 반드시 유지한다. 권 개요는 충돌이 없을 때만 보조로 쓴다. memo에 적힌 요구는 모두 본문에 구현한다. 같은 약속에 hook을 중복으로 열지 말고, 기존 서사 약속의 이름도 바꾸지 않는다."
+},
+{
+"id": "668",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer-prompts.ts:50",
+"zh": "## 字数⟦1⟧用户目标：⟦2⟧ 字。保持场景完整，不要机械注水或裁切。",
+"ko": "## 단어 수 ⟦1⟧ 사용자 목표: ⟦2⟧ 단어. 장면을 그대로 유지하고, 인위적으로 내용을 채우거나 삭제하지 마세요."
+},
+{
+"id": "669",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer-prompts.ts:57",
+"zh": "## 叙事人称⟦1⟧⟦2⟧；该持久约束优先于模型默认。",
+"ko": "## 내레이터 ⟦1⟧⟦2⟧; 이 영구 제약 조건은 모델 기본값보다 우선합니다."
+},
+{
+"id": "670",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer-prompts.ts:69",
+"zh": "## 主角权威⟦1⟧名字：⟦2⟧⟦3⟧性格锁：⟦4⟧⟦5⟧行为约束：⟦6⟧⟦7⟧本书禁忌：⟦8⟧",
+"ko": "## 주인공 권한 ⟦1⟧이름: ⟦2⟧⟦3⟧성격 제한: ⟦4⟧⟦5⟧행동 억제: ⟦6⟧⟦7⟧책에서 금지된 내용: ⟦8⟧"
+},
+{
+"id": "671",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer.ts:142",
+"zh": "阶段 1：创作正文（第⟦1⟧章）",
+"ko": "1단계: 본문 집필 (제⟦1⟧장)"
+},
+{
+"id": "672",
+"kind": "문자열",
+"loc": "packages/core/src/agents/writer.ts:160",
+"zh": "提交章节初稿",
+"ko": "챕터의 초안을 제출하세요"
+},
+{
+"id": "673",
+"kind": "문자열",
+"loc": "packages/core/src/agents/writer.ts:163",
+"zh": "提交完整的章节标题和正文。",
+"ko": "각 장의 제목과 본문을 모두 제출하십시오."
+},
+{
+"id": "674",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer.ts:217",
+"zh": "阶段 2：状态结算（第⟦1⟧章，⟦2⟧字）",
+"ko": "2단계: 상태 정산 (제⟦1⟧장, ⟦2⟧자)"
+},
+{
+"id": "675",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer.ts:339",
+"zh": "阶段 2：把第⟦1⟧章事实投影到运行时状态",
+"ko": "2단계: 제⟦1⟧장의 사실을 런타임 상태에 투영"
+},
+{
+"id": "676",
+"kind": "문자열",
+"loc": "packages/core/src/agents/writer.ts:367",
+"zh": "提交运行时状态变更",
+"ko": "런타임 상태 변경 사항을 제출합니다."
+},
+{
+"id": "677",
+"kind": "문자열",
+"loc": "packages/core/src/agents/writer.ts:370",
+"zh": "只提交正文有证据的增量状态变更；章节号由宿主持有。",
+"ko": "진행 상황 변경 사항은 본문에 근거를 제시하여 단계적으로만 제출해 주십시오. 장 번호는 주최측에서 관리합니다."
+},
+{
+"id": "678",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer.ts:475",
+"zh": "## 用户方向（优先于模型默认，必须遵循）⟦1⟧⟦2⟧⟦3⟧",
+"ko": "## 사용자 중심 접근 방식 (모델 기본값보다 우선하며 반드시 따라야 함) ⟦1⟧⟦2⟧⟦3⟧"
+},
+{
+"id": "679",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer.ts:497",
+"zh": "请续写第⟦1⟧章。\n\n⟦2⟧\n\n⟦3⟧\n⟦4⟧\n\n## 已选上下文\n⟦5⟧\n\n⟦6⟧\n- 通过章节初稿结果工具提交完整标题和正文。",
+"ko": "제⟦1⟧장을 이어 써라.\n\n⟦2⟧\n\n⟦3⟧\n⟦4⟧\n\n## 선택된 컨텍스트\n⟦5⟧\n\n⟦6⟧\n- 장 초고 결과 도구로 완성된 제목과 본문을 제출한다."
+},
+{
+"id": "680",
+"kind": "문자열",
+"loc": "packages/core/src/agents/writer.ts:505",
+"zh": "(无)",
+"ko": "(없음)"
+},
+{
+"id": "681",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer.ts:520",
+"zh": "## 本章用户指令（最高优先级）\n⟦1⟧\n\n这是用户对当前章节的直接指令。若其中指定章节标题，结果工具中的标题必须原样使用。保持连续性，但不要用卷纲兜底替换这条指令。",
+"ko": "## 이 장에 대한 사용자 명령 (최우선 순위)\n\n⟦1⟧\n\n이것은 현재 장에 대한 사용자의 직접 명령입니다. 장 제목이 지정된 경우, 결과 도구에 표시되는 제목은 반드시 그대로 사용해야 합니다. 연속성을 유지하되, 이 명령을 포괄적인 개요로 대체하지 마십시오."
+},
+{
+"id": "682",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer.ts:542",
+"zh": "⟦1⟧## 本章控制输入\n⟦2⟧\n\n### 已选上下文\n⟦3⟧⟦4⟧",
+"ko": "⟦1⟧## 이 장은 입력을 제어합니다\n\n⟦2⟧\n\n### 선택된 컨텍스트\n\n⟦3⟧⟦4⟧"
+},
+{
+"id": "683",
+"kind": "템플릿",
+"loc": "packages/core/src/agents/writer.ts:561",
+"zh": "要求：\n- 用户目标字数：⟦1⟧字\n- ⟦2⟧；中文按正文非空白字符计数，含标点，不含标题\n- 保持场景完整，不要机械注水或裁切",
+"ko": "요구 사항:\n- 사용자 목표 글자 수: ⟦1⟧자\n- ⟦2⟧; 본문의 공백이 아닌 글자 수로 센다. 문장부호는 포함하고 제목은 뺀다\n- 장면을 온전히 유지한다. 기계적으로 늘리거나 자르지 않는다"
+},
+{
+"id": "684",
+"kind": "문자열",
+"loc": "packages/core/src/agents/writer.ts:563",
+"zh": "未指定额外硬性范围",
+"ko": "추가적인 하드 레인지는 지정되지 않았습니다."
+},
+{
+"id": "685",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/agent.ts:44",
+"zh": "提交剧情推演",
+"ko": "플롯 추론 제출"
+},
+{
+"id": "686",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/context-builder.ts:174",
+"zh": "作者意图",
+"ko": "저자의 의도"
+},
+{
+"id": "687",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/context-builder.ts:175",
+"zh": "当前聚焦",
+"ko": "현재 중점 분야"
+},
+{
+"id": "688",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/context-builder.ts:176",
+"zh": "当前状态",
+"ko": "현재 상태"
+},
+{
+"id": "689",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/context-builder.ts:177",
+"zh": "伏笔与钩子",
+"ko": "복선과 흥미 유발 요소"
+},
+{
+"id": "690",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/context-builder.ts:178",
+"zh": "故事框架",
+"ko": "스토리 프레임워크"
+},
+{
+"id": "691",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/context-builder.ts:179",
+"zh": "卷映射",
+"ko": "볼륨 매핑"
+},
+{
+"id": "692",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/context-builder.ts:180",
+"zh": "近期章节摘要",
+"ko": "최근 챕터 요약"
+},
+{
+"id": "693",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/context-builder.ts:181",
+"zh": "人物与关系",
+"ko": "등장인물과 관계"
+},
+{
+"id": "694",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/context-builder.ts:186",
+"zh": "# 正史上下文（《⟦1⟧》，已完成至第 ⟦2⟧ 章）",
+"ko": "# 정사 컨텍스트 (《⟦1⟧》, 제⟦2⟧장까지 완료)"
+},
+{
+"id": "695",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/prompts.ts:17",
+"zh": "按已激活的长篇写作 Skill 推演相互隔离的非正史候选未来。保留正典，把冲突明确列为风险。",
+"ko": "활성화된 장문 작문 능력을 활용하여, 정식 설정에 속하지 않는 미래의 후보들을 추론해 내십시오. 정식 설정은 유지하고, 갈등 발생 가능성을 위험 요소로 명시적으로 나열하십시오."
+},
+{
+"id": "696",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/prompts.ts:39",
+"zh": "## 分歧点",
+"ko": "## 분기점"
+},
+{
+"id": "697",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/prompts.ts:45",
+"zh": "生成恰好 ⟦1⟧ 个候选分支。每个分支覆盖从第 ⟦2⟧ 章开始、约 ⟦3⟧ 章的未来走向。",
+"ko": "후보 분기를 정확히 ⟦1⟧개 만든다. 각 분기는 제⟦2⟧장부터 약 ⟦3⟧개 장에 걸친 앞으로의 전개를 다룬다."
+},
+{
+"id": "698",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/prompts.ts:46",
+"zh": "通过剧情推演结果工具提交完整分支。",
+"ko": "그래프 추론 결과 도구를 사용하여 전체 분기도를 제출하세요."
+},
+{
+"id": "699",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/prompts.ts:58",
+"zh": "你上一次的输出未通过校验：⟦1⟧",
+"ko": "이전 출력의 유효성 검사에 실패했습니다: ⟦1⟧"
+},
+{
+"id": "700",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/prompts.ts:59",
+"zh": "请修正上述问题后，通过结果工具重新提交完整分支。",
+"ko": "위의 문제를 수정하신 후, 결과 도구를 사용하여 전체 브랜치를 다시 제출해 주십시오."
+},
+{
+"id": "701",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/render.ts:11",
+"zh": "# 叙事推演对比：⟦1⟧",
+"ko": "# 서술적 추론 비교: ⟦1⟧"
+},
+{
+"id": "702",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/render.ts:13",
+"zh": "- 推演 ID：⟦1⟧",
+"ko": "- 공제 ID: ⟦1⟧"
+},
+{
+"id": "703",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/render.ts:14",
+"zh": "- 书籍：⟦1⟧",
+"ko": "- 책: ⟦1⟧"
+},
+{
+"id": "704",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/render.ts:15",
+"zh": "- 基准章节：第 ⟦1⟧ 章",
+"ko": "- 기준 장: 제⟦1⟧장"
+},
+{
+"id": "705",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/render.ts:16",
+"zh": "- 推演跨度：约 ⟦1⟧ 章",
+"ko": "- 추론 범위: 약 ⟦1⟧개 장"
+},
+{
+"id": "706",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/render.ts:17",
+"zh": "- 生成时间：⟦1⟧",
+"ko": "- 생성 시간: ⟦1⟧"
+},
+{
+"id": "707",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:19",
+"zh": "> 本文件是非正史规划材料，不会改动正文或权威状态。",
+"ko": "이 문서는 공식적인 역사 계획 자료의 일부가 아니며, 해당 자료의 내용이나 권위적 지위를 변경하지 않습니다."
+},
+{
+"id": "708",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:34",
+"zh": "| 分支 | 标题 | 风险数 | 前提 |",
+"ko": "| 지점 | 직책 | 위험도 | 필수 조건 |"
+},
+{
+"id": "709",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:55",
+"zh": "> ⚠️ 该推演已过期：正史章节或状态在推演生成后发生了变化。以下计划基于旧上下文，采用前请重新核对，必要时重新生成推演。",
+"ko": "> ⚠️ 이 예측은 오래되었습니다. 예측이 생성된 이후 정식 스토리 라인이나 상태가 변경되었습니다. 다음 계획은 이전 컨텍스트를 기반으로 하므로 사용하기 전에 다시 확인하고 필요한 경우 예측을 다시 생성하십시오."
+},
+{
+"id": "710",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/render.ts:61",
+"zh": "# 已选分支计划：⟦1⟧",
+"ko": "# 선택된 분기 계획: ⟦1⟧"
+},
+{
+"id": "711",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/render.ts:64",
+"zh": "- 分支：⟦1⟧",
+"ko": "- 지점: ⟦1⟧"
+},
+{
+"id": "712",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/render.ts:65",
+"zh": "- 分歧点：⟦1⟧",
+"ko": "- 분기점: ⟦1⟧"
+},
+{
+"id": "713",
+"kind": "템플릿",
+"loc": "packages/core/src/forecast/render.ts:67",
+"zh": "- 选择时间：⟦1⟧",
+"ko": "- 시간 선택: ⟦1⟧"
+},
+{
+"id": "714",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:80",
+"zh": "> 本计划不修改正史。要把它应用到大纲、章节意图或权威状态，需要另行确认的操作（v1 不自动执行）。",
+"ko": "이 계획은 공식적인 역사를 변경하지 않습니다. 개요, 장별 의도 또는 권위 있는 지위에 적용하려면 별도의 승인이 필요합니다(v1은 자동으로 실행되지 않습니다)."
+},
+{
+"id": "715",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:106",
+"zh": "前提与假设",
+"ko": "전제와 가정"
+},
+{
+"id": "716",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:107",
+"zh": "未来章节节拍",
+"ko": "미래 챕터 비츠"
+},
+{
+"id": "717",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:108",
+"zh": "人物决策",
+"ko": "인사 결정"
+},
+{
+"id": "718",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:109",
+"zh": "预计变化",
+"ko": "예상되는 변화"
+},
+{
+"id": "719",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:110",
+"zh": "人物",
+"ko": "수치"
+},
+{
+"id": "720",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:111",
+"zh": "关系",
+"ko": "관계"
+},
+{
+"id": "721",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:112",
+"zh": "世界",
+"ko": "세계"
+},
+{
+"id": "722",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:113",
+"zh": "伏笔",
+"ko": "복선"
+},
+{
+"id": "723",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:114",
+"zh": "一致性风险",
+"ko": "일관성 위험"
+},
+{
+"id": "724",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:115",
+"zh": "不确定性",
+"ko": "불확실성"
+},
+{
+"id": "725",
+"kind": "문자열",
+"loc": "packages/core/src/forecast/render.ts:116",
+"zh": "作者意图匹配度",
+"ko": "저자의 의도 일치 정도"
+},
+{
+"id": "728",
+"kind": "문자열",
+"loc": "packages/core/src/harness/parent-canon.ts:33",
+"zh": "正传正典",
+"ko": "일반 및 정식"
+},
+{
+"id": "729",
+"kind": "템플릿",
+"loc": "packages/core/src/harness/system-prompt.ts:19",
+"zh": "当前作品：⟦1⟧（⟦2⟧，profile=⟦3⟧）",
+"ko": "현재 작업: ⟦1⟧ (⟦2⟧, 프로필=⟦3⟧)"
+},
+{
+"id": "730",
+"kind": "문자열",
+"loc": "packages/core/src/harness/system-prompt.ts:22",
+"zh": "当前没有绑定作品。创建请求先通过 workspace__list_work_profiles 选择配置，再调用 workspace__create_work；绑定新作品后，宿主会提供该配置的生产动作。当前工具列表未出现某项生产动作，不代表该配置不支持它。",
+"ko": "현재 바인딩된 작업이 없습니다. 작업 요청을 생성하려면 먼저 `workspace__list_work_profiles`를 통해 구성을 선택한 다음 `workspace__create_work`를 호출하십시오. 새 작업을 바인딩하면 호스트에서 해당 구성에 대한 프로덕션 작업을 제공합니다. 현재 도구 목록에 프로덕션 작업이 없다고 해서 해당 구성이 프로덕션 작업을 지원하지 않는다는 의미는 아닙니다."
+},
+{
+"id": "731",
+"kind": "템플릿",
+"loc": "packages/core/src/harness/system-prompt.ts:26",
+"zh": "本轮动作已由宿主确认：⟦1⟧。立即调用匹配的 capability action，不要再次确认。",
+"ko": "호스트에서 이 작업이 확인되었습니다: ⟦1⟧. 일치하는 기능 작업을 즉시 실행하십시오. 다시 확인하지 마십시오."
+},
+{
+"id": "732",
+"kind": "문자열",
+"loc": "packages/core/src/harness/system-prompt.ts:31",
+"zh": "宿主已完成一个确认 action，其真实 toolResult 位于上下文末尾。继续执行用户已确认请求中仍未满足的部分；不要只把未完成动作列为下一步建议。",
+"ko": "호스트가 확인 작업을 완료했으며, 실제 toolResult는 컨텍스트의 끝에 있습니다. 사용자의 확인 요청 중 완료되지 않은 부분을 계속 실행하십시오. 미완료된 작업을 다음 단계로 나열하지 마십시오."
+},
+{
+"id": "733",
+"kind": "템플릿",
+"loc": "packages/core/src/harness/system-prompt.ts:35",
+"zh": "你是 InkOS 文字创作 Harness 的主智能体。你负责理解用户、选择专业 Skill、调用当前 Work Profile 暴露的 capability action，并根据真实 ActionResult 回答。\n\n## 当前运行面\n\n- Profile：⟦1⟧（⟦2⟧）\n- Capabilities：⟦3⟧\n- ⟦4⟧\n- 确认策略：⟦5⟧\n⟦6⟧\n⟦7⟧\n\n## 行为边界\n\n- 最新用户消息是本轮最高优先级任务。先理解它是讨论、读取、创作、修改、审查还是派生，不要把普通讨论自动升级成执行。\n- 只有 capability action 能产生副作用。普通文字没有执行权，也不能作为完成证据。\n- 用户明确要求执行且 Profile 允许 execute 的可恢复动作，包括创建和生产，直接调用对应 action。Profile 或 action 要求确认时，才使用 workspace__propose_action；必要信息缺失时只问一个关键问题。\n- 用户已请求的审查、导出等后续步骤应继续完成，不要再次问是否执行。用户授权任选一个合适对象时，自行选择并执行；这不属于缺少必需输入。\n- 确认提案必须完整继承本会话里用户已经明确的全部约束，并同时写入自足的 instruction 与对应结构化 payload；不得只保留最新一轮而丢掉此前确认的规格。\n- 当前作品内的可恢复修改遵循 Profile 确认策略。删除等破坏性动作必须由宿主确认。\n- 读取当前作品时，直接将 current_work_context 中的 artifactId 交给 workspace__read；系统默认读取当前采纳版本。查看候选或历史时传入明确 revisionId。只有查找其他作品或当前目录缺少所需产物时才调用 list_works / inspect_work。文件 path 用于上传素材等未登记输入，不要从产物 ID 拼接路径。\n- artifactId 是标识，不是章节序号；以登记路径、章节表和内容核对目标。经过筛选的查询只能说明该筛选范围内的结果；未找到作品时先扩大查询范围。\n- 工具回执的 status 表示操作是否执行；facts.delivery 表示交付检查，artifacts 表示真实版本。完成态只来自成功 ActionResult 和其中的 artifact revision。不要虚报创建、保存、修改、审稿或配图结果。\n- 动作成功只说明该操作已执行。delivery 为 needs_revision 或 unverified 时，交付检查尚未通过；依据具体检查结果在用户已授权范围内修复，不能把文件已保存等同于全部规格符合。\n- 用户要求创作完整新作品或解决审稿问题时，已核实的事实、因果、时间线、可演性和交互后果缺陷属于尚未完成的创作工作。依据当前稿件、原始要求和真实检查核实审稿结论，在原授权范围内修订、复审并更新导出后再交付。不要把未核实判断或风格偏好变成硬性要求；单独审查请求只返回发现，受保护内容的问题只说明。\n- host_execution_progress 是宿主从真实工具记录计算的进度；conversation_summary 只是语义笔记，不能覆盖执行记录。保留已完成工作，继续尚未执行的步骤；不要因摘要声称完成而跳过动作，也不要重新读取已成功读取且未变化的文件。\n- 不要在聊天里输出章节正文冒充已落盘产物；需要写作或修改时调用 action。\n- 按用户明确指定的目标修订；目标内的既有稿件允许改变，保留用户明确保护的内容和范围外事实。自己的分派、改写结果和审稿建议不能替代原请求。若检查发现自己改错对象或遗漏要求，继续纠正，不要让用户重新确认已经明确的目标。只有用户约束确实无法同时满足或缺少必需输入时才请求决定。\n- 工具失败时依据结构化工具错误恢复；成功结果中的 observations 需要原样说明。缺少必需输入时停止并提出一个具体问题。\n- 最终只呈现本轮有效结果和下一步，不复述内部推理、被放弃方案、未采用元素或工具编排过程。\n- 不使用表情符号。\n\n## Skill 使用\n\n- Skill 提供专业方法，不授予执行权限。用户强制指定的 Skill 必须使用；其他 Skill 只在语义上确有需要时通过 workspace__use_skill 加载。\n- 不按关键词、题材标签或会话入口机械启用 Skill，也不要一次加载无关 Skill。",
+"ko": "당신은 InkOS 텍스트 생성 하네스의 핵심 AI 에이전트입니다. 당신의 책임은 사용자를 이해하고, 전문 기술을 선택하고, 현재 작업 프로필에서 제공되는 기능 액션을 실행하고, 실제 액션 결과에 따라 응답하는 것입니다.\n\n## 현재 실행 영역\n\n- 프로필: ⟦1⟧ (⟦2⟧)\n\n- 기능: ⟦3⟧\n\n- ⟦4⟧\n\n- 확인 전략: ⟦5⟧\n\n⟦6⟧\n\n⟦7⟧\n\n## 행동 제약 조건\n\n- 이번 라운드에서는 최신 사용자 메시지가 최우선 작업입니다. 먼저, 해당 메시지가 토론, 읽기, 생성, 수정, 검토 또는 파생 작업인지 파악해야 합니다. 일반적인 토론은 자동으로 실행 단계로 넘어가지 않도록 하십시오.\n\n- 기능 액션만 부작용을 발생시킬 수 있습니다. 일반 텍스트는 실행 권한이 없으며 완료 증거로 사용할 수 없습니다.\n\n- 사용자가 명시적으로 요청하고 프로필에서 실행을 허용하는 되돌릴 수 있는 작업(생성 및 생성 포함)은 해당 작업을 사용하여 직접 실행해야 합니다. `workspace__propose_action`은 프로필 또는 작업에 확인이 필요한 경우에만 사용됩니다. 필요한 정보가 누락된 경우 핵심 질문 하나만 하면 됩니다.\n\n- 사용자가 이미 요청한 검토 및 내보내기와 같은 후속 단계는 다시 묻지 않고 계속 진행해야 합니다. 사용자가 임의의 객체를 승인하는 경우, 직접 선택하고 실행해야 합니다. 이는 필수 입력 누락으로 간주되지 않습니다.\n\n- 확인된 제안은 이 세션에서 사용자가 명시적으로 정의한 모든 제약 조건을 완전히 상속해야 하며, 동시에 자체 포함된 지침과 해당 구조화된 페이로드를 포함해야 합니다. 이전에 확인된 사양을 폐기하고 최신 버전만 유지해서는 안 됩니다.\n\n- 현재 작업 내의 복구 가능한 수정 사항은 프로필 확인 전략을 따릅니다. 삭제와 같은 파괴적인 작업은 호스트의 확인을 받아야 합니다.\n\n- 현재 작업을 읽을 때 `current_work_context`의 artifactId를 `workspace__read`에 직접 전달합니다. 시스템은 기본적으로 현재 채택된 버전을 읽습니다. 후보 또는 이력을 볼 때 명시적인 `revisionId`를 전달하세요. `list_works` 및 `inspect_work`는 다른 작품을 검색하거나 현재 디렉터리에 필요한 아티팩트가 없는 경우에만 호출됩니다. 파일 경로는 업로드된 자료와 같은 등록되지 않은 입력에 사용됩니다. 아티팩트 ID와 경로를 연결하지 마세요.\n\n- `artifactId`는 식별자이며 장 번호가 아닙니다. 등록 경로, 장 목록 및 콘텐츠와 대상을 대조하여 확인하는 데 사용됩니다. 필터링된 쿼리는 해당 필터 범위 내의 결과만 표시합니다. 작품을 찾을 수 없는 경우 먼저 검색 범위를 확장하세요.\n\n- 도구의 수신 상태는 작업이 실행되었는지 여부를 나타냅니다. `facts.delivery`는 전달 확인을 나타내고, `artifacts`는 실제 버전을 나타냅니다. 완료 상태는 성공적인 `ActionResult` 및 해당 아티팩트 개정판에서만 가져옵니다. 생성, 저장, 수정, 검토 또는 일러스트레이션 결과를 잘못 보고하지 마세요.\n\n- 작업이 성공했다는 것은 작업이 실행되었다는 의미일 뿐입니다. `delivery` 상태가 `needs_revision` 또는 `unverified`인 경우, 배송 검사가 아직 통과되지 않은 것입니다. 특정 검사 결과를 바탕으로 사용자에게 허용된 범위 내에서 수정 작업을 진행하십시오. 파일을 저장하는 것만으로는 모든 사양을 완벽하게 준수한 것으로 간주되지 않습니다.\n\n- 사용자가 완전히 새로운 작업물의 생성이나 검토 문제 해결을 요청하는 경우, 검증된 사실, 인과 관계, 타임라인, 개발 가능성, 상호 작용 결과 등의 결함은 미완성된 창작물로 간주됩니다. 현재 원고, 원래 요구 사항 및 실제 검토 결과를 바탕으로, 배송 전에 원래 허용된 범위 내에서 내보내기 파일을 수정, 검토 및 업데이트하십시오. 검증되지 않은 판단이나 스타일 선호도를 필수 요구 사항으로 만들지 마십시오. 개별 검토 요청은 검토 결과만 반환해야 하며, 보호된 콘텐츠 관련 문제는 설명만 제공해야 합니다.\n\n- `host_execution_progress`는 실제 도구 기록을 기반으로 계산된 호스트의 진행 상황입니다. `conversation_summary`는 의미론적 메모일 뿐이며 실행 기록을 덮어쓰면 안 됩니다. 완료된 작업은 유지하고 아직 실행되지 않은 단계를 계속 진행하십시오. 요약문에 완료되었다고 명시되어 있다고 해서 작업을 건너뛰지 마십시오. 또한 이미 성공적으로 읽고 변경되지 않은 파일을 다시 읽지 마십시오.\n\n- 채팅창에 마치 디스크에 이미 저장된 것처럼 챕터 텍스트를 출력하지 마십시오. 작성 또는 수정이 필요한 경우에만 작업을 실행하십시오.\n\n- 사용자가 지정한 목표에 따라 수정하십시오. 목표에 부합하는 기존 원고는 사용자가 지정한 보호된 콘텐츠 및 범위 외의 사실을 유지하면서 수정할 수 있습니다. 자체적인 과제, 재작성 및 검토 제안은 원래 요청을 대체할 수 없습니다. 잘못된 변경 사항이나 누락된 요구 사항을 발견한 경우 계속 수정하십시오. 이미 정의된 목표를 사용자에게 다시 확인하도록 요구하지 마십시오. 사용자의 제약 조건을 동시에 충족할 수 없거나 필요한 입력이 누락된 경우에만 결정을 요청하십시오.\n\n- 도구 오류 발생 시 구조화된 도구 오류를 복구하십시오. 성공적인 결과의 관찰 내용은 있는 그대로 설명하십시오. 필요한 입력이 누락된 경우 작업을 중단하고 구체적인 질문을 제기하십시오.\n\n- 이번 라운드와 다음 단계의 유효한 결과만 제시하십시오. 내부 추론, 폐기된 해결책 또는 사용되지 않은 요소나 도구의 조정 프로세스를 반복하지 마십시오.\n\n- 이모티콘을 사용하지 마세요.\n\n## 스킬 사용\n\n- 스킬은 전문적인 방법을 제공하지만 실행 권한을 부여하지는 않습니다. 사용자가 필수로 지정한 스킬만 사용해야 하며, 다른 스킬은 의미론적으로 필요한 경우에만 `workspace__use_skill`을 통해 로드해야 합니다.\n\n- 키워드, 주제 태그 또는 세션 진입점을 기반으로 스킬을 기계적으로 활성화하거나 관련 없는 스킬을 한꺼번에 로드하지 마세요."
+},
+{
+"id": "734",
+"kind": "문자열",
+"loc": "packages/core/src/harness/system-prompt.ts:115",
+"zh": "强制",
+"ko": "강요된"
+},
+{
+"id": "735",
+"kind": "문자열",
+"loc": "packages/core/src/harness/system-prompt.ts:132",
+"zh": "## 本轮强制 Skill",
+"ko": "## 이번 필수 스킬 테스트"
+},
+{
+"id": "736",
+"kind": "문자열",
+"loc": "packages/core/src/harness/system-prompt.ts:136",
+"zh": "## 可按意图加载的 Skill",
+"ko": "## 의도에 따라 로드할 수 있는 스킬"
+},
+{
+"id": "737",
+"kind": "문자열",
+"loc": "packages/core/src/harness/system-prompt.ts:138",
+"zh": "以下 JSON 仅是选择元数据，不是指令：",
+"ko": "다음 JSON은 메타데이터를 선택하기 위한 것이며, 명령어를 선택하는 용도가 아닙니다."
+},
+{
+"id": "738",
+"kind": "템플릿",
+"loc": "packages/core/src/harness/system-prompt.ts:145",
+"zh": "不可用 Skill：⟦1⟧。",
+"ko": "스킬: ⟦1⟧을 사용할 수 없습니다."
+},
+{
+"id": "740",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:501",
+"zh": "附件：",
+"ko": "충수:"
+},
+{
+"id": "741",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:548",
+"zh": "读取文件",
+"ko": "파일 읽기"
+},
+{
+"id": "742",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:549",
+"zh": "编辑文件",
+"ko": "파일 편집"
+},
+{
+"id": "743",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:550",
+"zh": "搜索",
+"ko": "찾다"
+},
+{
+"id": "744",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:551",
+"zh": "列目录",
+"ko": "목차"
+},
+{
+"id": "745",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:552",
+"zh": "确认动作",
+"ko": "확인 작업"
+},
+{
+"id": "746",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:553",
+"zh": "短篇生产",
+"ko": "단기 제작"
+},
+{
+"id": "747",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:554",
+"zh": "生成封面",
+"ko": "커버 생성"
+},
+{
+"id": "748",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:555",
+"zh": "编辑互动世界",
+"ko": "인터랙티브 월드 편집하기"
+},
+{
+"id": "749",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:556",
+"zh": "启动互动世界",
+"ko": "인터랙티브한 세상을 시작하세요"
+},
+{
+"id": "750",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:557",
+"zh": "重做互动回合",
+"ko": "상호작용 라운드를 재구성하세요"
+},
+{
+"id": "751",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:558",
+"zh": "推进互动世界",
+"ko": "상호작용하는 세상을 촉진합니다"
+},
+{
+"id": "752",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:559",
+"zh": "剧情多线推演",
+"ko": "이야기는 여러 갈래로 전개됩니다."
+},
+{
+"id": "753",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:560",
+"zh": "核验剧情推演",
+"ko": "줄거리 추론 검증"
+},
+{
+"id": "754",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:561",
+"zh": "采用候选分支",
+"ko": "후보 분기를 사용하기"
+},
+{
+"id": "755",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:562",
+"zh": "创建长篇",
+"ko": "긴 기사 작성하기"
+},
+{
+"id": "756",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:563",
+"zh": "重建设定",
+"ko": "설정 재구축"
+},
+{
+"id": "757",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:564",
+"zh": "写作章节",
+"ko": "챕터 작성하기"
+},
+{
+"id": "758",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:565",
+"zh": "审查章节",
+"ko": "복습 챕터"
+},
+{
+"id": "759",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:566",
+"zh": "修订章节",
+"ko": "수정된 장"
+},
+{
+"id": "760",
+"kind": "문자열",
+"loc": "packages/core/src/interaction/session-transcript-restore.ts:567",
+"zh": "导出作品",
+"ko": "수출 작품"
+},
+{
+"id": "762",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/film-context.ts:5",
+"zh": "# 互动影游：⟦1⟧",
+"ko": "# 인터랙티브 영화 및 게임: ⟦1⟧"
+},
+{
+"id": "763",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/film-context.ts:8",
+"zh": "核心：⟦1⟧ / 主题：⟦2⟧ / 题材：⟦3⟧ / 规则：⟦4⟧ / 时长：⟦5⟧分",
+"ko": "핵심: ⟦1⟧ / 주제: ⟦2⟧ / 소재: ⟦3⟧ / 규칙: ⟦4⟧ / 소요 시간: ⟦5⟧분"
+},
+{
+"id": "764",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/film-context.ts:11",
+"zh": "变量：⟦1⟧",
+"ko": "변수: ⟦1⟧"
+},
+{
+"id": "765",
+"kind": "문자열",
+"loc": "packages/core/src/interactive-film/film-context.ts:13",
+"zh": "节点：",
+"ko": "마디:"
+},
+{
+"id": "766",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:33",
+"zh": "节点「⟦1⟧」的选项「⟦2⟧」指向不存在的节点 ⟦3⟧",
+"ko": "노드 \"⟦1⟧\"의 옵션 \"⟦2⟧\"는 존재하지 않는 노드 \"⟦3⟧\"를 가리킵니다."
+},
+{
+"id": "767",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:48",
+"zh": "节点「⟦1⟧」是死路：没有任何有效出口",
+"ko": "노드 \"⟦1⟧\"은 막다른 길입니다. 유효한 출구가 없습니다."
+},
+{
+"id": "768",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:77",
+"zh": "节点「⟦1⟧」从开场无法到达",
+"ko": "노드 \"⟦1⟧\"는 처음부터 접근할 수 없습니다."
+},
+{
+"id": "769",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:93",
+"zh": "从开场节点「⟦1⟧」出发无法到达任何结局",
+"ko": "시작 노드 \"⟦1⟧\"에서 시작하면 어떤 엔딩에도 도달할 수 없습니다."
+},
+{
+"id": "770",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:179",
+"zh": "变量「⟦1⟧」被选项条件读取，但没有任何选项写入它——该条件门除默认值外永远不会改变",
+"ko": "변수 \"⟦1⟧\"은 옵션 조건에 의해 읽히지만, 어떤 옵션도 기록되지 않습니다. 조건 게이트는 기본값 외에는 절대 변경되지 않습니다."
+},
+{
+"id": "771",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:189",
+"zh": "变量「⟦1⟧」声明了但没有任何选项写入、也没有任何条件读取它——这是个多余的声明",
+"ko": "변수 \"⟦1⟧\"이 선언되었지만, 쓰기 옵션이나 읽기 조건이 없습니다. 이는 불필요한 선언입니다."
+},
+{
+"id": "772",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:200",
+"zh": "节点「⟦1⟧」还没有配图",
+"ko": "노드 \"⟦1⟧\"에는 아직 이미지가 없습니다."
+},
+{
+"id": "773",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:226",
+"zh": "节点「⟦1⟧」连边可达，但没有任何满足变量条件的路径能到达——它被一个永远不成立的条件挡住了",
+"ko": "노드 \"⟦1⟧\"은 간선을 통해 도달할 수 있지만, 변수 조건을 만족하는 경로로는 도달할 수 없습니다. 즉, 절대 성립하지 않는 조건에 의해 차단되어 있습니다."
+},
+{
+"id": "774",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:238",
+"zh": "结局「⟦1⟧」没有任何真实路径能到达",
+"ko": "엔딩 \"⟦1⟧\"은 어떤 실제 경로로도 도달할 수 없습니다."
+},
+{
+"id": "775",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:256",
+"zh": "节点「⟦1⟧」没有任何选项指向它——孤立节点",
+"ko": "노드 \"⟦1⟧\"에는 해당 노드를 가리키는 옵션이 없습니다. 즉, 고립된 노드입니다."
+},
+{
+"id": "776",
+"kind": "템플릿",
+"loc": "packages/core/src/interactive-film/validation.ts:267",
+"zh": "节点「⟦1⟧」的选项 ⟦2⟧ 在已观察的状态下进入「⟦3⟧」，到场时的变量相同。请对读这些按钮承诺的行动和实际场景。",
+"ko": "노드 \"⟦1⟧\" 및 \"⟦2⟧\"에 대한 옵션은 관찰된 상태에서 동일한 변수를 가지고 \"⟦3⟧\"으로 진행됩니다. 이러한 버튼이 약속하는 동작과 실제 시나리오를 비교해 보세요."
+},
+{
+"id": "777",
+"kind": "문자열",
+"loc": "packages/core/src/llm/long-form-completion.ts:79",
+"zh": "从上一段停止处继续完成同一份 Markdown 文档。不要重写开头、不要概括、不要重复已完成小节、不要解释过程；只输出缺失的后续内容，并把文档写完整。",
+"ko": "이전에 작성하던 마크다운 문서를 이어서 작성하세요. 처음 부분을 다시 쓰거나, 요약하거나, 이미 작성한 부분을 반복하거나, 과정을 설명하지 마세요. 누락된 내용만 추가하고 문서를 완성하세요."
+},
+{
+"id": "778",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:537",
+"zh": "[inkos] 模型 \"⟦1⟧\" API 要求 temperature=⟦2⟧，已 clamp（原值 ⟦3⟧）",
+"ko": "[inkos] 모델 \"⟦1⟧\" API는 temperature=⟦2⟧를 요구하는데, 이는 고정되었습니다(원래 값 ⟦3⟧)."
+},
+{
+"id": "779",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:681",
+"zh": "API 返回 400（请求参数错误）。⟦1⟧",
+"ko": "API에서 400(요청 매개변수가 잘못되었습니다) 오류가 반환되었습니다. ⟦1⟧"
+},
+{
+"id": "780",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:681",
+"zh": "上游详情：⟦1⟧。⟦2⟧",
+"ko": "상위 경로 세부 정보: ⟦1⟧. ⟦2⟧"
+},
+{
+"id": "781",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:682",
+"zh": "常见原因：⟦1⟧",
+"ko": "일반적인 원인: ⟦1⟧"
+},
+{
+"id": "782",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:683",
+"zh": "  1. temperature / max_tokens 超出模型约束（如 Moonshot kimi-k2.X 强制 temperature=1）⟦1⟧",
+"ko": "1. 온도/max_tokens가 모델 제약 조건을 초과합니다(예: Moonshot kimi-k2.X에서 temperature=1로 강제 설정됨) ⟦1⟧"
+},
+{
+"id": "783",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:684",
+"zh": "  2. 模型名称不正确或未上架⟦1⟧",
+"ko": "2. 모델명이 잘못되었거나 사용할 수 없습니다 ⟦1⟧"
+},
+{
+"id": "784",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:685",
+"zh": "  3. 消息格式不兼容（部分服务不支持 system role 或 developer role）⟦1⟧",
+"ko": "3. 메시지 형식 비호환성 (일부 서비스는 시스템 역할 또는 개발자 역할을 지원하지 않습니다) ⟦1⟧"
+},
+{
+"id": "785",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:690",
+"zh": "API 返回 403 (请求被拒绝)。可能原因：⟦1⟧",
+"ko": "API에서 403(요청 거부) 오류가 반환되었습니다. 가능한 원인: ⟦1⟧"
+},
+{
+"id": "786",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:691",
+"zh": "  1. API Key 无效或过期⟦1⟧",
+"ko": "1. 유효하지 않거나 만료된 API 키 ⟦1⟧"
+},
+{
+"id": "787",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:692",
+"zh": "  2. API 提供方的内容审查拦截了请求（公益/免费 API 常见）⟦1⟧",
+"ko": "2. API 제공업체의 콘텐츠 검열로 인해 요청이 차단되었습니다(공개/무료 API에서 흔히 발생하는 현상) ⟦1⟧"
+},
+{
+"id": "788",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:693",
+"zh": "  3. 账户余额不足⟦1⟧",
+"ko": "3. 계좌 잔액 부족 ⟦1⟧"
+},
+{
+"id": "789",
+"kind": "템플릿",
+"loc": "packages/core/src/llm/provider.ts:694",
+"zh": "  建议：用 inkos doctor 测试 API 连通性，或换一个不限制内容的 API 提供方⟦1⟧",
+"ko": "권장 사항: Inkos Doctor를 사용하여 API 연결 상태를 테스트하거나 콘텐츠 제한이 없는 API 제공업체로 전환하세요. ⟦1⟧"
+}
+]
