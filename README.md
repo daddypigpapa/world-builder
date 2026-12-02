@@ -11,6 +11,9 @@
 
 세 방법 모두 같은 볼트 파일 구조를 쓴다. 섞어 써도 된다.
 
+**설명서:** [사용자설명서](docs/사용자설명서.html) (엔진별 사용법·그림) · [기술설명서](docs/기술설명서.md) (구성·설치·점검·고장 탐구)
+InkOS 는 서브모듈(`vendor/inkos2`, Narcooo/inkos @ 21bc2d2a, AGPL-3.0)이고, 로컬 수정분은 `vendor/inkos2-ko.patch` 다. 받는 법은 기술설명서 §20.
+
 ## 설치 (PowerShell)
 
 ```powershell
