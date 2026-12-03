@@ -1,4 +1,4 @@
-// 시나리오회의 모듈 — topdown_scenario_creator 엔진. 화면 뿌리: #sc-nav, #sc-app.
+// 시나리오팀 화면 — topdown_scenario_creator 엔진. 화면 뿌리: #sc-nav, #sc-app.
 // 사람이 쓰는 md(답 블록 ```답 … ```, 체크박스 - [ ])는 엔진 계약이다. 폼으로 보여 주되 저장할 때 원형을 그대로 되살린다.
 const SC = (() => {
   const TABS = [["progress", "진행"], ["docs", "문서"], ["graph", "그래프"]];
@@ -95,7 +95,7 @@ const SC = (() => {
         <dt>세계 규칙</dt><dd>${sd.world_rules ?? 0}</dd><dt>부</dt><dd>${sd.parts ?? 0}</dd><dt>시퀀스</dt><dd>${sd.sequences ?? 0}</dd><dt>씬</dt><dd>${st.scenes.length}</dd>
         <dt>인물</dt><dd>${sd.characters ?? 0}</dd><dt>사건</dt><dd>${sd.events ?? 0}</dd><dt>Belief</dt><dd>${sd.beliefs ?? 0}</dd><dt>복선</dt><dd>${sd.setup_payoff ?? 0}</dd>
         <dt>Q-시트</dt><dd>${st.files.qsheets.length}</dd><dt>폴더</dt><dd class="mono" style="word-break:break-all;font-size:11.5px">${esc(st.root)}</dd></dl></section>
-      <section class="card c12"><header><h2>연계 — 설정증식에서 가져오기</h2><span class="chip t">설정 → 시나리오</span></header>
+      <section class="card c12"><header><h2>연계 — 설정에서 가져오기</h2><span class="chip t">설정 → 시나리오</span></header>
         <p class="muted">볼트의 인물은 '등장인물', 해결된 모순의 장치는 '절대 규칙', 그 밖의 개체는 '세계관 노트'에 표시된 블록으로 들어간다. 사람이 쓴 줄은 그대로 두고, 다시 보내면 블록만 바뀐다. 엔진은 start_plan 에서 <b>체크한 후보만</b> 반영한다.</p>
         <div class="row"><label class="sccheck" style="margin:0"><input type="checkbox" id="scInc"> 미확정 개체도 (미확정 표시)</label><button class="btn" onclick="SC.fromWorld()">기획서에 넣기</button></div></section></div>`;
   }

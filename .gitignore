@@ -11,4 +11,4 @@ key.env
 .venv/
 __pycache__/
 .pytest_cache/
-i18n/backup/
+draft/i18n/backup/

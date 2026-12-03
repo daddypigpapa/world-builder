@@ -22,7 +22,7 @@ const ED = (() => {
     const fs = st.imports.filter((f) => f.name.startsWith("inkos-"));
     if (!fs.length) return "";
     return `<section class="card c12"><header><h2>집필에서 온 원고</h2><span class="chip o">집필 → 편집</span></header>
-      <p class="muted">자동집필 영역에서 보낸 장 사본이다. 합평·점검 때 설정 노트 자리에 볼트 정전 요약이 들어간다.</p>
+      <p class="muted">집필 영역에서 보낸 장 사본이다. 합평·점검 때 설정 노트 자리에 볼트 정전 요약이 들어간다.</p>
       <label class="sccheck" style="margin:0 0 6px"><input type="checkbox" id="edInc"> 미확정 개체도 설정 노트에</label>
       ${fs.map((f) => `<div class="sccmd"><span class="mono" style="flex:1">${esc(f.name)}</span><button class="btn sm" onclick="ED.fileJob('review','imports/${esc(f.name)}')">합평 (5인)</button><button class="btn sm" onclick="ED.fileJob('consistency','imports/${esc(f.name)}')">일관성 점검</button></div>`).join("")}</section>`;
   }
@@ -86,7 +86,7 @@ const ED = (() => {
     let body = '<div class="empty">산출물이 없다</div>';
     if (outPath) {
       const d = await api("/api/editing/output?path=" + encodeURIComponent(outPath)).catch((e) => ({ text: e.message }));
-      body = `<header><h2 class="mono" style="font-size:13px">${esc(outPath)}</h2>${outPath.startsWith("30_reviews/") ? `<div class="row"><span class="faint" style="font-size:12px">고른 부분(없으면 전체)을 되먹임 →</span><button class="btn sm" onclick="ED.feed('worldbuild')">설정</button><button class="btn sm" onclick="ED.feed('scenario')">시나리오</button></div>` : ""}</header><div class="scroll" style="max-height:66vh;white-space:pre-wrap;font-size:13.5px;line-height:1.7">${esc(d.text.replace(/^---\n[\s\S]*?\n---\n/, ""))}</div>`;
+      body = `<header><h2 class="mono" style="font-size:13px">${esc(outPath)}</h2>${outPath.startsWith("30_reviews/") ? `<div class="row"><span class="faint" style="font-size:12px">고른 부분(없으면 전체)을 되먹임 →</span><button class="btn sm" onclick="ED.feed('premise')">설정</button><button class="btn sm" onclick="ED.feed('scenario')">시나리오</button></div>` : ""}</header><div class="scroll" style="max-height:66vh;white-space:pre-wrap;font-size:13.5px;line-height:1.7">${esc(d.text.replace(/^---\n[\s\S]*?\n---\n/, ""))}</div>`;
     }
     return `<div class="grid"><section class="card c4"><header><h2>산출물</h2><span class="chip">${os.length}</span></header><div class="scroll" style="max-height:66vh">
       ${os.map((o) => `<div class="edtree ${o.path === outPath ? "on" : ""}" onclick="ED.show('${esc(o.path)}')"><span class="chip">${KIND[o.kind]}</span> ${esc(o.name)}<div class="faint mono" style="font-size:10.5px">${esc(o.created_at)}</div></div>`).join("")}</div></section>

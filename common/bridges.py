@@ -3,7 +3,7 @@
 
 1 설정 → 시나리오  정전(선택: 미확정) 개체를 기획서.md 의 표시된 블록으로 넣는다. 엔진은 기획서만 읽고(intake.py:243),
                     체크한 후보만 그래프에 반영한다. 다시 보내면 블록만 바뀐다.
-2 설정 → 집필      정전 요약 md 를 InkOS 자료로 넣고 책에 연결한다(LLM 없음, inkos_bind.mjs).
+2 설정 → 집필      정전 요약 md 를 InkOS 자료로 넣고 책에 연결한다(LLM 없음, draft/draft_inkos_bind.mjs).
 3 시나리오 → 집필  Q-시트를 장 지시(context)로 쓴다 — 화면에서 고르면 집필 지시 칸에 채운다(서버 일 없음).
 4 집필 → 편집      장 원고를 편집 작업 폴더 imports/ 에 사본으로 넣는다. 합평·점검이 그 사본을 대상으로 돈다.
 5 편집 → 설정·시나리오  점검 결과에서 사람이 고른 부분을 각 영역의 feedback/ 함에 넣는다(채택은 사람이).
@@ -14,10 +14,13 @@ import subprocess
 from datetime import datetime
 from pathlib import Path
 
-import wbx
+from common import base
+from draft import draft_engine
+from editing import editing_engine
+from premise import premise_engine
 
-BIND = Path(__file__).with_name("inkos_bind.mjs")
-CORE = wbx.ROOT / "vendor" / "inkos2" / "packages" / "core" / "dist" / "index.js"
+BIND = base.ROOT / "draft" / "draft_inkos_bind.mjs"
+CORE = base.ROOT / "vendor" / "inkos2" / "packages" / "core" / "dist" / "index.js"
 SKIP_FIELDS = ("anchor",)  # 실존 앵커는 머리말에만 둔다 (본문에 실존 이름 금지)
 
 
@@ -26,7 +29,7 @@ def _stamp():
 
 
 def entities(vault, include_draft=False):
-    idx = wbx.read_index(Path(vault))
+    idx = premise_engine.read_index(Path(vault))
     ok = ("canon", "draft") if include_draft else ("canon",)
     es = idx["entities"].values() if isinstance(idx["entities"], dict) else idx["entities"]
     return sorted((e for e in es if e.get("status") in ok), key=lambda e: (e.get("status") != "canon", e.get("type", ""), e.get("name", "")))
@@ -44,7 +47,7 @@ def canon_digest(vault, include_draft=False):
         out.append(f"## {e['name']}{_tag(e)} — {e.get('type', '')}")
         out += [f"- {k}: {v}" for k, v in (e.get("fields") or {}).items() if k not in SKIP_FIELDS and v]
         out.append("")
-    idx = wbx.read_index(Path(vault))
+    idx = premise_engine.read_index(Path(vault))
     res = [t for t in idx.get("tensions", []) if t.get("status") == "resolved" and t.get("device")]
     if res:
         out.append("## 해결된 모순 (지켜야 할 장치)")
@@ -83,7 +86,7 @@ def to_scenario(vault, scenario_root, include_draft=False):
     others = [e for e in es if e.get("type") != "person"]
     brief = lambda e: "; ".join(f"{k} {v}" for k, v in list((e.get("fields") or {}).items())[:4] if k not in SKIP_FIELDS)  # noqa: E731
     lines = _put_block(lines, "### 등장인물", [head] + [f"- {e['name']} — {brief(e)}{_tag(e)}" for e in people] + [END])
-    idx = wbx.read_index(Path(vault))
+    idx = premise_engine.read_index(Path(vault))
     rules = [f"- {t['device'].split('. ')[0].rstrip('.')}. (설정증식 {t['id']})" for t in idx.get("tensions", []) if t.get("status") == "resolved" and t.get("device")]
     lines = _put_block(lines, "### 절대 규칙", [head] + rules + [END])
     lines = _put_block(lines, "## 세계관 노트", [head] + [f"{e['name']}{_tag(e)}({e.get('type')}): {brief(e)}." for e in others] + [END])
@@ -103,7 +106,7 @@ def to_drafting(vault, inkos_root, book, include_draft=False):
         raise ValueError("넘길 개체가 없다 (정전 0개 — 미확정 포함을 켜거나 설정증식에서 승격한다)")
     rel = Path("inbox") / f"canon-{datetime.now().strftime('%Y%m%d-%H%M%S')}.md"
     (Path(inkos_root) / rel).parent.mkdir(parents=True, exist_ok=True)
-    wbx.wr(Path(inkos_root) / rel, text)
+    base.wr(Path(inkos_root) / rel, text)
     r = subprocess.run(["node", str(BIND), str(CORE), str(inkos_root), book, rel.as_posix(), "설정 정전 요약",
                         "세계관 사실 확인", "설정증식 정전 요약. 본문에 그대로 옮기지 말 것"],
                        cwd=str(inkos_root), stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -115,11 +118,10 @@ def to_drafting(vault, inkos_root, book, include_draft=False):
 # ── 4 집필 → 편집 ──
 
 def to_editing(inkos_root, book, number, editing_ws):
-    from modules import drafting, editing
-    c = drafting.chapter(inkos_root, book, number)
-    d = editing.imports_dir(editing_ws)
+    c = draft_engine.chapter(inkos_root, book, number)
+    d = editing_engine.imports_dir(editing_ws)
     name = f"inkos-{book}-{int(number):04d}.md"
-    wbx.wr(d / name, f"<!-- 출처: 자동집필 {inkos_root} · {book} · {c['file']} · {_stamp()} -->\n{c['text']}")
+    base.wr(d / name, f"<!-- 출처: 자동집필 {inkos_root} · {book} · {c['file']} · {_stamp()} -->\n{c['text']}")
     return {"file": f"imports/{name}"}
 
 
@@ -129,5 +131,5 @@ def feedback(target_dir, report, excerpt):
     d = Path(target_dir) / "feedback"
     d.mkdir(parents=True, exist_ok=True)
     p = d / f"편집점검-{datetime.now().strftime('%Y%m%d-%H%M%S')}.md"
-    wbx.wr(p, f"# 편집 점검 되먹임\n<!-- 출처: 편집 {report} · {_stamp()} · 채택 여부는 사람이 정한다 -->\n\n{excerpt.strip()}\n")
+    base.wr(p, f"# 편집 점검 되먹임\n<!-- 출처: 편집 {report} · {_stamp()} · 채택 여부는 사람이 정한다 -->\n\n{excerpt.strip()}\n")
     return {"file": str(p)}

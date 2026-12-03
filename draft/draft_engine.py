@@ -14,10 +14,9 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-import llm
-import wbx
+from common import base, llm
 
-CLI = wbx.ROOT / "vendor" / "inkos2" / "packages" / "cli" / "dist" / "index.js"
+CLI = base.ROOT / "vendor" / "inkos2" / "packages" / "cli" / "dist" / "index.js"
 # 백만 토큰당 (입력, 출력, 캐시 읽기, 캐시 쓰기). InkOS(pi-ai)는 5분 캐시라 쓰기 = 입력 × 1.25
 PRICE = {k: (p[0], p[1], p[2], p[0] * 1.25) for k, p in llm.PRICES.items()}
 MODES = ("spot-fix", "polish", "rewrite", "rework", "anti-detect")
@@ -28,7 +27,7 @@ def _now():
 
 
 def model():
-    return llm.MODEL_IDS.get(wbx.load_settings()["roles"]["drafting"]["model"], "claude-sonnet-5-5")
+    return llm.MODEL_IDS.get(base.load_settings()["roles"]["drafting"]["model"], "claude-sonnet-5-5")
 
 
 def usage(root, since=""):
@@ -63,7 +62,7 @@ def run(root, args, log, llm_call=False, max_usd=None):
     env = {**os.environ, "NO_COLOR": "1"}
     cmd = ["node", str(CLI)]
     if llm_call:
-        key = llm.load_api_key(wbx.ROOT)
+        key = llm.load_api_key(base.ROOT)
         if not key:
             raise ValueError("집필은 API 키가 필요하다 (~/claude/key.env 의 ANTHROPIC_API_KEY). InkOS 는 구독 모드를 쓰지 못한다")
         env["ANTHROPIC_API_KEY"] = key  # 하위 프로세스 환경에만 넣는다
@@ -126,7 +125,7 @@ def create_book(root, p, log, max_usd=None):
     root = Path(root)
     (root / "inbox").mkdir(exist_ok=True)
     brief = root / "inbox" / f"brief-{int(time.time())}.md"
-    wbx.wr(brief, p["brief"])
+    base.wr(brief, p["brief"])
     before = {b["id"] for b in books(root)}
     run(root, ["book", "create", "--title", p["title"], "--genre", p.get("genre") or "other", "--platform", "other",
                "--target-chapters", str(int(p["chapters"])), "--chapter-words", str(int(p["words"])),
@@ -137,9 +136,9 @@ def create_book(root, p, log, max_usd=None):
     bid = new[0]["id"]
     if p.get("min") and p.get("max"):
         f = _book_dir(root, bid) / "book.json"
-        b = json.loads(wbx.rd(f))
+        b = json.loads(base.rd(f))
         b["minChapterLength"], b["maxChapterLength"] = int(p["min"]), int(p["max"])
-        wbx.wr(f, json.dumps(b, ensure_ascii=False, indent=2))
+        base.wr(f, json.dumps(b, ensure_ascii=False, indent=2))
         log(f"분량 범위 {p['min']}~{p['max']}자를 book.json 에 적었다")
     return {"bookId": bid}
 
@@ -158,7 +157,7 @@ def run_cmd(root, p, log, max_usd=None):
         if (p.get("context") or "").strip():
             f = Path(root) / "inbox" / f"context-{int(time.time())}.md"
             f.parent.mkdir(exist_ok=True)
-            wbx.wr(f, p["context"])
+            base.wr(f, p["context"])
             a += ["--context-file", str(f.relative_to(root))]
         return run(root, a + ["--json"], log, True, max_usd)
     if c == "revise":
@@ -176,9 +175,9 @@ def run_cmd(root, p, log, max_usd=None):
 def books(root):
     out = []
     for bj in sorted(Path(root).glob("works/*/source/book.json")):
-        b = json.loads(wbx.rd(bj))
+        b = json.loads(base.rd(bj))
         idx = bj.parent / "chapters" / "index.json"
-        chs = json.loads(wbx.rd(idx)) if idx.exists() else []
+        chs = json.loads(base.rd(idx)) if idx.exists() else []
         files = {int(f.name[:4]): f.name for f in (bj.parent / "chapters").glob("[0-9][0-9][0-9][0-9]_*.md")}
         b["chapters"] = [{k: c.get(k) for k in ("number", "title", "wordCount", "observations", "lengthSpec", "updatedAt")}
                          | {"file": files.get(c.get("number"))} for c in chs]
@@ -199,4 +198,4 @@ def chapter(root, bid, n):
     f = next(d.glob(f"{int(n):04d}_*.md"), None)
     if not f:
         raise ValueError(f"{n}장 파일이 없다")
-    return {"book": bid, "number": int(n), "file": f.name, "text": wbx.rd(f)}
+    return {"book": bid, "number": int(n), "file": f.name, "text": base.rd(f)}

@@ -1,5 +1,5 @@
 // 통합 스튜디오 공통: API 호출, 알림, 백엔드 선택, 작업 큐 표시, 작품 선택.
-// 모듈 스크립트(mod-*.js)는 이 파일 뒤에 읽힌다. 작업이 끝나면 "studio:job" 이벤트를 보낸다.
+// 모듈 스크립트(premise.js·scenario.js·draft.js·editing.js)는 이 파일 뒤에 읽힌다. 작업이 끝나면 "studio:job" 이벤트를 보낸다.
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 let S = null, W = null, activeJob = null;  // S: /api/state, W: /api/works
@@ -25,7 +25,7 @@ async function refresh() {
 }
 
 // ───────── 작업 ─────────
-const JOB_KO = { single: "대화형", batch: "배치", contradict: "모순 화해", brainstorm: "브레인스토밍", bs_resume: "브레인스토밍 이어서", scenario: "시나리오 엔진", drafting: "자동집필 (InkOS)", editing: "편집" };
+const JOB_KO = { single: "대화형", batch: "배치", contradict: "모순 화해", brainstorm: "브레인스토밍", bs_resume: "브레인스토밍 이어서", scenario: "시나리오 엔진", drafting: "집필 (InkOS)", editing: "편집" };
 async function runJob(kind, params) {
   if (activeJob && activeJob.status !== "done" && activeJob.status !== "error") return toast("이미 실행 중인 작업이 있다");
   const { id } = await api("/api/jobs", { kind, params: { backend: S.settings.backend, ...params } });

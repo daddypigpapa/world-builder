@@ -18,7 +18,7 @@
   .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--o); display: inline-block; animation: pl 1.2s infinite; }
   .pulse.done { background: var(--t); animation: none; } .pulse.error { background: var(--r); animation: none; }
   @keyframes pl { 50% { opacity: .25; } }
-  /* 설정증식 모듈이 쓰는 부품 */
+  /* 설정팀 화면(premise.js)이 쓰는 부품 */
   .modeinfo { font-size: 12px; color: var(--ink-2); margin-top: 6px; }
   .catgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 6px 14px; }
   .catgrid label { display: flex; gap: 6px; align-items: center; margin: 0; color: var(--ink); }
@@ -90,16 +90,16 @@
 </div>
 <nav class="stages" id="stages"></nav>
 <main class="panes" id="panes">
-  <section class="pane" data-mod="worldbuild">
-    <div class="panehead"><h1>설정증식</h1><nav class="nav" id="wb-nav"></nav><span class="paneSel"></span></div>
+  <section class="pane" data-mod="premise">
+    <div class="panehead"><h1>설정</h1><nav class="nav" id="wb-nav"></nav><span class="paneSel"></span></div>
     <div class="wrap" id="wb-app"></div>
   </section>
   <section class="pane" data-mod="scenario">
-    <div class="panehead"><h1>시나리오회의</h1><nav class="nav" id="sc-nav"></nav><span class="paneSel"></span></div>
+    <div class="panehead"><h1>시나리오</h1><nav class="nav" id="sc-nav"></nav><span class="paneSel"></span></div>
     <div class="wrap" id="sc-app"></div>
   </section>
-  <section class="pane" data-mod="drafting">
-    <div class="panehead"><h1>자동집필</h1><nav class="nav" id="dr-nav"></nav><span class="paneSel"></span></div>
+  <section class="pane" data-mod="draft">
+    <div class="panehead"><h1>집필</h1><nav class="nav" id="dr-nav"></nav><span class="paneSel"></span></div>
     <div class="wrap" id="dr-app"></div>
   </section>
   <section class="pane" data-mod="editing">
@@ -110,26 +110,27 @@
 <div class="jobdock" id="jobdock" hidden></div>
 
 <script src="/web/core.js"></script>
-<script src="/web/mod-worldbuild.js"></script>
-<script src="/web/mod-scenario.js"></script>
-<script src="/web/mod-drafting.js"></script>
-<script src="/web/mod-editing.js"></script>
+<script src="/web/premise.js"></script>
+<script src="/web/scenario.js"></script>
+<script src="/web/draft.js"></script>
+<script src="/web/editing.js"></script>
 <script>
 // ───────── 스튜디오: 작품 선택 · 단계 막대 · 화면 배치 ─────────
 const MODS = [
-  { id: "worldbuild", n: "01", name: "설정증식", color: "--t" },
-  { id: "scenario", n: "02", name: "시나리오회의", color: "--b" },
-  { id: "drafting", n: "03", name: "자동집필", color: "--o" },
+  { id: "premise", n: "01", name: "설정", color: "--t" },
+  { id: "scenario", n: "02", name: "시나리오", color: "--b" },
+  { id: "draft", n: "03", name: "집필", color: "--o" },
   { id: "editing", n: "04", name: "편집", color: "--r" },
 ];
-let L = { mode: "single", focus: "worldbuild", left: "worldbuild", right: "scenario" };
+let L = { mode: "single", focus: "premise", left: "premise", right: "scenario" };
 try { Object.assign(L, JSON.parse(localStorage.getItem("studio-layout") || "{}")); } catch (e) {}
+for (const k of ["focus", "left", "right"]) if (!MODS.some((m) => m.id === L[k])) L[k] = k === "right" ? "scenario" : "premise";  // 옛 id(worldbuild·drafting) 저장값
 const saveL = () => { try { localStorage.setItem("studio-layout", JSON.stringify(L)); } catch (e) {} };
 let SC_STATUS = null, DR_STATUS = null, ED_STATUS = null;
 const curWork = () => W.works.find((w) => w.id === W.current) || {};
 
 function stageStatus(m) {
-  if (m.id === "worldbuild") {
+  if (m.id === "premise") {
     if (!S.vault_ready) return "볼트 없음";
     return `정전 ${S.counts.canon} · 미확정 ${S.counts.draft} · 모순 ${S.tensions.open}`;
   }
@@ -139,7 +140,7 @@ function stageStatus(m) {
     const p = st.progress || {};
     return `${p.stage || "D0"} · 씬 ${st.scenes.length} · Q-시트 ${st.files.qsheets.length}${st.pending ? " · 답할 질문 있음" : ""}`;
   }
-  if (m.id === "drafting") {
+  if (m.id === "draft") {
     const st = DR_STATUS;
     if (!st || !st.exists) return "프로젝트 없음";
     const b = (st.books || [])[0];

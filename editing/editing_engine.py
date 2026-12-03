@@ -4,10 +4,10 @@
 git 커밋(내용 불변)과 .gitignore 추가뿐이다. 본문은 사람이 쓰고, AI 는 회의·기획·초안 시안·합평·점검만 한다.
 
 바뀐 점:
-- LLM 은 통합 백엔드(wbx.Engine, 구독/API)의 "editing" 역할 하나로 부른다. StoryDeck 의 Gemini 배정은 없앴다.
+- LLM 은 통합 백엔드(llm_engine.Engine, 구독/API)의 "editing" 역할 하나로 부른다. StoryDeck 의 Gemini 배정은 없앴다.
 - 산출물은 작품 폴더 works/<작품>/editing/ 의 md(YAML 머리말). 스냅샷 기록은 그 안의 snapshots.json.
 - GitPython 대신 git 명령을 직접 부른다. SQLite·FastAPI·작업 큐는 통합 서버 것을 쓴다.
-프롬프트 14종은 defaults/editing_prompts/ (StoryDeck prompts/ 사본).
+프롬프트 14종은 editing/prompts/ (StoryDeck prompts/ 사본).
 """
 import json
 import re
@@ -19,10 +19,10 @@ from pathlib import Path
 
 import yaml
 
-import wbx
-from modules import nwreader
+from common import base, llm_engine
+from editing import editing_nwreader
 
-PROMPTS = wbx.ROOT / "defaults" / "editing_prompts"
+PROMPTS = Path(__file__).resolve().parent / "prompts"
 TEXT = {"type": "object", "properties": {"text": {"type": "string"}}, "required": ["text"], "additionalProperties": False}
 SUBDIRS = {"meeting": "00_meetings", "plan": "10_planning", "draft": "20_drafts", "review-report": "30_reviews", "import": "imports"}
 IMPORT_EXTS = {".md", ".txt", ".json"}
@@ -123,26 +123,26 @@ def safe_output(ws, rel):
 # ───────────── novelWriter 판독 → LLM 입력 ─────────────
 
 def _bodies(proj, files):
-    return "\n\n".join(f"### {f.name}\n{nwreader.read_doc_body(proj, f.handle) or '(빈 문서)'}" for f in files)
+    return "\n\n".join(f"### {f.name}\n{editing_nwreader.read_doc_body(proj, f.handle) or '(빈 문서)'}" for f in files)
 
 
 def extract_target(proj, handle):
     """합평 대상: 라벨, 하위 본문, @char/@pov/@location/@mention 으로 역참조한 설정 노트."""
-    files = nwreader.subtree_files(proj, handle)
+    files = editing_nwreader.subtree_files(proj, handle)
     if not files:
         raise EditError(f"대상 문서를 찾지 못함: {handle}")
     refs = {v for f in files for k in ("char", "pov", "location", "mention")
-            for v in nwreader.read_doc_meta(proj, f.handle).get(k, []) or []}
-    idx = nwreader.tag_index(proj)
+            for v in editing_nwreader.read_doc_meta(proj, f.handle).get(k, []) or []}
+    idx = editing_nwreader.tag_index(proj)
     notes = [f"[{t}]\n{b}" for t in sorted(refs) if (h := idx.get(t)) and h != handle
-             and (b := nwreader.read_doc_body(proj, h))]
+             and (b := editing_nwreader.read_doc_body(proj, h))]
     return proj.items[handle].name, _bodies(proj, files), "\n\n".join(notes) or "(연결된 설정 노트 없음)"
 
 
 def gather(proj, scope):
     """일관성 점검 대상: scope 하위(없으면 NOVEL 원고 전체) + @tag 를 가진 모든 설정 노트(대상 제외)."""
     if scope:
-        files = nwreader.subtree_files(proj, scope)
+        files = editing_nwreader.subtree_files(proj, scope)
         if not files:
             raise EditError(f"대상 문서를 찾지 못함: {scope}")
         label = proj.items[scope].name
@@ -151,8 +151,8 @@ def gather(proj, scope):
                        key=lambda f: (f.root, f.order))
         label = f"{proj.title} 전체"
     hs = {f.handle for f in files}
-    notes = [f"[{t}]\n{b}" for t, h in sorted(nwreader.tag_index(proj).items()) if h not in hs
-             and (b := nwreader.read_doc_body(proj, h))]
+    notes = [f"[{t}]\n{b}" for t, h in sorted(editing_nwreader.tag_index(proj).items()) if h not in hs
+             and (b := editing_nwreader.read_doc_body(proj, h))]
     return label, _bodies(proj, files), "\n\n".join(notes) or "(연결된 설정 노트 없음)"
 
 
@@ -184,7 +184,7 @@ def is_clean(nw):
 
 def _index(ws):
     p = Path(ws) / "snapshots.json"
-    return p, (json.loads(wbx.rd(p)) if p.exists() else [])
+    return p, (json.loads(base.rd(p)) if p.exists() else [])
 
 
 def snapshot(ws, nw, label="", report=None):
@@ -197,13 +197,13 @@ def snapshot(ws, nw, label="", report=None):
         _git(nw, "commit", "-q", "-m", label)
     h = _git(nw, "rev-parse", "HEAD").stdout.strip()
     try:
-        stats = nwreader.project_stats(nw)
-    except nwreader.NwReaderError:
+        stats = editing_nwreader.project_stats(nw)
+    except editing_nwreader.NwReaderError:
         stats = {}
     s = {"id": uuid.uuid4().hex[:12], "git_hash": h, "label": label, "stats": stats, "created_at": _now(), "report": report}
     p, idx = _index(ws)
     p.parent.mkdir(parents=True, exist_ok=True)
-    wbx.wr(p, json.dumps([s] + idx, ensure_ascii=False, indent=2))
+    base.wr(p, json.dumps([s] + idx, ensure_ascii=False, indent=2))
     return s
 
 
@@ -238,7 +238,7 @@ def linked_report_text(ws, to_hash):
 # ───────────── LLM 파이프라인 ─────────────
 
 def prompt(cat, name):
-    return wbx.rd(PROMPTS / cat / f"{name}.md")
+    return base.rd(PROMPTS / cat / f"{name}.md")
 
 
 def ask(eng, cat, name, user, max_tokens=8000):
@@ -286,11 +286,11 @@ def drafts(eng, ws, title, card, n=2):
 def file_target(ws, rel, notes):
     """집필에서 넘어온 사본(imports/) 을 대상으로: 라벨, 본문, 설정 노트(정전 요약)."""
     p = safe_output(ws, rel)
-    return p.stem, re.sub(r"^<!--.*?-->\n", "", wbx.rd(p), flags=re.S), notes or "(연결된 설정 노트 없음)"
+    return p.stem, re.sub(r"^<!--.*?-->\n", "", base.rd(p), flags=re.S), notes or "(연결된 설정 노트 없음)"
 
 
 def review(eng, ws, title, nw, handle, target=None):
-    label, text, notes = target or extract_target(nwreader.parse_project(nw), handle)
+    label, text, notes = target or extract_target(editing_nwreader.parse_project(nw), handle)
     eng.log(f"{len(PERSONAS)}인 병렬 합평: {label}")
     user = lambda r: f"[합평 대상: {label}]\n\n{text}" + (f"\n\n[설정 노트(태그 데이터)]\n{notes}" if r == "continuity" else "")  # noqa: E731
     crit = dict(zip(PERSONAS, par(eng, [lambda r=r: ask(eng, "review", r, user(r)) for r in PERSONAS])))
@@ -303,7 +303,7 @@ def review(eng, ws, title, nw, handle, target=None):
 
 
 def consistency(eng, ws, title, nw, scope=None, target=None):
-    label, text, notes = target or gather(nwreader.parse_project(nw), scope)
+    label, text, notes = target or gather(editing_nwreader.parse_project(nw), scope)
     res = ask(eng, "review", "consistency", f"[검토 대상: {label}]\n\n{text}\n\n[설정 노트(태그 데이터)]\n{notes}", 4000)
     return write_output(ws, "review-report", f"{label} 일관성점검", {"type": "review-report", "subtype": "consistency", "work": title,
                         "target": scope, "target_label": label}, f"# {label} 일관성 점검\n\n{res}")
@@ -346,16 +346,16 @@ def status(ws, nw):
           "imports": list_imports(ws) if Path(ws).exists() else [], "snapshots": list_snapshots(ws)}
     if nw:
         try:
-            st["tree"] = nwreader.project_tree(nw)
-            st["stats"] = nwreader.project_stats(nw)
-        except nwreader.NwReaderError as e:
+            st["tree"] = editing_nwreader.project_tree(nw)
+            st["stats"] = editing_nwreader.project_stats(nw)
+        except editing_nwreader.NwReaderError as e:
             st["error"] = str(e)
     return st
 
 
 def doc(nw, handle):
-    proj = nwreader.parse_project(nw)
+    proj = editing_nwreader.parse_project(nw)
     if handle not in proj.items:
         raise EditError("문서가 없다: " + handle)
-    return {"handle": handle, "name": proj.items[handle].name, "meta": nwreader.read_doc_meta(proj, handle),
-            "text": nwreader.read_doc_body(proj, handle)}
+    return {"handle": handle, "name": proj.items[handle].name, "meta": editing_nwreader.read_doc_meta(proj, handle),
+            "text": editing_nwreader.read_doc_body(proj, handle)}

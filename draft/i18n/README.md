@@ -1,6 +1,6 @@
 # InkOS 중국어 → 한국어 (구글 시트 왕복)
 
-도구: [`tools/inkos_i18n.py`](../tools/inkos_i18n.py) · 시험: [`test_i18n.py`](../test_i18n.py)
+도구: [`draft/draft_i18n.py`](../draft_i18n.py) · 시험: [`tests/test_draft_i18n.py`](../../tests/test_draft_i18n.py)
 
 ## 파일
 

@@ -29,9 +29,9 @@ ENG = None
 def _engine():
     global ENG
     if ENG is None:
-        import wbx
-        s = wbx.load_settings()
-        ENG = wbx.Engine(s["vault"], a.backend, s, log=wbx.Log(lambda m: print(m, flush=True)), max_usd=a.max_usd)
+        from common import base, llm_engine
+        s = base.load_settings()
+        ENG = llm_engine.Engine(s["vault"], a.backend, s, log=base.Log(lambda m: print(m, flush=True)), max_usd=a.max_usd)
     return ENG
 
 

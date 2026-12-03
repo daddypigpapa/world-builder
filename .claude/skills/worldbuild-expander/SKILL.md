@@ -12,7 +12,7 @@ description: "가공 세계관(TRPG·소설) 개체의 설정을 의도적으로
 엔진 폴더: 이 스킬 폴더 기준 `../../..` (= `~/claude/world-builder`). 명령은 엔진 폴더에서 실행한다.
 
 ```
-.venv\Scripts\python.exe wbx.py --vault <vault> <명령>
+.venv\Scripts\python.exe -m premise --vault <vault> <명령>
 ```
 
 | 명령 | 용도 |
@@ -31,7 +31,7 @@ description: "가공 세계관(TRPG·소설) 개체의 설정을 의도적으로
 
 볼트 경로를 모르면 **사용자에게 한 번 묻는다.** 이후 같은 세션에서는 다시 묻지 않는다.
 
-볼트가 비어 있으면 아래 구조를 만든다 (`wbx.py init`):
+볼트가 비어 있으면 아래 구조를 만든다 (`python -m premise init`):
 
 ```
 <vault>/
@@ -271,7 +271,7 @@ confidence: medium
 
 `fields`에는 **`tag: 연료` 필드를 반드시 전부** 올린다. 그게 모순 탐지를 기계적으로 만드는 유일한 장치고, 이중 저장의 유일한 실익이다. `파생`과 `질감`은 선택적으로 올린다.
 
-마크다운과 색인이 어긋나면 **마크다운이 원본이다.** 색인을 다시 만든다 (`wbx.py rebuild-index`).
+마크다운과 색인이 어긋나면 **마크다운이 원본이다.** 색인을 다시 만든다 (`python -m premise rebuild-index`).
 
 ---
 
@@ -389,12 +389,12 @@ confidence: medium
 
 | 단계 | 주체 | 하는 일 |
 |---|---|---|
-| B0 준비 | 메인 | `wbx.py prepare [--cats 관계 음모] [--per-lens 20] [--lenses "관계:채무·은혜"]` → 실행 폴더·config.yaml·context.md 생성, 렌즈별 작업 목록(JSON) 출력. 60k 토큰 초과면 중단하고 보고 |
+| B0 준비 | 메인 | `python -m premise prepare [--cats 관계 음모] [--per-lens 20] [--lenses "관계:채무·은혜"]` → 실행 폴더·config.yaml·context.md 생성, 렌즈별 작업 목록(JSON) 출력. 60k 토큰 초과면 중단하고 보고 |
 | B1 발산 | `wb-brainstormer` × 렌즈 수 | **부문 하나씩 6개를 한 메시지에서 동시 실행** → 부문 수만큼 반복. 각자 지정 경로에 JSONL 을 직접 쓰고 `OK <개수>` 한 줄만 반환 |
-| B2 검증 | 메인 | `wbx.py validate <run>` — JSON 파싱·개수·`involves` 유효성·id 형식. 실패한 렌즈만 재실행 (최대 1회) |
-| B3 수렴 | `wb-reviewer` × 부문 수 | 부문별 1개 → `review/<부문>.json`. 끝나면 `wbx.py review-fix <run>` 으로 점수 합계·상위 목록 정규화, 이상치(`wild`) 선정, `.md` 렌더 |
-| B4 조합 | 메인 (Opus) | `wbx.py groups <run>` 이 주는 아이디어 묶음마다 뼈대 1개를 만들어 `skeletons.json` 으로 쓴 뒤 `wbx.py render-skeletons <run>` |
-| B5 보고 | 메인 | `wbx.py report <run>` → `report.md`, 그 내용을 채팅에 보고 |
+| B2 검증 | 메인 | `python -m premise validate <run>` — JSON 파싱·개수·`involves` 유효성·id 형식. 실패한 렌즈만 재실행 (최대 1회) |
+| B3 수렴 | `wb-reviewer` × 부문 수 | 부문별 1개 → `review/<부문>.json`. 끝나면 `python -m premise review-fix <run>` 으로 점수 합계·상위 목록 정규화, 이상치(`wild`) 선정, `.md` 렌더 |
+| B4 조합 | 메인 (Opus) | `python -m premise groups <run>` 이 주는 아이디어 묶음마다 뼈대 1개를 만들어 `skeletons.json` 으로 쓴 뒤 `python -m premise render-skeletons <run>` |
+| B5 보고 | 메인 | `python -m premise report <run>` → `report.md`, 그 내용을 채팅에 보고 |
 
 **하위 에이전트가 파일을 직접 쓰는 이유**: 720개 아이디어를 반환값으로 받으면 메인 컨텍스트가 터진다. 메인은 파일 경로와 개수만 안다.
 
@@ -428,7 +428,7 @@ context: <run>/context.md
 
 ### 조합 규칙 (Opus)
 
-**강제 결합.** 묶음은 코드가 정한다 (`wbx.py groups <run>`: 무작위·재현 가능, 묶음끼리 아이디어 중복 없음, 부문은 가능한 한 다르게, 이상치 우선). 묶음 하나로 뼈대 1개를 만든다. 묶음의 아이디어를 전부 쓰고 한 사건의 다른 면으로 엮는다. ★ 이상치는 중심 갈등에 두고 낯선 점을 다듬지 않는다. `ideas` 에는 묶음의 id 를 그대로 쓴다. `skeletons.json` 형식:
+**강제 결합.** 묶음은 코드가 정한다 (`python -m premise groups <run>`: 무작위·재현 가능, 묶음끼리 아이디어 중복 없음, 부문은 가능한 한 다르게, 이상치 우선). 묶음 하나로 뼈대 1개를 만든다. 묶음의 아이디어를 전부 쓰고 한 사건의 다른 면으로 엮는다. ★ 이상치는 중심 갈등에 두고 낯선 점을 다듬지 않는다. `ideas` 에는 묶음의 id 를 그대로 쓴다. `skeletons.json` 형식:
 
 ```json
 {"skeletons": [{"title":"", "logline":"", "ideas":["관계-채무-007"], "hook":"", "conflict":"", "twist":"", "dilemma":"",

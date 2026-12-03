@@ -1,10 +1,10 @@
 """InkOS 2.0 (vendor/inkos2) 중국어 → 한국어 번역 왕복 도구. 구글 시트에서 번역한다.
 
-    python tools/inkos_i18n.py extract            # i18n/inkos_zh.csv 생성 (시트로 가져갈 파일)
-    python tools/inkos_i18n.py apply <번역.csv>    # 검증 → 원본 백업 → 소스에 반영 → 재빌드 → 보고서
-    python tools/inkos_i18n.py apply <번역.csv> --dry-run   # 검증·보고만
-    python tools/inkos_i18n.py restore [백업이름]   # 반영 전으로 되돌리고 재빌드 (기본: 가장 최근 백업)
-    python tools/inkos_i18n.py status             # 남은 중국어 줄 수
+    python draft/draft_i18n.py extract            # i18n/inkos_zh.csv 생성 (시트로 가져갈 파일)
+    python draft/draft_i18n.py apply <번역.csv>    # 검증 → 원본 백업 → 소스에 반영 → 재빌드 → 보고서
+    python draft/draft_i18n.py apply <번역.csv> --dry-run   # 검증·보고만
+    python draft/draft_i18n.py restore [백업이름]   # 반영 전으로 되돌리고 재빌드 (기본: 가장 최근 백업)
+    python draft/draft_i18n.py status             # 남은 중국어 줄 수
 
 단위: 같은 문자열 = CSV 한 행. 반영하면 모든 파일의 같은 문자열이 함께 바뀐다(프롬프트와 판정 코드가 어긋나지 않게).
 대상: packages/core/src·cli/src 의 .ts 문자열 리터럴(주석 제외), core/skills 의 .md 줄. 테스트·studio 는 제외.
@@ -23,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 INKOS = ROOT / "vendor" / "inkos2"
-OUT = ROOT / "i18n"
+OUT = ROOT / "draft" / "i18n"
 TARGETS = [("packages/core/src", ".ts"), ("packages/cli/src", ".ts"), ("packages/core/skills", ".md")]
 HAN = re.compile(r"[\u3400-\u9fff\uf900-\ufaff]")
 TOK = re.compile(r"⟦\s*(\d+)\s*⟧")
@@ -423,12 +423,12 @@ def apply(args):
     (bdir / "_manifest.json").write_text(json.dumps([p.relative_to(INKOS).as_posix() for p in changes], ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"\n원본 백업: {bdir}")
     ok, tail = (True, ["(--no-build)"]) if args.no_build else build(print)
-    report += ["", f"## 빌드: {'성공' if ok else '실패'}", "```", *tail, "```", "", f"백업: `{bdir}` — 되돌리기: `python tools/inkos_i18n.py restore {stamp}`"]
+    report += ["", f"## 빌드: {'성공' if ok else '실패'}", "```", *tail, "```", "", f"백업: `{bdir}` — 되돌리기: `python draft/draft_i18n.py restore {stamp}`"]
     (OUT / f"apply-{stamp}.md").write_text("\n".join(report) + "\n", encoding="utf-8")
     print("\n".join(tail))
     print(f"보고서: {OUT / f'apply-{stamp}.md'}")
     if not ok:
-        print("빌드 실패 — 되돌리려면: python tools/inkos_i18n.py restore " + stamp)
+        print("빌드 실패 — 되돌리려면: python draft/draft_i18n.py restore " + stamp)
         sys.exit(1)
 
 

@@ -1,7 +1,7 @@
-"""설정 증식 엔진(worldbuild-expander) — 볼트·색인·3기법·배치·브레인스토밍.
+"""설정팀 엔진 (E1, worldbuild-expander) — 볼트·색인·3기법·배치·브레인스토밍.
 
 스킬(Claude Code 구독)과 대시보드(구독 `claude -p` 또는 API)가 같은 파일 구조를 쓴다.
-CLI: `.venv\\Scripts\\python.exe wbx.py <명령> --vault <경로>` (명령 목록은 -h).
+CLI: `.venv\\Scripts\\python.exe -m premise <명령> --vault <경로>` (명령 목록은 -h).
 """
 import argparse
 import json
@@ -11,105 +11,21 @@ import re
 import shutil
 import string
 import sys
-import threading
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
 from pathlib import Path
 
 import yaml
 
-import llm
+from common import llm
+from common.base import ROOT, WRITE_LOCK, dump_yaml, est_tokens, load_settings, load_yaml, rd, slugify, today, wr
+from common.llm_engine import Engine
 
-ROOT = Path(__file__).resolve().parent
-DEFAULTS = ROOT / "defaults"
-SETTINGS = ROOT / "settings.json"
+DEFAULTS = Path(__file__).resolve().parent / "defaults"
 TYPES = ["place", "person", "faction", "object", "practice", "event"]
 TAGS = ["연료", "파생", "질감"]
 STATUS_DIRS = {"canon": "canon", "draft": "draft", "apocrypha": "apocrypha"}
 EVASIONS = re.compile(r"^(미정|TBD|추후\s*결정|불명|알 수 없음|unknown)\.?$", re.I)
 CONTEXT_MAX_TOKENS = 60000
-WRITE_LOCK = threading.Lock()  # ponytail: 볼트 쓰기 전역 잠금. 동시 작업이 많아지면 개체별 잠금으로.
-
-DEFAULT_SETTINGS = {
-    "vault": str(ROOT / "vault"),
-    "backend": "cli",
-    "claude_path": "",
-    "concurrency": {"cli": 6, "api": 8},
-    "roles": {  # 모델·effort 배분 (명세 §1 결정사항). effort 빈 값 = 모델 기본값.
-        "expand": {"model": "sonnet", "effort": "medium"},
-        "contradict": {"model": "opus", "effort": "medium"},
-        "brainstorm": {"model": "haiku", "effort": "low"},
-        "review": {"model": "sonnet", "effort": ""},
-        "combine": {"model": "opus", "effort": "high"},
-        "scenario": {"model": "opus", "effort": "medium"},  # 시나리오회의 엔진의 LLM 단계 (plan draft·flow)
-        "editing": {"model": "sonnet", "effort": "medium"},  # 편집 영역 (회의·기획·합평·점검). StoryDeck 의 Gemini 배정 대신
-        "drafting": {"model": "sonnet", "effort": ""},  # 자동집필(InkOS). 항상 API 키 과금, effort 는 InkOS 가 정한다
-    },
-}
-
-
-# ───────────────────────── 공통 ─────────────────────────
-
-def today():
-    return date.today().isoformat()
-
-
-def rd(p):
-    return Path(p).read_text(encoding="utf-8")
-
-
-def wr(p, text):
-    p = Path(p)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(text, encoding="utf-8", newline="\n")
-
-
-def load_yaml(p):
-    return yaml.safe_load(rd(p)) or {}
-
-
-def dump_yaml(d):
-    return yaml.safe_dump(d, allow_unicode=True, sort_keys=False, width=1000)
-
-
-def load_settings():
-    s = json.loads(json.dumps(DEFAULT_SETTINGS))
-    if SETTINGS.exists():
-        user = json.loads(rd(SETTINGS))
-        roles = {**s["roles"], **user.get("roles", {})}
-        s.update(user)
-        s["roles"] = roles
-    return s
-
-
-def save_settings(s):
-    wr(SETTINGS, json.dumps(s, ensure_ascii=False, indent=2))
-
-
-def est_tokens(text):
-    """ponytail: 거친 추정 (한글 1자≈1.3토큰, 그 외 1.6자≈1토큰 — 2026-11-10 count_tokens 실측 703 대비 보정).
-    정확히 재려면 count_tokens API."""
-    hangul = len(re.findall(r"[가-힣ㄱ-ㆎ一-鿿]", text))
-    return int(hangul * 1.3 + (len(text) - hangul) / 1.6)
-
-
-def slugify(s, taken=()):
-    s = re.sub(r"[^a-z0-9]+", "-", str(s).lower()).strip("-")
-    if not s:
-        s = "ent-" + "".join(random.choices(string.ascii_lowercase + string.digits, k=6))
-    base, i = s, 2
-    while s in taken:
-        s, i = f"{base}-{i}", i + 1
-    return s
-
-
-class Log:
-    def __init__(self, sink=None):
-        self.sink = sink or (lambda m: print(m, flush=True))
-
-    def __call__(self, msg):
-        self.sink(str(msg))
-
 
 # ───────────────────────── 볼트 ─────────────────────────
 
@@ -160,7 +76,7 @@ TENSION_BLOCK = re.compile(r"```yaml\n(.*?)\n```", re.S)
 def write_tensions_md(v, tensions):
     """모순 기록의 마크다운 정본. index.json 이 망가져도 rebuild_index 가 여기서 복원한다."""
     out = ["# 모순 기록 (tensions)", "",
-           "> index.json 의 tensions 와 같은 내용이다. 이 파일이 정본이다. 고치면 `wbx.py rebuild-index` 로 색인에 반영한다.", ""]
+           "> index.json 의 tensions 와 같은 내용이다. 이 파일이 정본이다. 고치면 `python -m premise rebuild-index` 로 색인에 반영한다.", ""]
     for t in tensions:
         out += [f"## {t['id']} — {t.get('status', '')}", "", "```yaml", dump_yaml(t).strip(), "```", ""]
     wr(Path(v) / "tensions.md", "\n".join(out))
@@ -455,56 +371,6 @@ def fuel_table(idx, statuses=("canon", "draft")):
 
 def roster(idx):
     return "\n".join(f"- {e['id']} | {e['name']} | {e['type']} | {e['status']}" for e in idx["entities"]) or "(없음)"
-
-
-# ───────────────────────── 엔진 (백엔드 공통) ─────────────────────────
-
-class BudgetExceeded(llm.LLMError):
-    pass
-
-
-class Engine:
-    def __init__(self, vault, backend=None, settings=None, log=None, max_usd=None):
-        self.v = Path(vault)
-        self.s = settings or load_settings()
-        if backend is None or isinstance(backend, str):
-            self.kind = backend or self.s["backend"]
-            self.b = llm.make_backend(self.kind, ROOT, self.s.get("claude_path") or None)
-        else:  # 백엔드 객체 직접 주입 (테스트용)
-            self.b, self.kind = backend, backend.name
-        if self.kind == "cli" and not self.b.auth_status().get("loggedIn"):
-            raise llm.LLMError("구독 로그인이 필요하다. PowerShell 에서 `claude auth login` 을 실행한 뒤 다시 시도한다.")
-        self.log = log or Log()
-        self.usage = llm.Usage()
-        self.max_usd = max_usd if max_usd is not None else self.s.get("max_usd")
-        self.calls = 0  # 실제로 백엔드에 낸 호출 수
-
-    def role(self, r):
-        c = self.s["roles"][r]
-        return c["model"], (c.get("effort") or None)
-
-    def call(self, role, system, context, user, schema, max_tokens=16000, retries=1):
-        model, effort = self.role(role)
-        for attempt in range(retries + 1):
-            self.check_budget()
-            try:
-                self.calls += 1
-                data, u = self.b.call(model, effort, system, context, user, schema, max_tokens)
-                self.usage.add(model, u)
-                return data
-            except (llm.LLMError, json.JSONDecodeError) as e:
-                if attempt == retries:
-                    raise
-                self.log(f"  재시도 ({role}): {e}")
-
-    def check_budget(self):
-        """--max-usd: 누적(API 환산) 비용이 상한에 닿으면 새 호출을 내지 않는다. 병렬 호출도 이 검사를 거친다.
-        ponytail: 이미 나간 호출은 끝까지 돈다 — 상한을 최대 '동시 실행 수 × 호출 1건' 만큼 넘을 수 있다."""
-        if self.max_usd and self.usage.total_cost() >= float(self.max_usd):
-            raise BudgetExceeded(f"비용 상한 ${self.max_usd} 도달 (누적 ${self.usage.total_cost()}) — 새 호출을 멈췄다")
-
-    def workers(self):
-        return int(self.s["concurrency"].get(self.kind, 6))
 
 
 # ── 기법 A+B: 스키마 강제 + 실존 앵커 이식 ──
@@ -1516,7 +1382,7 @@ def graph_data(v):
 
 def export_graph(v):
     """그래프 페이지를 데이터와 함께 한 파일로 볼트에 쓴다 (서버 없이 열람·공유용)."""
-    html = rd(ROOT / "web" / "graph.html")
+    html = rd(ROOT / "web" / "premise_graph.html")
     css, js = rd(ROOT / "web" / "theme.css"), rd(ROOT / "web" / "theme.js")
     html = html.replace('<link rel="stylesheet" href="/web/theme.css">', f"<style>{css}</style>")
     html = html.replace('<script src="/web/theme.js"></script>', f"<script>{js}</script>")
@@ -1539,7 +1405,7 @@ def main(argv=None):
             s.reconfigure(errors="replace")
         except AttributeError:
             pass
-    ap = argparse.ArgumentParser(prog="wbx", description="설정 증식 엔진")
+    ap = argparse.ArgumentParser(prog="premise", description="설정팀 엔진")
     ap.add_argument("--vault", help="볼트 경로 (기본: settings.json)")
     ap.add_argument("--backend", choices=["cli", "api"], help="cli=구독(claude -p) / api=API 키")
     ap.add_argument("--max-usd", type=float, help="누적 비용(API 환산 $) 상한. 닿으면 새 호출을 멈춘다")

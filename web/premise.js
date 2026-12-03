@@ -1,4 +1,4 @@
-// 설정증식 모듈 — 통합 스튜디오의 "설정" 영역. 원래 dashboard.html 의 화면 코드를 옮겼다.
+// 설정팀 화면 — 통합 스튜디오의 "설정" 영역. 원래 dashboard.html 의 화면 코드를 옮겼다.
 // 화면 뿌리: #wb-nav (하위 탭), #wb-app (본문). 공통 함수는 core.js.
 const TABS = [["overview", "개요"], ["create", "생성"], ["entities", "개체"], ["tensions", "모순"], ["brainstorm", "브레인스토밍"], ["files", "설정 파일"], ["settings", "설정"]];
 const TYPE_KO = { place: "장소", person: "인물", faction: "세력", object: "사물", practice: "관습·제도", event: "사건" };
@@ -250,7 +250,7 @@ async function vSettings() {
     <h2 style="margin-top:22px">API 모드</h2><dl class="kv" style="margin-top:8px"><dt>API 키</dt><dd>${au.api_key ? '<span class="st-canon">있음</span>' : '<span class="faint">없음</span>'} <span class="faint">~/claude/key.env → 프로젝트 key.env → 환경변수</span></dd></dl>
     <p class="modeinfo">프롬프트 캐시(context.md, 1시간)와 Batch API(50%)를 쓴다. Opus·Sonnet 호출은 거절 시 서버 측 대체 모델로 다시 시도한다.</p></section>
     <section class="card c6"><header><h2>역할별 모델 · effort</h2></header><table><tr><th>역할</th><th>모델</th><th>effort</th></tr>
-      ${role("expand", "개체 생성 (A+B)")}${role("contradict", "모순 화해 (C)")}${role("brainstorm", "발산")}${role("review", "부문 검토")}${role("combine", "조합")}${role("scenario", "시나리오 엔진")}${role("editing", "편집 (회의·기획·합평·점검)")}${role("drafting", "자동집필 (InkOS · effort 무시)")}</table>
+      ${role("expand", "개체 생성 (A+B)")}${role("contradict", "모순 화해 (C)")}${role("brainstorm", "발산")}${role("review", "부문 검토")}${role("combine", "조합")}${role("scenario", "시나리오 엔진")}${role("editing", "편집 (회의·기획·합평·점검)")}${role("drafting", "집필 (InkOS · effort 무시)")}</table>
       <div class="split2"><div><label>동시 실행 (구독)</label><input id="stCc" type="number" min="1" max="12" value="${s.concurrency.cli}"></div><div><label>동시 실행 (API)</label><input id="stCa" type="number" min="1" max="16" value="${s.concurrency.api}"></div></div>
       <label>작업당 비용 상한 ($, API 환산 — 비우면 무제한)</label><input id="stMax" type="number" min="0" step="0.1" value="${s.max_usd ?? ""}" placeholder="예: 2">
       <p class="modeinfo">누적 비용이 상한에 닿으면 새 호출을 내지 않는다. 구독 모드에서는 토큰을 API 가격으로 환산해 센다.</p>

@@ -1,4 +1,4 @@
-// 자동집필 모듈 — InkOS 2.0 (vendor/inkos2). 화면 뿌리: #dr-nav, #dr-app.
+// 집필팀 화면 — InkOS 2.0 (vendor/inkos2). 화면 뿌리: #dr-nav, #dr-app.
 // InkOS 는 자기 LLM 클라이언트를 쓰므로 상단 구독/API 와 관계없이 항상 API 키로 과금된다.
 const DR = (() => {
   const TABS = [["book", "원고"], ["new", "새 책"]];

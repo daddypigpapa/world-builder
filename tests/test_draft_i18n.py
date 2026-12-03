@@ -1,10 +1,9 @@
-"""tools/inkos_i18n.py 왕복: 추출 → 번역 → 반영. 템플릿 속 중첩 문자열·이스케이프·정규식·주석·CRLF."""
+"""draft/draft_i18n.py 왕복: 추출 → 번역 → 반영. 템플릿 속 중첩 문자열·이스케이프·정규식·주석·CRLF."""
 import csv
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).parent / "tools"))
-import inkos_i18n as T  # noqa: E402
+from draft import draft_i18n as T  # noqa: E402
 
 TS = ('// 注释不翻译\r\n'
       'const a = `第${n}章 ${zh ? "中文" : "en"}完成`;\r\n'

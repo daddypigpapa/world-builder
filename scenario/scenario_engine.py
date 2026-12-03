@@ -11,7 +11,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-import wbx
+from common import base
 
 RUNNER = Path(__file__).with_name("scenario_runner.py")
 DEFAULT_ENGINE = Path.home() / "claude" / "topdown_scenario_creator" / "scenario-graph"
@@ -30,7 +30,7 @@ CMDS = {
 
 
 def engine_dir():
-    p = Path(wbx.load_settings().get("scenario_engine") or DEFAULT_ENGINE)
+    p = Path(base.load_settings().get("scenario_engine") or DEFAULT_ENGINE)
     if not (p / "engine" / "pipeline.py").exists():
         raise ValueError(f"시나리오 엔진을 찾지 못했다: {p} (설정의 scenario_engine 확인)")
     return p
@@ -56,10 +56,10 @@ def status(root):
         return {"exists": False, "root": str(root)}
     prog_p = root / "state" / "progress.json"
     seed_p = root / "graph" / "seed.json"
-    seed = json.loads(wbx.rd(seed_p)) if seed_p.exists() else {}
+    seed = json.loads(base.rd(seed_p)) if seed_p.exists() else {}
     scenes = []
     for f in sorted((root / "graph").glob("scenes_*.json")):
-        d = json.loads(wbx.rd(f))
+        d = json.loads(base.rd(f))
         scenes += d if isinstance(d, list) else d.get("scenes", [])
     files = {k: sorted(_rel(root, p) for p in (root / k).glob("*.md")) for k in ("input", "plan", "qsheets")}
     files["input"] += sorted(_rel(root, p) for p in (root / "input").glob("*.txt"))
@@ -67,7 +67,7 @@ def status(root):
     rows = root / "state" / "scene_rows.md"
     return {
         "exists": True, "root": str(root),
-        "progress": json.loads(wbx.rd(prog_p)) if prog_p.exists() else None,
+        "progress": json.loads(base.rd(prog_p)) if prog_p.exists() else None,
         "files": files,
         "pending": _rel(root, pending) if pending.exists() else None,
         "scene_rows": _rel(root, rows) if rows.exists() else None,
@@ -102,7 +102,7 @@ def run_cmd(root, cmd, backend, log, max_usd=None, fresh=False):
         cmdline += ["--max-usd", str(max_usd)]
     cmdline += ["--", script] + argv
     log(f"$ {script} {' '.join(args)}" + ("   (LLM: " + ("구독" if backend == "cli" else "API") + ")" if uses_llm else ""))
-    env = {**os.environ, "PYTHONIOENCODING": "utf-8", "PYTHONPATH": str(wbx.ROOT)}
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8", "PYTHONPATH": str(base.ROOT)}
     pr = subprocess.Popen(cmdline, cwd=str(engine_dir()), stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
                           text=True, encoding="utf-8", errors="replace", env=env)
     for line in pr.stdout:

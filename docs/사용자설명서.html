@@ -128,15 +128,15 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 <h3>명칭</h3>
 <p>이 설명서는 일을 <b>기능</b> 이름으로, 그 일을 하는 엔진을 <b>팀</b> 이름으로 부른다.</p>
 <table>
-<tr><th>기능 (단계·화면 영역)</th><th>엔진 (팀)</th><th>화면에 남은 이전 이름</th></tr>
-<tr><td>① 설정</td><td>설정팀</td><td>설정증식</td></tr>
-<tr><td>② 시나리오</td><td>시나리오팀</td><td>시나리오회의</td></tr>
-<tr><td>③ 집필</td><td>집필팀</td><td>자동집필</td></tr>
-<tr><td>④ 편집</td><td>편집팀</td><td>편집</td></tr>
+<tr><th>기능 (단계·화면 영역)</th><th>엔진 (팀)</th><th>코드 폴더</th><th>이전 이름</th></tr>
+<tr><td>① 설정</td><td>설정팀</td><td><code>premise/</code></td><td>설정증식</td></tr>
+<tr><td>② 시나리오</td><td>시나리오팀</td><td><code>scenario/</code></td><td>시나리오회의</td></tr>
+<tr><td>③ 집필</td><td>집필팀</td><td><code>draft/</code></td><td>자동집필</td></tr>
+<tr><td>④ 편집</td><td>편집팀</td><td><code>editing/</code></td><td>편집</td></tr>
 </table>
 <ul>
 <li>"집필 영역 › 원고 탭"은 화면 위치를, "집필팀이 장을 쓴다"는 엔진이 하는 일을 말한다.</li>
-<li>화면 제목은 아직 이전 이름으로 나온다. 화면의 "설정증식"은 설정 영역이다.</li>
+<li>화면 제목도 기능 이름(설정·시나리오·집필·편집)으로 나온다.</li>
 <li>설정 영역 안의 <b>설정 탭</b>(볼트 경로·모델·비용 상한)은 기능 이름 "설정"과 다르다. 이 설명서는 항상 "설정 탭"이라고 쓴다.</li>
 </ul>
 
@@ -165,9 +165,9 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
   <text x="800" y="40" font-size="13">그래프 ↗</text>
 
   <g font-size="13">
-    <rect x="25" y="72" width="210" height="46" rx="7" class="box" style="stroke:var(--e1);stroke-width:2.5"/><text x="37" y="92" font-weight="700">01 설정증식</text><text x="37" y="110" class="sub">정전 0 · 미확정 5 · 모순 0</text>
-    <rect x="245" y="72" width="210" height="46" rx="7" class="box" style="stroke:var(--e2);stroke-width:2"/><text x="257" y="92" font-weight="700">02 시나리오회의</text><text x="257" y="110" class="sub">D0 · 씬 36 · Q-시트 37</text>
-    <rect x="465" y="72" width="210" height="46" rx="7" class="box" style="stroke:var(--e3);stroke-width:2"/><text x="477" y="92" font-weight="700">03 자동집필</text><text x="477" y="110" class="sub">6/3장 · 검토 3 · $4.18</text>
+    <rect x="25" y="72" width="210" height="46" rx="7" class="box" style="stroke:var(--e1);stroke-width:2.5"/><text x="37" y="92" font-weight="700">01 설정</text><text x="37" y="110" class="sub">정전 0 · 미확정 5 · 모순 0</text>
+    <rect x="245" y="72" width="210" height="46" rx="7" class="box" style="stroke:var(--e2);stroke-width:2"/><text x="257" y="92" font-weight="700">02 시나리오</text><text x="257" y="110" class="sub">D0 · 씬 36 · Q-시트 37</text>
+    <rect x="465" y="72" width="210" height="46" rx="7" class="box" style="stroke:var(--e3);stroke-width:2"/><text x="477" y="92" font-weight="700">03 집필</text><text x="477" y="110" class="sub">6/3장 · 검토 3 · $4.18</text>
     <rect x="685" y="72" width="210" height="46" rx="7" class="box" style="stroke:var(--e4);stroke-width:2"/><text x="697" y="92" font-weight="700">04 편집</text><text x="697" y="110" class="sub">원고 3편 · 스냅샷 2</text>
   </g>
 
@@ -301,7 +301,7 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 
 <table>
 <tr><th>탭</th><th>할 수 있는 일</th></tr>
-<tr><td>진행</td><td>단계 막대, 다음 할 일, 엔진 명령 버튼, 그래프 요약(세계 규칙·부·시퀀스·씬·인물·복선), 설정에서 가져오기(화면 표기 "설정증식에서 가져오기")</td></tr>
+<tr><td>진행</td><td>단계 막대, 다음 할 일, 엔진 명령 버튼, 그래프 요약(세계 규칙·부·시퀀스·씬·인물·복선), 설정에서 가져오기</td></tr>
 <tr><td>문서</td><td>기획서·질문·modify_plan·씬 행 표를 <b>폼</b> 또는 <b>원문</b>으로 고친다. <span class="btnlike">저장 후 인터뷰 진행</span> 으로 한 번에 넘긴다</td></tr>
 <tr><td>그래프</td><td>세운 장면 구조를 본다</td></tr>
 </table>

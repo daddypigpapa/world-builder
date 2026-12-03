@@ -7,9 +7,10 @@ import json
 import re
 from pathlib import Path
 
-import wbx
+from common import base
+from premise import premise_engine
 
-DIR = wbx.ROOT / "works"
+DIR = base.ROOT / "works"
 LINKS = ("vault", "scenario_dir", "inkos_dir", "nw_path")  # 모듈별 저장 위치 (빈 값 = 아직 연결 안 함)
 
 
@@ -20,16 +21,16 @@ def _path(wid):
 
 
 def get(wid):
-    return json.loads(wbx.rd(_path(wid)))
+    return json.loads(base.rd(_path(wid)))
 
 
 def save(w):
-    wbx.wr(_path(w["id"]), json.dumps(w, ensure_ascii=False, indent=2))
+    base.wr(_path(w["id"]), json.dumps(w, ensure_ascii=False, indent=2))
     return w
 
 
 def all_works():
-    return [json.loads(wbx.rd(p)) for p in sorted(DIR.glob("*.json"))]
+    return [json.loads(base.rd(p)) for p in sorted(DIR.glob("*.json"))]
 
 
 def create(wid, title, vault=""):
@@ -37,9 +38,9 @@ def create(wid, title, vault=""):
     if _path(wid).exists():
         raise ValueError(f"이미 있는 작품: {wid}")
     v = Path(vault).expanduser() if vault else DIR / wid / "vault"
-    wbx.init_vault(v)
+    premise_engine.init_vault(v)
     return save({"id": wid, "title": title or wid, "vault": str(v.resolve()), "scenario_dir": "",
-                 "inkos_dir": "", "nw_path": "", "created": wbx.today()})
+                 "inkos_dir": "", "nw_path": "", "created": base.today()})
 
 
 def update(wid, **fields):
@@ -52,18 +53,18 @@ def update(wid, **fields):
 
 def select(wid):
     w = get(wid)
-    s = wbx.load_settings()
+    s = base.load_settings()
     s["work"], s["vault"] = wid, w["vault"]
-    wbx.save_settings(s)
+    base.save_settings(s)
     return w
 
 
 def listing():
     """등록부가 비어 있으면 지금 설정된 볼트를 첫 작품("main")으로 등록한다 (기존 사용자 이전용)."""
-    s = wbx.load_settings()
+    s = base.load_settings()
     if not any(DIR.glob("*.json")):
         save({"id": "main", "title": "기본 작품", "vault": str(Path(s["vault"]).resolve()), "scenario_dir": "",
-              "inkos_dir": "", "nw_path": "", "created": wbx.today()})
+              "inkos_dir": "", "nw_path": "", "created": base.today()})
         select("main")
-        s = wbx.load_settings()
+        s = base.load_settings()
     return {"current": s.get("work"), "works": all_works()}
