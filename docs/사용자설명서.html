@@ -59,7 +59,7 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 <div class="wrap">
 
 <h1>창작 스튜디오 사용자설명서</h1>
-<p class="muted">설정증식 · 시나리오회의 · 자동집필 · 편집 — 네 엔진을 한 화면에서 쓰는 방법 · 2026-12-03 판</p>
+<p class="muted">설정 · 시나리오 · 집필 · 편집 — 네 팀(엔진)을 한 화면에서 쓰는 방법 · 2026-12-04 판</p>
 
 <div class="toc"><b>차례</b>
 <ol>
@@ -67,11 +67,11 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 <li><a href="#s2">시작하기</a></li>
 <li><a href="#s3">화면 구성</a></li>
 <li><a href="#s4">작품 만들기</a></li>
-<li><a href="#e1">① 설정증식</a></li>
-<li><a href="#e2">② 시나리오회의</a></li>
-<li><a href="#e3">③ 자동집필</a></li>
-<li><a href="#e4">④ 편집</a></li>
-<li><a href="#s9">엔진 사이 연계</a></li>
+<li><a href="#e1">① 설정 — 설정팀</a></li>
+<li><a href="#e2">② 시나리오 — 시나리오팀</a></li>
+<li><a href="#e3">③ 집필 — 집필팀</a></li>
+<li><a href="#e4">④ 편집 — 편집팀</a></li>
+<li><a href="#s9">팀 사이 연계</a></li>
 <li><a href="#s10">비용과 실행 방식</a></li>
 <li><a href="#s11">지켜야 할 규칙</a></li>
 <li><a href="#s12">문제가 생기면</a></li>
@@ -79,32 +79,32 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 
 <!-- ───────────── 1 ───────────── -->
 <h2 id="s1">1. 한눈에 보기</h2>
-<p>창작 스튜디오는 세계관을 만들고, 이야기 뼈대를 세우고, 원고를 쓰고, 다듬는 일을 한 화면에서 한다. 네 엔진이 순서대로 일을 넘긴다.</p>
+<p>창작 스튜디오는 세계관을 만들고, 이야기 뼈대를 세우고, 원고를 쓰고, 다듬는 일을 한 화면에서 한다. 네 팀이 순서대로 일을 넘긴다.</p>
 
 <figure>
-<svg viewBox="0 0 920 230" role="img" aria-label="네 엔진의 흐름">
+<svg viewBox="0 0 920 230" role="img" aria-label="네 팀의 흐름">
   <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
   <g>
     <rect x="10" y="40" width="190" height="110" rx="12" class="box" style="stroke:var(--e1);stroke-width:3"/>
-    <text x="105" y="75" text-anchor="middle" font-size="20" font-weight="700">① 설정증식</text>
+    <text x="105" y="75" text-anchor="middle" font-size="20" font-weight="700">① 설정팀</text>
     <text x="105" y="102" text-anchor="middle" class="sub" font-size="13.5">세계관 개체·모순·</text>
     <text x="105" y="122" text-anchor="middle" class="sub" font-size="13.5">아이디어 발산</text>
   </g>
   <g>
     <rect x="250" y="40" width="190" height="110" rx="12" class="box" style="stroke:var(--e2);stroke-width:3"/>
-    <text x="345" y="75" text-anchor="middle" font-size="20" font-weight="700">② 시나리오회의</text>
+    <text x="345" y="75" text-anchor="middle" font-size="20" font-weight="700">② 시나리오팀</text>
     <text x="345" y="102" text-anchor="middle" class="sub" font-size="13.5">인터뷰로 장면 그래프</text>
     <text x="345" y="122" text-anchor="middle" class="sub" font-size="13.5">→ 장면별 Q-시트</text>
   </g>
   <g>
     <rect x="490" y="40" width="190" height="110" rx="12" class="box" style="stroke:var(--e3);stroke-width:3"/>
-    <text x="585" y="75" text-anchor="middle" font-size="20" font-weight="700">③ 자동집필</text>
+    <text x="585" y="75" text-anchor="middle" font-size="20" font-weight="700">③ 집필팀</text>
     <text x="585" y="102" text-anchor="middle" class="sub" font-size="13.5">InkOS 가 장을 쓰고</text>
     <text x="585" y="122" text-anchor="middle" class="sub" font-size="13.5">스스로 검토</text>
   </g>
   <g>
     <rect x="730" y="40" width="180" height="110" rx="12" class="box" style="stroke:var(--e4);stroke-width:3"/>
-    <text x="820" y="75" text-anchor="middle" font-size="20" font-weight="700">④ 편집</text>
+    <text x="820" y="75" text-anchor="middle" font-size="20" font-weight="700">④ 편집팀</text>
     <text x="820" y="102" text-anchor="middle" class="sub" font-size="13.5">회의·합평·</text>
     <text x="820" y="122" text-anchor="middle" class="sub" font-size="13.5">일관성 점검</text>
   </g>
@@ -113,17 +113,32 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
   <path d="M680 95 H726" class="ln" marker-end="url(#ar)"/>
   <path d="M820 150 V200 H105 V154" class="ln" stroke-dasharray="6 5" marker-end="url(#ar)"/>
   <text x="462" y="218" text-anchor="middle" class="sub" font-size="13">되먹임: 편집에서 찾은 문제를 설정·시나리오의 feedback 함으로 (채택은 사람이)</text>
-  <text x="462" y="24" text-anchor="middle" class="sub" font-size="13">한 작품 = 네 엔진의 저장 위치를 묶은 작품 등록부 1개</text>
+  <text x="462" y="24" text-anchor="middle" class="sub" font-size="13">한 작품 = 네 팀의 저장 위치를 묶은 작품 등록부 1개</text>
 </svg>
-<figcaption>그림 1. 네 엔진과 일의 흐름. 실선은 앞으로 넘기는 것, 점선은 되돌려 보내는 것이다.</figcaption>
+<figcaption>그림 1. 네 팀과 일의 흐름. 실선은 앞으로 넘기는 것, 점선은 되돌려 보내는 것이다.</figcaption>
 </figure>
 
 <div class="grid4">
-  <div class="card engine" style="--c:var(--e1)"><b>① 설정증식</b><p class="muted">장소·인물·세력·사건을 스키마에 맞춰 만들고, 서로 부딪히는 설정을 찾아 화해시킨다.</p><span class="tag">구독</span><span class="tag">API</span></div>
-  <div class="card engine" style="--c:var(--e2)"><b>② 시나리오회의</b><p class="muted">기획서를 읽고 질문을 던진다. 답을 받아 부·시퀀스·씬을 세우고 Q-시트를 만든다.</p><span class="tag">구독</span><span class="tag">API</span></div>
-  <div class="card engine" style="--c:var(--e3)"><b>③ 자동집필</b><p class="muted">InkOS 2.0 이 장을 쓰고, 원문 근거를 붙인 검토 관찰을 남긴다. 수정·내보내기도 한다.</p><span class="tag" style="--c:var(--warn)">API 전용</span></div>
-  <div class="card engine" style="--c:var(--e4)"><b>④ 편집</b><p class="muted">novelWriter 원고를 읽기만 한다. 회의·기획·시안·합평·점검·스냅샷 비교를 한다.</p><span class="tag">구독</span><span class="tag">API</span></div>
+  <div class="card engine" style="--c:var(--e1)"><b>① 설정팀</b><p class="muted">장소·인물·세력·사건을 스키마에 맞춰 만들고, 서로 부딪히는 설정을 찾아 화해시킨다.</p><span class="tag">구독</span><span class="tag">API</span></div>
+  <div class="card engine" style="--c:var(--e2)"><b>② 시나리오팀</b><p class="muted">기획서를 읽고 질문을 던진다. 답을 받아 부·시퀀스·씬을 세우고 Q-시트를 만든다.</p><span class="tag">구독</span><span class="tag">API</span></div>
+  <div class="card engine" style="--c:var(--e3)"><b>③ 집필팀</b><p class="muted">InkOS 2.0 이 장을 쓰고, 원문 근거를 붙인 검토 관찰을 남긴다. 수정·내보내기도 한다.</p><span class="tag" style="--c:var(--warn)">API 전용</span></div>
+  <div class="card engine" style="--c:var(--e4)"><b>④ 편집팀</b><p class="muted">novelWriter 원고를 읽기만 한다. 회의·기획·시안·합평·점검·스냅샷 비교를 한다.</p><span class="tag">구독</span><span class="tag">API</span></div>
 </div>
+
+<h3>명칭</h3>
+<p>이 설명서는 일을 <b>기능</b> 이름으로, 그 일을 하는 엔진을 <b>팀</b> 이름으로 부른다.</p>
+<table>
+<tr><th>기능 (단계·화면 영역)</th><th>엔진 (팀)</th><th>화면에 남은 이전 이름</th></tr>
+<tr><td>① 설정</td><td>설정팀</td><td>설정증식</td></tr>
+<tr><td>② 시나리오</td><td>시나리오팀</td><td>시나리오회의</td></tr>
+<tr><td>③ 집필</td><td>집필팀</td><td>자동집필</td></tr>
+<tr><td>④ 편집</td><td>편집팀</td><td>편집</td></tr>
+</table>
+<ul>
+<li>"집필 영역 › 원고 탭"은 화면 위치를, "집필팀이 장을 쓴다"는 엔진이 하는 일을 말한다.</li>
+<li>화면 제목은 아직 이전 이름으로 나온다. 화면의 "설정증식"은 설정 영역이다.</li>
+<li>설정 영역 안의 <b>설정 탭</b>(볼트 경로·모델·비용 상한)은 기능 이름 "설정"과 다르다. 이 설명서는 항상 "설정 탭"이라고 쓴다.</li>
+</ul>
 
 <!-- ───────────── 2 ───────────── -->
 <h2 id="s2">2. 시작하기</h2>
@@ -134,7 +149,7 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 <li>브라우저에서 <code>http://127.0.0.1:8740</code> 을 연다.</li>
 <li>상단의 <span class="btnlike">구독</span> 또는 <span class="btnlike">API</span> 를 고른다 (§10).</li>
 </ol>
-<div class="note"><b>참고</b> — 구독 모드를 처음 쓰면 한 번만 <code>claude auth login</code> 을 실행한다. API 모드와 자동집필은 <code>~/claude/key.env</code> 의 <code>ANTHROPIC_API_KEY</code> 가 있어야 한다.</div>
+<div class="note"><b>참고</b> — 구독 모드를 처음 쓰면 한 번만 <code>claude auth login</code> 을 실행한다. API 모드와 집필팀은 <code>~/claude/key.env</code> 의 <code>ANTHROPIC_API_KEY</code> 가 있어야 한다.</div>
 
 <!-- ───────────── 3 ───────────── -->
 <h2 id="s3">3. 화면 구성</h2>
@@ -175,14 +190,14 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 <tr><th>표시</th><th>이름</th><th>하는 일</th></tr>
 <tr><td>A</td><td>작품 선택</td><td>작품을 바꾸면 네 영역이 모두 그 작품의 폴더로 바뀐다. 작업이 도는 중에는 바꿀 수 없다.</td></tr>
 <tr><td>B</td><td>화면 배치</td><td><b>한 화면</b>은 영역 하나만, <b>2분할</b>은 두 영역을 나란히 보여 준다.</td></tr>
-<tr><td>C</td><td>실행 백엔드</td><td>LLM 을 구독으로 부를지 API 키로 부를지 고른다. 자동집필은 이 선택과 상관없이 항상 API 다.</td></tr>
+<tr><td>C</td><td>실행 백엔드</td><td>LLM 을 구독으로 부를지 API 키로 부를지 고른다. 집필팀은 이 선택과 상관없이 항상 API 다.</td></tr>
 <tr><td>D</td><td>단계 막대</td><td>네 영역의 현재 상태를 요약해 보여 준다. 누르면 그 영역으로 간다.</td></tr>
 <tr><td>E</td><td>영역 탭</td><td>영역마다 세부 탭이 있다 (§5~§8).</td></tr>
 </table>
 
 <!-- ───────────── 4 ───────────── -->
 <h2 id="s4">4. 작품 만들기</h2>
-<p>작품 하나는 네 엔진의 저장 위치를 하나로 묶는다. 엔진은 필요할 때 하나씩 연결하면 된다.</p>
+<p>작품 하나는 네 팀의 저장 위치를 하나로 묶는다. 팀은 필요할 때 하나씩 연결하면 된다.</p>
 <ol class="steps">
 <li>상단 <span class="btnlike">새 작품 등록</span> 을 누른다.</li>
 <li>작품 id (영문 소문자·숫자·하이픈)와 제목을 넣는다. 볼트 경로를 비우면 새 볼트가 만들어진다.</li>
@@ -191,11 +206,11 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 </ol>
 
 <!-- ───────────── E1 ───────────── -->
-<h2 id="e1" style="border-color:var(--e1)">5. ① 설정증식</h2>
+<h2 id="e1" style="border-color:var(--e1)">5. ① 설정 — 설정팀</h2>
 <p><b>특성.</b> 세계관 개체를 "볼트"라는 폴더에 md 파일로 쌓는다. 새 개체는 모두 <b>미확정</b>으로 들어가고, 사람이 승격해야 <b>정전</b>이 된다.</p>
 
 <figure>
-<svg viewBox="0 0 920 250" role="img" aria-label="설정증식의 세 기법과 개체 상태">
+<svg viewBox="0 0 920 250" role="img" aria-label="설정팀의 세 기법과 개체 상태">
   <defs><marker id="ar1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
   <g font-size="14">
     <rect x="10" y="20" width="250" height="60" rx="8" class="box"/><text x="22" y="45" font-weight="700">A 스키마 강제</text><text x="22" y="66" class="sub" font-size="12.5">필드를 모두 채움. 빈칸·"미정"은 재생성</text>
@@ -261,11 +276,11 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 <div class="note"><b>참고</b> — Claude Code 에서 이 폴더를 열고 "worldbuild-expander 로 …" 라고 말해도 같은 볼트를 쓴다(스킬 방식).</div>
 
 <!-- ───────────── E2 ───────────── -->
-<h2 id="e2" style="border-color:var(--e2)">6. ② 시나리오회의</h2>
-<p><b>특성.</b> 엔진이 기획서를 읽고 <b>질문</b>을 낸다. 사람이 답을 문서에 쓰고 <span class="btnlike">인터뷰 진행</span> 을 누르면 다음 단계로 간다. 다섯 단계를 통과하면 장면마다 집필 지시서(Q-시트)를 만든다. 화면 위 <b>다음 할 일</b> 상자가 지금 할 일을 알려 준다.</p>
+<h2 id="e2" style="border-color:var(--e2)">6. ② 시나리오 — 시나리오팀</h2>
+<p><b>특성.</b> 시나리오팀이 기획서를 읽고 <b>질문</b>을 낸다. 사람이 답을 문서에 쓰고 <span class="btnlike">인터뷰 진행</span> 을 누르면 다음 단계로 간다. 다섯 단계를 통과하면 장면마다 집필 지시서(Q-시트)를 만든다. 화면 위 <b>다음 할 일</b> 상자가 지금 할 일을 알려 준다.</p>
 
 <figure>
-<svg viewBox="0 0 920 200" role="img" aria-label="시나리오회의 인터뷰 단계">
+<svg viewBox="0 0 920 200" role="img" aria-label="시나리오팀 인터뷰 단계">
   <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
   <rect x="10" y="60" width="110" height="64" rx="8" class="box"/><text x="65" y="88" text-anchor="middle" font-size="14" font-weight="700">기획서.md</text><text x="65" y="108" text-anchor="middle" class="sub" font-size="12">사람이 씀</text>
   <g font-size="14" text-anchor="middle">
@@ -274,19 +289,19 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
     <rect x="400" y="60" width="110" height="64" rx="8" class="box" style="stroke:var(--e2);stroke-width:2"/><text x="455" y="88" font-weight="700">D2</text><text x="455" y="108" class="sub" font-size="12">부</text>
     <rect x="525" y="60" width="110" height="64" rx="8" class="box" style="stroke:var(--e2);stroke-width:2"/><text x="580" y="88" font-weight="700">D3</text><text x="580" y="108" class="sub" font-size="12">시퀀스·인물</text>
     <rect x="650" y="60" width="110" height="64" rx="8" class="box" style="stroke:var(--e2);stroke-width:2"/><text x="705" y="88" font-weight="700">D4</text><text x="705" y="108" class="sub" font-size="12">씬 배치</text>
-    <rect x="790" y="60" width="120" height="64" rx="8" class="box" style="stroke:var(--e3);stroke-width:2"/><text x="850" y="88" font-weight="700">Q-시트</text><text x="850" y="108" class="sub" font-size="12">→ 자동집필</text>
+    <rect x="790" y="60" width="120" height="64" rx="8" class="box" style="stroke:var(--e3);stroke-width:2"/><text x="850" y="88" font-weight="700">Q-시트</text><text x="850" y="108" class="sub" font-size="12">→ 집필</text>
   </g>
   <path d="M120 92 H146" class="ln" marker-end="url(#ar2)"/><path d="M260 92 H271" class="ln" marker-end="url(#ar2)"/><path d="M385 92 H396" class="ln" marker-end="url(#ar2)"/><path d="M510 92 H521" class="ln" marker-end="url(#ar2)"/><path d="M635 92 H646" class="ln" marker-end="url(#ar2)"/><path d="M760 92 H786" class="ln" marker-end="url(#ar2)"/>
   <path d="M330 124 C330 175 455 175 455 128" class="ln" stroke-dasharray="5 4"/>
   <text x="455" y="190" text-anchor="middle" class="sub" font-size="12.5">단계마다: 질문 문서에 답 쓰기 → 저장 → 인터뷰 진행 → 게이트(G0~G4) 통과 판정</text>
-  <text x="460" y="35" text-anchor="middle" class="sub" font-size="12.5">설정증식에서 넣은 인물·절대 규칙·세계관 노트는 기획서의 표시된 블록으로 들어간다</text>
+  <text x="460" y="35" text-anchor="middle" class="sub" font-size="12.5">설정에서 넣은 인물·절대 규칙·세계관 노트는 기획서의 표시된 블록으로 들어간다</text>
 </svg>
 <figcaption>그림 5. 인터뷰 다섯 단계와 Q-시트.</figcaption>
 </figure>
 
 <table>
 <tr><th>탭</th><th>할 수 있는 일</th></tr>
-<tr><td>진행</td><td>단계 막대, 다음 할 일, 엔진 명령 버튼, 그래프 요약(세계 규칙·부·시퀀스·씬·인물·복선), 설정증식에서 가져오기</td></tr>
+<tr><td>진행</td><td>단계 막대, 다음 할 일, 엔진 명령 버튼, 그래프 요약(세계 규칙·부·시퀀스·씬·인물·복선), 설정에서 가져오기(화면 표기 "설정증식에서 가져오기")</td></tr>
 <tr><td>문서</td><td>기획서·질문·modify_plan·씬 행 표를 <b>폼</b> 또는 <b>원문</b>으로 고친다. <span class="btnlike">저장 후 인터뷰 진행</span> 으로 한 번에 넘긴다</td></tr>
 <tr><td>그래프</td><td>세운 장면 구조를 본다</td></tr>
 </table>
@@ -305,11 +320,11 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 <div class="warn"><b>주의</b> — 질문 문서의 줄 구조(체크 칸, 제목 줄)는 엔진이 읽는 형식이다. 답 칸만 채운다.</div>
 
 <!-- ───────────── E3 ───────────── -->
-<h2 id="e3" style="border-color:var(--e3)">7. ③ 자동집필</h2>
-<p><b>특성.</b> InkOS 2.0 이 장을 쓰고, 쓴 직후 원문 줄 번호를 근거로 붙인 <b>검토 관찰</b>을 남긴다. 이야기 상태(인물 현황·복선·요약)를 장마다 정산해 다음 장에 쓴다. 프롬프트와 로그는 한국어로 바꿔 두었다.</p>
+<h2 id="e3" style="border-color:var(--e3)">7. ③ 집필 — 집필팀</h2>
+<p><b>특성.</b> 집필팀(InkOS 2.0)이 장을 쓰고, 쓴 직후 원문 줄 번호를 근거로 붙인 <b>검토 관찰</b>을 남긴다. 이야기 상태(인물 현황·복선·요약)를 장마다 정산해 다음 장에 쓴다. 프롬프트와 로그는 한국어로 바꿔 두었다.</p>
 
 <figure>
-<svg viewBox="0 0 920 210" role="img" aria-label="자동집필 흐름">
+<svg viewBox="0 0 920 210" role="img" aria-label="집필팀 흐름">
   <defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
   <g font-size="14" text-anchor="middle">
     <rect x="10" y="70" width="140" height="66" rx="8" class="box"/><text x="80" y="98" font-weight="700">새 책</text><text x="80" y="118" class="sub" font-size="12">기획·장 수·분량</text>
@@ -345,15 +360,15 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 <tr><td>rework</td><td>구성을 바꿔 다시 쓴다</td></tr>
 <tr><td>anti-detect</td><td>기계 문체 티를 줄인다</td></tr>
 </table>
-<div class="warn"><b>주의 — 비용</b> — 자동집필은 구독 모드가 없다. 모든 호출이 API 키로 과금된다. 실측(Sonnet 5.5, 장당 1,300자 안팎): 책 생성 $0.19, 장 하나 $0.41~$0.99. 설정의 작업당 비용 상한을 $1.5 이상으로 두어야 장이 중간에 끊기지 않는다.</div>
+<div class="warn"><b>주의 — 비용</b> — 집필팀은 구독 모드가 없다. 모든 호출이 API 키로 과금된다. 실측(Sonnet 5.5, 장당 1,300자 안팎): 책 생성 $0.19, 장 하나 $0.41~$0.99. 설정 탭의 작업당 비용 상한을 $1.5 이상으로 두어야 장이 중간에 끊기지 않는다.</div>
 <div class="note"><b>참고</b> — 분량은 공백이 아닌 글자 수(문장부호 포함, 제목 제외)로 센다. 장 제목 줄의 <code>第N章</code> 표기는 원고를 나누는 데 쓰이므로 그대로 둔다.</div>
 
 <!-- ───────────── E4 ───────────── -->
-<h2 id="e4" style="border-color:var(--e4)">8. ④ 편집</h2>
-<p><b>특성.</b> 원고의 정본은 작가가 쓰는 novelWriter 프로젝트다. 편집 엔진은 원고를 <b>읽기만</b> 한다. AI 는 회의·기획·초안 시안·합평·점검만 하고, 본문은 작가가 쓴다. 결과는 모두 작품 폴더의 md 파일로 남는다.</p>
+<h2 id="e4" style="border-color:var(--e4)">8. ④ 편집 — 편집팀</h2>
+<p><b>특성.</b> 원고의 정본은 작가가 쓰는 novelWriter 프로젝트다. 편집팀은 원고를 <b>읽기만</b> 한다. AI 는 회의·기획·초안 시안·합평·점검만 하고, 본문은 작가가 쓴다. 결과는 모두 작품 폴더의 md 파일로 남는다.</p>
 
 <figure>
-<svg viewBox="0 0 920 230" role="img" aria-label="편집 엔진의 역할">
+<svg viewBox="0 0 920 230" role="img" aria-label="편집팀의 역할">
   <rect x="10" y="70" width="170" height="90" rx="10" class="box" style="stroke:var(--e4);stroke-width:2.5"/>
   <text x="95" y="105" text-anchor="middle" font-size="15" font-weight="700">novelWriter</text><text x="95" y="126" text-anchor="middle" font-size="13">원고 (정본)</text><text x="95" y="146" text-anchor="middle" class="sub" font-size="12">읽기 전용</text>
   <g font-size="13.5">
@@ -369,7 +384,7 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
   <path d="M560 136 H616" class="ln"/><path d="M560 186 C590 186 590 169 616 169" class="ln"/><path d="M560 86 C590 86 590 61 616 61" class="ln"/>
   <text x="95" y="215" text-anchor="middle" class="sub" font-size="12">작가가 novelWriter 에서 고친다</text>
 </svg>
-<figcaption>그림 7. 편집 엔진이 원고로 하는 일. 원고 파일은 바뀌지 않는다.</figcaption>
+<figcaption>그림 7. 편집팀이 원고로 하는 일. 원고 파일은 바뀌지 않는다.</figcaption>
 </figure>
 
 <table>
@@ -389,16 +404,16 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 </ol>
 
 <!-- ───────────── 9 ───────────── -->
-<h2 id="s9">9. 엔진 사이 연계</h2>
+<h2 id="s9">9. 팀 사이 연계</h2>
 <p>연계는 모두 LLM 없이 동작한다. 넘긴 것에는 출처(엔진·시각·원본 경로)가 붙는다. 받는 쪽 엔진의 작업이 도는 중이면 거부된다.</p>
 <figure>
 <svg viewBox="0 0 920 300" role="img" aria-label="연계 다섯 가지">
   <defs><marker id="ar9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
   <g font-size="16" font-weight="700" text-anchor="middle">
-    <rect x="20" y="30" width="170" height="60" rx="10" class="box" style="stroke:var(--e1);stroke-width:3"/><text x="105" y="66">① 설정증식</text>
-    <rect x="375" y="30" width="170" height="60" rx="10" class="box" style="stroke:var(--e2);stroke-width:3"/><text x="460" y="66">② 시나리오회의</text>
-    <rect x="730" y="30" width="170" height="60" rx="10" class="box" style="stroke:var(--e3);stroke-width:3"/><text x="815" y="66">③ 자동집필</text>
-    <rect x="730" y="210" width="170" height="60" rx="10" class="box" style="stroke:var(--e4);stroke-width:3"/><text x="815" y="246">④ 편집</text>
+    <rect x="20" y="30" width="170" height="60" rx="10" class="box" style="stroke:var(--e1);stroke-width:3"/><text x="105" y="66">① 설정팀</text>
+    <rect x="375" y="30" width="170" height="60" rx="10" class="box" style="stroke:var(--e2);stroke-width:3"/><text x="460" y="66">② 시나리오팀</text>
+    <rect x="730" y="30" width="170" height="60" rx="10" class="box" style="stroke:var(--e3);stroke-width:3"/><text x="815" y="66">③ 집필팀</text>
+    <rect x="730" y="210" width="170" height="60" rx="10" class="box" style="stroke:var(--e4);stroke-width:3"/><text x="815" y="246">④ 편집팀</text>
   </g>
   <path d="M190 52 H371" class="ln" marker-end="url(#ar9)"/><text x="280" y="44" text-anchor="middle" font-size="13">ⓐ 정전 → 기획서 블록</text>
   <path d="M545 52 H726" class="ln" marker-end="url(#ar9)"/><text x="635" y="44" text-anchor="middle" font-size="13">ⓒ Q-시트 → 장 지시</text>
@@ -412,26 +427,26 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 </figure>
 <table>
 <tr><th></th><th>어디서 누르나</th><th>결과</th></tr>
-<tr><td>ⓐ</td><td>시나리오회의 › 진행 › <span class="btnlike">기획서에 넣기</span></td><td>기획서에 등장인물·절대 규칙·세계관 노트 블록이 생긴다. 사람이 쓴 줄은 그대로 둔다. 다시 누르면 블록만 바뀐다</td></tr>
-<tr><td>ⓑ</td><td>자동집필 › 원고 › <span class="btnlike">정전 연결</span></td><td>정전 요약이 InkOS 자료로 들어가 집필 때 필요한 부분만 쓰인다</td></tr>
-<tr><td>ⓒ</td><td>자동집필 › 원고 › <span class="btnlike">Q-시트 → 지시</span></td><td>고른 Q-시트가 지시 칸에 채워진다</td></tr>
-<tr><td>ⓓ</td><td>자동집필 › 장 › <span class="btnlike">편집으로 보내기</span></td><td>편집 › 작업실 "집필에서 온 원고"에 사본이 생긴다. 점검 때 정전 요약이 설정 노트로 쓰인다</td></tr>
-<tr><td>ⓔ</td><td>편집 › 산출물 › <span class="btnlike">설정</span> / <span class="btnlike">시나리오</span></td><td>각 엔진 폴더의 <code>feedback/</code> 에 md 가 생긴다</td></tr>
+<tr><td>ⓐ</td><td>시나리오 영역 › 진행 › <span class="btnlike">기획서에 넣기</span></td><td>기획서에 등장인물·절대 규칙·세계관 노트 블록이 생긴다. 사람이 쓴 줄은 그대로 둔다. 다시 누르면 블록만 바뀐다</td></tr>
+<tr><td>ⓑ</td><td>집필 영역 › 원고 › <span class="btnlike">정전 연결</span></td><td>정전 요약이 InkOS 자료로 들어가 집필 때 필요한 부분만 쓰인다</td></tr>
+<tr><td>ⓒ</td><td>집필 영역 › 원고 › <span class="btnlike">Q-시트 → 지시</span></td><td>고른 Q-시트가 지시 칸에 채워진다</td></tr>
+<tr><td>ⓓ</td><td>집필 영역 › 장 › <span class="btnlike">편집으로 보내기</span></td><td>편집 영역 › 작업실 "집필에서 온 원고"에 사본이 생긴다. 점검 때 정전 요약이 설정 노트로 쓰인다</td></tr>
+<tr><td>ⓔ</td><td>편집 영역 › 산출물 › <span class="btnlike">설정</span> / <span class="btnlike">시나리오</span></td><td>설정팀·시나리오팀 폴더의 <code>feedback/</code> 에 md 가 생긴다</td></tr>
 </table>
 <div class="note"><b>참고</b> — 정전이 하나도 없으면 "미확정 포함"을 켜서 넘긴다. 넘어간 항목에 "(미확정)" 표시가 붙는다.</div>
 
 <!-- ───────────── 10 ───────────── -->
 <h2 id="s10">10. 비용과 실행 방식</h2>
 <table>
-<tr><th>엔진</th><th>구독 (claude -p)</th><th>API 키</th><th>기본 모델</th></tr>
-<tr><td>① 설정증식</td><td>가능</td><td>가능 (캐시 + Batch 50% 할인)</td><td>생성 sonnet · 화해 opus · 발산 haiku · 조합 opus</td></tr>
-<tr><td>② 시나리오회의</td><td>가능</td><td>가능</td><td>opus (LLM 명령만)</td></tr>
-<tr><td>③ 자동집필</td><td><b>불가</b></td><td>항상</td><td>sonnet</td></tr>
-<tr><td>④ 편집</td><td>가능</td><td>가능</td><td>sonnet</td></tr>
+<tr><th>엔진 (팀)</th><th>구독 (claude -p)</th><th>API 키</th><th>기본 모델</th></tr>
+<tr><td>① 설정팀</td><td>가능</td><td>가능 (캐시 + Batch 50% 할인)</td><td>생성 sonnet · 화해 opus · 발산 haiku · 조합 opus</td></tr>
+<tr><td>② 시나리오팀</td><td>가능</td><td>가능</td><td>opus (LLM 명령만)</td></tr>
+<tr><td>③ 집필팀</td><td><b>불가</b></td><td>항상</td><td>sonnet</td></tr>
+<tr><td>④ 편집팀</td><td>가능</td><td>가능</td><td>sonnet</td></tr>
 </table>
 <ul>
 <li>구독 모드는 추가 금액 없이 Claude 구독 사용량을 쓴다. 화면에는 비교용으로 "API 환산" 금액이 나온다.</li>
-<li>설정 › 작업당 비용 상한에 닿으면 새 호출을 멈춘다. 자동집필은 10초마다 확인해 InkOS 를 멈춘다.</li>
+<li>설정 탭의 작업당 비용 상한에 닿으면 새 호출을 멈춘다. 집필팀은 10초마다 확인해 InkOS 를 멈춘다.</li>
 <li>작업은 한 번에 하나씩 차례로 돈다. 작업을 시작하면 작업 로그 창이 열리고 진행이 실시간으로 흐른다.</li>
 </ul>
 
@@ -455,8 +470,8 @@ svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
 <tr><td>"InkOS 2.0 빌드가 없다"</td><td>기술설명서 §20-3 대로 InkOS 를 빌드한다</td></tr>
 <tr><td>구독 모드 호출이 실패한다</td><td><code>claude auth login</code> 을 실행한다</td></tr>
 <tr><td>작품을 바꿀 수 없다 / 연계가 거부된다</td><td>도는 작업이 끝난 뒤 다시 누른다</td></tr>
-<tr><td>장이 쓰다가 끊겼다</td><td>로그에 "비용 상한" 이 있으면 설정의 상한을 올린다</td></tr>
-<tr><td>시나리오 명령이 "엔진을 찾지 못했다"</td><td><code>~/claude/topdown_scenario_creator</code> 를 받거나 설정의 <code>scenario_engine</code> 경로를 고친다</td></tr>
+<tr><td>장이 쓰다가 끊겼다</td><td>로그에 "비용 상한" 이 있으면 설정 탭의 상한을 올린다</td></tr>
+<tr><td>시나리오 명령이 "엔진을 찾지 못했다"</td><td><code>~/claude/topdown_scenario_creator</code> 를 받거나 설정 탭의 <code>scenario_engine</code> 경로를 고친다</td></tr>
 <tr><td>승격이 경고로 멈춘다</td><td>미해결 모순·정전 충돌·생성 결함을 먼저 확인한다</td></tr>
 </table>
 <p class="muted">더 자세한 구조·명령·점검 절차는 <code>docs/기술설명서.md</code> 를 본다.</p>
