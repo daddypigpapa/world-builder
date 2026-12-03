@@ -923,7 +923,7 @@ def bs_prepare(v, cats=None, per_lens=None, lenses=None, backend="cli", log=prin
     cfg = {"run_id": rid, "created": today(), "backend": backend,
            "per_lens": int(per_lens or lz.get("per_lens", 20)),
            "anchored_min": min(int(lz.get("anchored_min", 5)), math.ceil(int(per_lens or lz.get("per_lens", 20)) / 4)),
-           "top_n": int(lz.get("top_n", 15)), "skeletons": int(lz.get("skeletons", 5)),
+           "top_n": int(lz.get("top_n", 15)), "wild_n": int(lz.get("wild_n", 2)), "wild_min": int(lz.get("wild_min", 8)), "skeletons": int(lz.get("skeletons", 5)),
            "categories": chosen, "models": {k: s["roles"][k] for k in ("brainstorm", "review", "combine")},
            "inputs": ["scenario.md"] + [e["path"] for e in read_index(v)["entities"] if e["status"] == "canon"],
            "context_tokens_est": tok, "valid_ids": ids}
@@ -1123,9 +1123,11 @@ REVIEW_SYS = """너는 TRPG 시나리오 아이디어 부문 검토 담당이다
 1. 군집화: 같은 핵심 갈등이면 한 군집. 모든 아이디어는 정확히 한 군집에 속한다. 군집마다 대표(rep) 1개.
 2. 점수: 군집 대표만 매긴다. 4항목 각 1~5점, 합계 20점.
    novel(참신성) / bind(설정 결속: 기존 개체를 얼마나 쓰는가) / play(플레이성: PC 가 개입·선택할 여지) / spawn(파생력: 새 개체·모순을 낳는가). total 은 네 점수의 합.
+   1~5 를 고르게 쓴다. 모든 대표에 3~4점만 주지 않는다. novel 5 는 입력 아이디어·정전 어디에도 비슷한 것이 없을 때만 준다.
+   note 에는 가장 비슷한 기존 개체나 아이디어 id 를 쓴다 (없으면 '유사 없음').
 3. 모순 검사: 정전과 충돌하면 rejected 에 넣고 reason 에 '정전 충돌: <개체 id> <무엇과>' 를 쓴다. 정전이 이긴다.
    미확정(draft) 개체와 충돌하면 탈락시키지 않는다. tension_candidates 에 기록한다 (claims 두 개, entities, from=아이디어 id).
-4. 선별: top 에 total 상위 대표 id 를 지정 개수만큼, 높은 순으로. rejected 는 top 에 넣지 않는다.
+4. 선별: top 에 total 상위 대표 id 를 군집 수의 절반(올림)만큼, 지정 개수 이내로, 높은 순으로. rejected 는 top 에 넣지 않는다.
 note 는 한 줄. id 는 입력에 있는 것만 쓴다."""
 
 REVIEW_SCHEMA = {
@@ -1184,6 +1186,9 @@ def review_md(cat, rv, ideas):
         s, r = sc.get(tid, {}), by.get(tid, {})
         out.append(f"| {i} | {tid} | {_cell(r.get('title', ''))} | {s.get('novel', '')} | {s.get('bind', '')} | "
                    f"{s.get('play', '')} | {s.get('spawn', '')} | {s.get('total', '')} |")
+    out += ["", "## 이상치 (본선 밖에서 참신+파생 상위)", ""]
+    out += [f"- ★ {tid} {r.get('title', '')} — 참신 {s.get('novel', '')} · 파생 {s.get('spawn', '')} · 합계 {s.get('total', '')}"
+            for tid in rv.get("wild", []) for s, r in [(sc.get(tid, {}), by.get(tid, {}))]] or ["- 없음"]
     out += ["", "## 군집", ""] + [f"- **{c['label']}** ({len(c['members'])}) — 대표 {c['rep']}" for c in rv["clusters"]]
     out += ["", "## 탈락", ""] + ([f"- {x['id']}: {x['reason']}" for x in rv["rejected"]] or ["- 없음"])
     out += ["", "## 모순 후보", ""] + ([f"- {' ↔ '.join(x['claims'])} ({', '.join(x['entities'])}) ← {x['from']}"
@@ -1191,7 +1196,11 @@ def review_md(cat, rv, ideas):
     return "\n".join(out) + "\n"
 
 
-def fix_review(rv, ideas, top_n):
+def fix_review(rv, ideas, top_n, wild_n=2, wild_min=8):
+    """점수 합계·상위 목록을 정규화한다. 본선(top)은 군집 수의 절반(올림)까지 — 군집 대표가 전부 통과하지 않게.
+    이상치(wild)는 본선 밖에서 (novel+spawn) 상위 wild_n 개를 코드가 고른다 (하한 wild_min).
+    상대 순위로 고른다 — 'novel 5점만' 같은 절대 문턱은 실호출에서 0건이었다 (2026-12-03, 5점을 아끼라는 지시 탓)."""
+    top_n = min(top_n, max(1, math.ceil(len(rv["clusters"]) / 2)))
     ids = {r["id"] for r in ideas}
     rej = {x["id"] for x in rv["rejected"]}
     sc = {s["id"]: s for s in rv["scored"] if s["id"] in ids}
@@ -1204,6 +1213,9 @@ def fix_review(rv, ideas, top_n):
                       key=lambda s: -s["total"])
         rv["top"] += [s["id"] for s in rest[:top_n - len(rv["top"])]]
     rv["top"] = rv["top"][:top_n]
+    odd = [s for s in sc.values() if s["id"] not in rej and s["id"] not in rv["top"]
+           and s["novel"] + s["spawn"] >= wild_min]
+    rv["wild"] = [s["id"] for s in sorted(odd, key=lambda s: (-(s["novel"] + s["spawn"]), -s["novel"]))[:wild_n]]
     return rv
 
 
@@ -1216,10 +1228,11 @@ def bs_review(eng, rdir, use_batch=False):
     eng.log(f"B3 수렴: {len(jobs)}개 부문 검토")
 
     def save(cat, ideas, rv):
-        rv = fix_review(rv, ideas, cfg["top_n"])
+        rv = fix_review(rv, ideas, cfg["top_n"], cfg.get("wild_n", 2), cfg.get("wild_min", 8))
         wr(rdir / "review" / f"{cat}.json", json.dumps(rv, ensure_ascii=False, indent=2))
         wr(rdir / "review" / f"{cat}.md", review_md(cat, rv, ideas))
-        eng.log(f"  {cat}: 군집 {len(rv['clusters'])} / 탈락 {len(rv['rejected'])} / 상위 {len(rv['top'])}")
+        eng.log(f"  {cat}: 군집 {len(rv['clusters'])} / 탈락 {len(rv['rejected'])} / 상위 {len(rv['top'])}"
+                f" / 이상치 {len(rv['wild'])}")
 
     ctx = rd(rdir / "context.md")
     if use_batch and eng.b.supports_batch:
@@ -1249,32 +1262,31 @@ def bs_review(eng, rdir, use_batch=False):
     warm_then_parallel(eng, jobs, call, done, cap=6)
 
 
-COMBINE_SYS = """너는 TRPG 시나리오 설계자다. 부문별 상위 아이디어를 엮어 시나리오 뼈대를 만든다. 가장 창작적인 단계다.
+COMBINE_SYS = """너는 TRPG 시나리오 설계자다. 서로 다른 부문에서 무작위로 뽑힌 아이디어 묶음 하나로 시나리오 뼈대 1개를 만든다. 가장 창작적인 단계다.
 규칙:
-- 각 뼈대는 3개 이상 부문의 아이디어를 섞는다. ideas 에 사용한 아이디어 id 를 쓴다(입력에 있는 id 만).
+- 묶음의 아이디어를 전부 쓴다. 따로 진행되는 옴니버스로 만들지 않는다. 모두가 한 사건의 다른 면이어야 하고, 하나를 빼면 이야기가 성립하지 않게 엮는다.
+- ★ 이상치가 있으면 그 아이디어를 중심 갈등에 둔다. 이상치의 낯선 점을 무난하게 다듬지 않는다.
 - 흐름: hook(도입 훅) → conflict(중심 갈등) → twist(중반 반전) → dilemma(클라이맥스 딜레마). 각 2~3문장.
 - new_entities: 이 뼈대에 필요한데 아직 없는 개체 (배치 모드 씨앗 후보). 이름·유형·이유.
 - canon_tensions: 이 뼈대가 건드리는 정전 개체나 모순 (id + 무엇이 걸리는지 한 줄).
-- 정전과 모순되지 않는다. 뼈대끼리 중심 갈등이 겹치지 않게 한다. 실존 지명·민족명·종교명은 쓰지 않는다."""
+- 정전과 모순되지 않는다. 실존 지명·민족명·종교명은 쓰지 않는다."""
 
-COMBINE_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["skeletons"],
-                  "properties": {"skeletons": {"type": "array", "items": {
-                      "type": "object", "additionalProperties": False,
-                      "required": ["title", "logline", "ideas", "hook", "conflict", "twist", "dilemma",
-                                   "new_entities", "canon_tensions"],
-                      "properties": {
-                          "title": {"type": "string"}, "logline": {"type": "string"},
-                          "ideas": {"type": "array", "items": {"type": "string"}},
-                          "hook": {"type": "string"}, "conflict": {"type": "string"},
-                          "twist": {"type": "string"}, "dilemma": {"type": "string"},
-                          "new_entities": {"type": "array", "items": {
-                              "type": "object", "additionalProperties": False, "required": ["name", "type", "why"],
-                              "properties": {"name": {"type": "string"}, "type": {"type": "string", "enum": TYPES},
-                                             "why": {"type": "string"}}}},
-                          "canon_tensions": {"type": "array", "items": {"type": "string"}}}}}}}
+SKELETON_SCHEMA = {"type": "object", "additionalProperties": False,
+                   "required": ["title", "logline", "hook", "conflict", "twist", "dilemma",
+                                "new_entities", "canon_tensions"],
+                   "properties": {
+                       "title": {"type": "string"}, "logline": {"type": "string"},
+                       "hook": {"type": "string"}, "conflict": {"type": "string"},
+                       "twist": {"type": "string"}, "dilemma": {"type": "string"},
+                       "new_entities": {"type": "array", "items": {
+                           "type": "object", "additionalProperties": False, "required": ["name", "type", "why"],
+                           "properties": {"name": {"type": "string"}, "type": {"type": "string", "enum": TYPES},
+                                          "why": {"type": "string"}}}},
+                       "canon_tensions": {"type": "array", "items": {"type": "string"}}}}
 
 
 def top_ideas(rdir):
+    """부문별 본선(top) + 이상치(wild). 반환: [(아이디어, 합계 점수, 이상치 여부)]"""
     rdir = Path(rdir)
     cfg = load_yaml(rdir / "config.yaml")
     by = {r["id"]: r for r in load_ideas(rdir)}
@@ -1285,8 +1297,41 @@ def top_ideas(rdir):
             continue
         rv = json.loads(rd(p))
         sc = {s["id"]: s for s in rv["scored"]}
-        out += [(by[i], sc.get(i, {}).get("total", 0)) for i in rv["top"] if i in by]
+        out += [(by[i], sc.get(i, {}).get("total", 0), w) for w, ids in ((False, rv["top"]), (True, rv.get("wild", [])))
+                for i in ids if i in by]
     return out
+
+
+def top_line(r, sc, wild):
+    return (f"{r['id']} | {r['cat']} | {sc}{' ★이상치' if wild else ''} | {r['title']} | {r['pitch']} | {r['pc_hook']} | "
+            f"{','.join(r['involves'])} | {','.join(r.get('new', []))}")
+
+
+def combine_groups(run_id, tops, k):
+    """뼈대 k개용 아이디어 묶음(최대 3개). run_id 로 재현 가능한 무작위.
+    묶음끼리 아이디어가 겹치지 않고, 부문은 가능한 한 다르고, 이상치가 남아 있으면 묶음마다 1개 먼저 넣는다.
+    상위안이 모자라면 묶음 수가 k 보다 적다."""
+    rng = random.Random(f"{run_id}combine")
+    wild = [t for t in tops if t[2]]
+    main = [t for t in tops if not t[2]]
+    rng.shuffle(wild)
+    rng.shuffle(main)
+    groups = []
+    for _ in range(k):
+        g = [wild.pop()] if wild else []
+        for same_cat_ok in (False, True):  # 다른 부문 먼저, 모자라면 같은 부문으로 채운다
+            for pool in (main, wild):
+                while len(g) < 3:
+                    cats = {t[0]["cat"] for t in g}
+                    x = next((t for t in pool if same_cat_ok or t[0]["cat"] not in cats), None)
+                    if x is None:
+                        break
+                    pool.remove(x)
+                    g.append(x)
+        if not g:
+            break
+        groups.append(g)
+    return groups
 
 
 def skeletons_md(sk, ideas_by):
@@ -1304,25 +1349,41 @@ def skeletons_md(sk, ideas_by):
 
 
 def bs_combine(eng, rdir):
-    """B4. 상위안(최대 90개) → skeletons.md (+ skeletons.json: 대시보드·그래프용 기계 판독본)."""
+    """B4. 상위안을 무작위 묶음으로 강제 결합 → 묶음마다 뼈대 1개 (호출도 묶음마다 1회).
+    한 호출이 뼈대 전부를 내면 뼈대끼리 닮고 가장 무난한 조합으로 수렴한다 — 그래서 묶음은 코드가 정한다.
+    → skeletons.md (+ skeletons.json: 대시보드·그래프용 기계 판독본)."""
     rdir = Path(rdir)
     cfg = load_yaml(rdir / "config.yaml")
     tops = top_ideas(rdir)
     if not tops:
         raise RuntimeError("검토 결과(review/*.json)가 없다")
-    eng.log(f"B4 조합: 상위안 {len(tops)}개 → 뼈대 {cfg['skeletons']}개")
-    user = f"뼈대 {cfg['skeletons']}개를 만든다.\n\n## 부문별 상위 아이디어 (id | 부문 | 점수 | 제목 | 요약 | PC 훅 | 관련 개체 | 새 개체)\n" + \
-        "\n".join(f"{r['id']} | {r['cat']} | {sc} | {r['title']} | {r['pitch']} | {r['pc_hook']} | "
-                  f"{','.join(r['involves'])} | {','.join(r.get('new', []))}" for r, sc in tops)
-    data = eng.call("combine", COMBINE_SYS, rd(rdir / "context.md"), user, COMBINE_SCHEMA, 32000)
-    by = {r["id"]: r for r, _ in tops}
-    for s in data["skeletons"]:
-        s["ideas"] = [i for i in s["ideas"] if i in by]
-        ncat = len({by[i]["cat"] for i in s["ideas"]})
+    groups = combine_groups(cfg["run_id"], tops, cfg["skeletons"])
+    eng.log(f"B4 조합: 상위안 {len(tops)}개 (이상치 {sum(t[2] for t in tops)}) → 묶음 {len(groups)}개, 묶음마다 뼈대 1개")
+    ctx = rd(rdir / "context.md")
+    head = "## 아이디어 묶음 (id | 부문 | 점수 | 제목 | 요약 | PC 훅 | 관련 개체 | 새 개체)\n"
+    sk = {}
+
+    def call(g):
+        return eng.call("combine", COMBINE_SYS, ctx, head + "\n".join(top_line(*t) for t in g), SKELETON_SCHEMA, 8000)
+
+    def done(g, f):
+        try:
+            s = f()
+        except Exception as e:  # noqa: BLE001 — 묶음 하나 실패가 나머지를 멈추지 않게
+            eng.log(f"  ✗ 묶음 {', '.join(t[0]['id'] for t in g)}: {e}")
+            return
+        s["ideas"] = [t[0]["id"] for t in g]  # 묶음은 코드가 정했다 — 모델이 바꾸지 못한다
+        sk[id(g)] = s
+        ncat = len({t[0]["cat"] for t in g})
         if ncat < 3:
-            eng.log(f"  ⚠ 뼈대 '{s['title']}' 는 {ncat}개 부문만 섞었다 (규칙: 3개 이상)")
+            eng.log(f"  ⚠ 뼈대 '{s['title']}' 는 {ncat}개 부문만 섞었다 (상위안 부족)")
+    warm_then_parallel(eng, groups, call, done)
+    data = {"skeletons": [sk[id(g)] for g in groups if id(g) in sk]}
+    if not data["skeletons"]:
+        raise RuntimeError("뼈대를 하나도 만들지 못했다")
     if len(data["skeletons"]) != cfg["skeletons"]:
         eng.log(f"  ⚠ 뼈대 {len(data['skeletons'])}개 (요청 {cfg['skeletons']}개)")
+    by = {t[0]["id"]: t[0] for t in tops}
     wr(rdir / "skeletons.json", json.dumps(data, ensure_ascii=False, indent=2))
     wr(rdir / "skeletons.md", skeletons_md(data["skeletons"], by))
     return data
@@ -1349,7 +1410,7 @@ def bs_report(rdir, usage=None):
     by = {r["id"]: r for r in ideas}
     per = {len(c["lenses"]) for c in cfg["categories"]}
     nlens = per.pop() if len(per) == 1 else f"{sum(len(c['lenses']) for c in cfg['categories'])}"
-    clusters = rejected = tc = 0
+    clusters = rejected = tc = wild = 0
     firsts = []
     canon_rej = 0
     for c in cfg["categories"]:
@@ -1361,6 +1422,7 @@ def bs_report(rdir, usage=None):
         rejected += len(rv["rejected"])
         canon_rej += sum("정전" in x["reason"] for x in rv["rejected"])
         tc += len(rv["tension_candidates"])
+        wild += len(rv.get("wild", []))
         if rv["top"]:
             sc = {s["id"]: s["total"] for s in rv["scored"]}
             t = rv["top"][0]
@@ -1373,7 +1435,8 @@ def bs_report(rdir, usage=None):
             f"  생성   {len(ideas)} ({len(cfg['categories'])}부문 × {nlens}렌즈 × {cfg['per_lens']})\n"
             f"  군집   {clusters}  (고유율 {uniq})\n"
             f"  탈락   {rejected}  (정전 충돌 {canon_rej})\n"
-            f"  모순 후보 {tc}\n\n"
+            f"  모순 후보 {tc}\n"
+            f"  이상치 {wild}\n\n"
             f"부문별 1위: {' / '.join(firsts) or '-'}\n"
             + (f"시나리오 뼈대 {len(sk)}개 → skeletons.md\n" if sk else "시나리오 뼈대: 조합 전 (검토·조합 단계 남음)\n")
             + f"배치 모드 씨앗 후보 {len(seed_candidates(rdir))}개")
@@ -1439,7 +1502,7 @@ def graph_data(v):
             p = d / "review" / f"{c['name']}.json"
             if p.exists():
                 rv = json.loads(rd(p))
-                reviews[c["name"]] = {"top": rv["top"], "scores": {s["id"]: s["total"] for s in rv["scored"]},
+                reviews[c["name"]] = {"top": rv["top"], "wild": rv.get("wild", []), "scores": {s["id"]: s["total"] for s in rv["scored"]},
                                       "clusters": [{"label": x["label"], "members": x["members"], "rep": x["rep"]}
                                                    for x in rv["clusters"]],
                                       "rejected": [x["id"] for x in rv["rejected"]]}
@@ -1499,7 +1562,8 @@ def main(argv=None):
     p = sub.add_parser("validate"); p.add_argument("run")
     p = sub.add_parser("report"); p.add_argument("run")
     p = sub.add_parser("review-fix", help="스킬 모드 B3 뒤: review/*.json 정규화 + .md 렌더"); p.add_argument("run")
-    p = sub.add_parser("tops", help="스킬 모드 B4 입력: 부문별 상위안 목록"); p.add_argument("run")
+    p = sub.add_parser("tops", help="스킬 모드 B4 입력: 부문별 상위안 목록 (★ = 이상치)"); p.add_argument("run")
+    p = sub.add_parser("groups", help="스킬 모드 B4 입력: 뼈대마다 강제 결합할 아이디어 묶음"); p.add_argument("run")
     p = sub.add_parser("render-skeletons", help="스킬 모드 B4 뒤: skeletons.json → skeletons.md"); p.add_argument("run")
     sub.add_parser("export-graph")
     a = ap.parse_args(argv)
@@ -1547,16 +1611,21 @@ def main(argv=None):
             p = rdir / "review" / f"{c['name']}.json"
             if p.exists():
                 ideas = load_ideas(rdir, c["name"])
-                rv = fix_review(json.loads(rd(p)), ideas, cfg["top_n"])
+                rv = fix_review(json.loads(rd(p)), ideas, cfg["top_n"], cfg.get("wild_n", 2), cfg.get("wild_min", 8))
                 wr(p, json.dumps(rv, ensure_ascii=False, indent=2))
                 wr(rdir / "review" / f"{c['name']}.md", review_md(c["name"], rv, ideas))
-                print(f"{c['name']}: 군집 {len(rv['clusters'])} / 탈락 {len(rv['rejected'])} / 상위 {len(rv['top'])}")
+                print(f"{c['name']}: 군집 {len(rv['clusters'])} / 탈락 {len(rv['rejected'])} / 상위 {len(rv['top'])}"
+                      f" / 이상치 {len(rv['wild'])}")
             else:
                 print(f"{c['name']}: review 없음")
     elif a.cmd == "tops":
-        for r, sc in top_ideas(run_dir(a.run)):
-            print(f"{r['id']} | {r['cat']} | {sc} | {r['title']} | {r['pitch']} | {r['pc_hook']} | "
-                  f"{','.join(r['involves'])} | {','.join(r.get('new', []))}")
+        for t in top_ideas(run_dir(a.run)):
+            print(top_line(*t))
+    elif a.cmd == "groups":
+        rdir = run_dir(a.run)
+        cfg = load_yaml(rdir / "config.yaml")
+        for n, g in enumerate(combine_groups(cfg["run_id"], top_ideas(rdir), cfg["skeletons"]), 1):
+            print(f"## 묶음 {n}\n" + "\n".join(top_line(*t) for t in g) + "\n")
     elif a.cmd == "render-skeletons":
         rdir = run_dir(a.run)
         data = json.loads(rd(rdir / "skeletons.json"))

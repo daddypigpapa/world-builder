@@ -131,7 +131,7 @@ function force(svg) {
   const run = D.runs.find((r) => r.id === opt.run);
   if (run && opt.ideas !== "none") {
     const cats = run.categories.map((c) => c.name);
-    const top = new Set(Object.values(run.reviews).flatMap((r) => r.top));
+    const top = new Set(Object.values(run.reviews).flatMap((r) => r.top.concat(r.wild || [])));
     run.ideas.filter((i) => opt.ideas === "all" || top.has(i.id)).forEach((i) => {
       const n = { ...i, kind: "idea", name: i.title, color: css(CAT_COL[cats.indexOf(i.cat) % 6]) };
       nodes.push(n); byId.set(i.id, n);

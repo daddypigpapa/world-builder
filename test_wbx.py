@@ -46,16 +46,15 @@ class Fake:
         if system is wbx.REVIEW_SYS:
             ids = re.findall(r"^(\S+-\d{3}) \|", user, re.M)
             return {"clusters": [{"cid": "C01", "label": "묶음", "members": ids, "rep": ids[0]}],
-                    "scored": [{"id": i, "novel": 3, "bind": 3, "play": 3, "spawn": 3, "total": 0, "note": ""}
-                               for i in ids],
+                    "scored": [{"id": i, "novel": 5 if i == ids[2] else 3, "bind": 3, "play": 3, "spawn": 3,
+                                "total": 0, "note": ""} for i in ids],
                     "rejected": [{"id": ids[-1], "reason": "정전 충돌: x"}],
                     "tension_candidates": [], "top": ids[:2]}, u
         if system is wbx.COMBINE_SYS:
             ids = re.findall(r"^(\S+-\d{3}) \|", user, re.M)
-            return {"skeletons": [{"title": "뼈대", "logline": "한 줄", "ideas": ids[:3] + ["가짜"], "hook": "h",
-                                   "conflict": "c", "twist": "t", "dilemma": "d",
-                                   "new_entities": [{"name": "새개체", "type": "place", "why": "w"}],
-                                   "canon_tensions": []}]}, u
+            assert 1 <= len(ids) <= 3, ids  # 묶음 하나당 호출 1회
+            return {"title": "뼈대", "logline": "한 줄", "hook": "h", "conflict": "c", "twist": "t", "dilemma": "d",
+                    "new_entities": [{"name": "새개체", "type": "place", "why": "w"}], "canon_tensions": []}, u
         raise AssertionError("알 수 없는 호출")
 
 
@@ -118,9 +117,16 @@ def main():
     line = json.loads((rdir / "raw" / "관계--채무·은혜.jsonl").read_text(encoding="utf-8").splitlines()[0])
     assert line["id"] == "관계-채무-001" and line["involves"] == ["scenario"], line
     rv = json.loads((rdir / "review" / "관계.json").read_text(encoding="utf-8"))
-    assert rv["scored"][0]["total"] == 12 and len(rv["top"]) == 5 and rv["rejected"][0]["id"] not in rv["top"]
-    assert (rdir / "skeletons.md").exists() and "가짜" not in json.dumps(json.loads(
-        (rdir / "skeletons.json").read_text(encoding="utf-8"))["skeletons"][0]["ideas"])
+    # 군집 1개 → 본선 1개(절반 올림). novel 5 인 본선 밖 안은 이상치. 탈락 안은 어디에도 없다
+    assert rv["scored"][0]["total"] == 12 and len(rv["top"]) == 1 and rv["rejected"][0]["id"] not in rv["top"]
+    assert rv["wild"] == ["관계-채무-003"], rv["wild"]
+    assert "## 이상치" in (rdir / "review" / "관계.md").read_text(encoding="utf-8")
+    # 강제 결합: 묶음끼리 아이디어가 겹치지 않고, 묶음마다 이상치가 먼저 들어간다
+    sks = json.loads((rdir / "skeletons.json").read_text(encoding="utf-8"))["skeletons"]
+    used = [i for s in sks for i in s["ideas"]]
+    assert sks and len(used) == len(set(used)) == 4, used  # 본선 2 + 이상치 2 = 4개를 전부 한 번씩
+    assert {sks[0]["ideas"][0], sks[1]["ideas"][0]} == {"관계-채무-003", "음모-미해결-003"}, sks
+    assert "이상치 2" in res["report"], res["report"]
     assert "생성   12" in res["report"] and (rdir / "report.md").exists(), res["report"]
     assert wbx.seed_candidates(rdir)[0]["name"] == "새개체"
 

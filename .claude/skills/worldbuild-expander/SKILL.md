@@ -21,7 +21,7 @@ description: "가공 세계관(TRPG·소설) 개체의 설정을 의도적으로
 | `rebuild-index` | 마크다운에서 `index.json` 의 entities 를 다시 만든다 (tensions 는 유지) |
 | `verify` | LLM 없이 정합성 검사 (id·links·이름 중복·필드 수). 오류면 종료 코드 1. 생성 뒤와 승격 전에 돌린다 |
 | `promote <id> [--yes]` | 사람이 승격을 지시했을 때만 실행한다. 미해결 모순·정전 충돌·생성 결함이 있으면 멈추고, 사람이 확인하면 `--yes` |
-| `prepare` · `validate` · `review-fix` · `tops` · `render-skeletons` · `report` | 브레인스토밍 단계 도구 (§8) |
+| `prepare` · `validate` · `review-fix` · `tops` · `groups` · `render-skeletons` · `report` | 브레인스토밍 단계 도구 (§8) |
 
 마크다운 개체 파일을 쓰거나 고친 뒤에는 **반드시** `rebuild-index` 를 실행한다. 대시보드(`server.py`, http://127.0.0.1:8740)는 같은 볼트를 구독(`claude -p`) 또는 API 로 돌리며, 산출 파일 구조는 이 스킬과 완전히 같다.
 
@@ -392,8 +392,8 @@ confidence: medium
 | B0 준비 | 메인 | `wbx.py prepare [--cats 관계 음모] [--per-lens 20] [--lenses "관계:채무·은혜"]` → 실행 폴더·config.yaml·context.md 생성, 렌즈별 작업 목록(JSON) 출력. 60k 토큰 초과면 중단하고 보고 |
 | B1 발산 | `wb-brainstormer` × 렌즈 수 | **부문 하나씩 6개를 한 메시지에서 동시 실행** → 부문 수만큼 반복. 각자 지정 경로에 JSONL 을 직접 쓰고 `OK <개수>` 한 줄만 반환 |
 | B2 검증 | 메인 | `wbx.py validate <run>` — JSON 파싱·개수·`involves` 유효성·id 형식. 실패한 렌즈만 재실행 (최대 1회) |
-| B3 수렴 | `wb-reviewer` × 부문 수 | 부문별 1개 → `review/<부문>.json`. 끝나면 `wbx.py review-fix <run>` 으로 점수 합계·상위 목록 정규화와 `.md` 렌더 |
-| B4 조합 | 메인 (Opus) | `wbx.py tops <run>` 으로 상위안(최대 90개)을 읽고 시나리오 뼈대 5개를 `skeletons.json` 으로 쓴 뒤 `wbx.py render-skeletons <run>` |
+| B3 수렴 | `wb-reviewer` × 부문 수 | 부문별 1개 → `review/<부문>.json`. 끝나면 `wbx.py review-fix <run>` 으로 점수 합계·상위 목록 정규화, 이상치(`wild`) 선정, `.md` 렌더 |
+| B4 조합 | 메인 (Opus) | `wbx.py groups <run>` 이 주는 아이디어 묶음마다 뼈대 1개를 만들어 `skeletons.json` 으로 쓴 뒤 `wbx.py render-skeletons <run>` |
 | B5 보고 | 메인 | `wbx.py report <run>` → `report.md`, 그 내용을 채팅에 보고 |
 
 **하위 에이전트가 파일을 직접 쓰는 이유**: 720개 아이디어를 반환값으로 받으면 메인 컨텍스트가 터진다. 메인은 파일 경로와 개수만 안다.
@@ -412,7 +412,7 @@ context: <run>/context.md
 | 군집화 | 같은 핵심 갈등이면 한 군집. 군집마다 대표 1개만 점수 매김 |
 | 점수 | 4항목 각 1~5점, 합계 20점. 참신성(novel) / 설정 결속(bind) / 플레이성(play) / 파생력(spawn) |
 | 모순 검사 | **정전과 충돌 → 탈락** ("정전이 이긴다"). **draft와 충돌 → 탈락시키지 않고 모순 후보로 기록** |
-| 선별 | 부문별 상위 15개 |
+| 선별 | 부문별 본선 = 군집 수의 절반(올림), 상한 `top_n`. 이상치(`wild`)는 `review-fix` 가 코드로 고른다: 본선 밖에서 novel+spawn 상위 `wild_n`(2)개, 합 `wild_min`(8) 이상 |
 
 `review/<부문>.json` 형식:
 
@@ -428,7 +428,7 @@ context: <run>/context.md
 
 ### 조합 규칙 (Opus)
 
-전 부문 상위안으로 **시나리오 뼈대 5개**. 각 뼈대는 3개 이상 부문을 섞는다. `skeletons.json` 형식:
+**강제 결합.** 묶음은 코드가 정한다 (`wbx.py groups <run>`: 무작위·재현 가능, 묶음끼리 아이디어 중복 없음, 부문은 가능한 한 다르게, 이상치 우선). 묶음 하나로 뼈대 1개를 만든다. 묶음의 아이디어를 전부 쓰고 한 사건의 다른 면으로 엮는다. ★ 이상치는 중심 갈등에 두고 낯선 점을 다듬지 않는다. `ideas` 에는 묶음의 id 를 그대로 쓴다. `skeletons.json` 형식:
 
 ```json
 {"skeletons": [{"title":"", "logline":"", "ideas":["관계-채무-007"], "hook":"", "conflict":"", "twist":"", "dilemma":"",
